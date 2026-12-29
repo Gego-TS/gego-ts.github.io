@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-PT">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b09">
+
+<link rel="icon" type="image/png" href="/simbolo.png">
+<script>
+  {
+    const root=document.documentElement
+    root.classList.add('js-pending')
+    
+    // DOMContentLoaded espera pelo defer, mesmo numa ligação lenta.
+    window.addEventListener('DOMContentLoaded',()=>{
+      if(!root.classList.contains('js-pending'))return
+      const shortcut=document.querySelector('.menu-link:focus')
+      root.classList.remove('js-pending')
+      if(shortcut)document.querySelector('#menu a').focus()
+      
+      
+    },{once:true})
+    
+  }
+  {
+    const root=document.documentElement
+    const events=new AbortController()
+    const show=event=>{
+      if(event.type!=='load' && !event.target.closest?.('.hero-media'))return
+      root.classList.remove('cover-only')
+      events.abort()
+    }
+    for(const type of ['pointerdown','wheel','keydown','click','scroll'])
+      document.addEventListener(type,show,{capture:true,passive:true,signal:events.signal})
+    window.addEventListener('load',show,{signal:events.signal})
+    root.classList.add('cover-only')
+  }
+</script>
+<style>.cover-only .hero-track figure+figure img{display:none}</style>
+<link rel="preload" href="/fonts/BarlowCondensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+<title>Canoagem no Ceira, de Góis a Vila Nova | Trans Serrano</title>
+<meta name="description" content="Desce o Ceira de canoa entre Góis e Vila Nova do Ceira. Se já remas em corrente, vê como são os açudes e pede as condições para o teu grupo.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.transserranoaventura.com/atividades/canoagem-ceira/">
+<link rel="alternate" hreflang="pt-PT" href="https://www.transserranoaventura.com/atividades/canoagem-ceira/">
+<link rel="alternate" hreflang="x-default" href="https://www.transserranoaventura.com/atividades/canoagem-ceira/">
+<meta property="og:url" content="https://www.transserranoaventura.com/atividades/canoagem-ceira/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Canoagem no Ceira, de Góis a Vila Nova | Trans Serrano">
+<meta property="og:description" content="Desce o Ceira de canoa entre Góis e Vila Nova do Ceira. Se já remas em corrente, vê como são os açudes e pede as condições para o teu grupo.">
+<meta property="og:site_name" content="TS Aventura">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Canoagem no Ceira, de Góis a Vila Nova | Trans Serrano">
+<meta name="twitter:description" content="Desce o Ceira de canoa entre Góis e Vila Nova do Ceira. Se já remas em corrente, vê como são os açudes e pede as condições para o teu grupo.">
+<meta property="og:image" content="https://www.transserranoaventura.com/fotos/canoaceira-caiaque-laranja.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1440">
+<meta property="og:image:alt" content="Caiaque laranja a descer um rápido do Ceira com o canoísta de capacete branco">
+<meta name="twitter:image" content="https://www.transserranoaventura.com/fotos/canoaceira-caiaque-laranja.webp">
+<meta name="twitter:image:alt" content="Caiaque laranja a descer um rápido do Ceira com o canoísta de capacete branco">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#pagina","url":"https://www.transserranoaventura.com/atividades/canoagem-ceira/","name":"Canoagem no Ceira, de Góis a Vila Nova | Trans Serrano","description":"Desce o Ceira de canoa entre Góis e Vila Nova do Ceira. Se já remas em corrente, vê como são os açudes e pede as condições para o teu grupo.","inLanguage":"pt-PT","isPartOf":{"@id":"https://www.transserranoaventura.com/#site"},"publisher":{"@id":"https://www.transserranoaventura.com/#aventura"},"breadcrumb":{"@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#percurso"},"mainEntity":{"@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#conteudo"},"hasPart":{"@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#faq"}},{"@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#percurso","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Início","position":1,"item":"https://www.transserranoaventura.com/"},{"@type":"ListItem","name":"Atividades","position":2,"item":"https://www.transserranoaventura.com/atividades/"},{"@type":"ListItem","name":"Canoagem de Góis a Vila Nova do Ceira","position":3,"item":"https://www.transserranoaventura.com/atividades/canoagem-ceira/"}]},{"@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#conteudo","url":"https://www.transserranoaventura.com/atividades/canoagem-ceira/","description":"Desce o Ceira de canoa entre Góis e Vila Nova do Ceira. Se já remas em corrente, vê como são os açudes e pede as condições para o teu grupo.","image":"https://www.transserranoaventura.com/fotos/canoaceira-caiaque-laranja.webp","mainEntityOfPage":{"@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#pagina"},"@type":"TouristTrip","name":"Canoagem de Góis a Vila Nova do Ceira","provider":{"@type":"Organization","@id":"https://www.transserranoaventura.com/#aventura","name":"Trans Serrano Aventura"},"areaServed":{"@type":"Place","name":"Góis e Vila Nova do Ceira"}},{"@id":"https://www.transserranoaventura.com/atividades/canoagem-ceira/#faq","@type":"FAQPage","inLanguage":"pt-PT","mainEntity":[{"@type":"Question","name":"É o mesmo percurso da caminhada aquática?","acceptedAnswer":{"@type":"Answer","text":"A caminhada regressa à sede em Góis. De canoa segues até Vila Nova do Ceira."}},{"@type":"Question","name":"Preciso de saber nadar?","acceptedAnswer":{"@type":"Answer","text":"Confirma com a equipa se é obrigatório saber nadar nesta descida. Antes de marcares, diz-nos se alguém tem receio de cair à água."}},{"@type":"Question","name":"Onde deixo o carro?","acceptedAnswer":{"@type":"Answer","text":"Antes da viagem, combina connosco onde estacionar e como regressar ao carro."}},{"@type":"Question","name":"Posso marcar para um grupo pequeno?","acceptedAnswer":{"@type":"Answer","text":"Pergunta qual é o mínimo para a tua data. Indica quantos vão remar e que experiência têm em corrente."}}]}]}</script>
+</head>
+<body class="page-activity" data-activity="canoaceira" data-clarity="">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+  <header id="topo" class="main-header" tabindex="-1" style="outline-offset:-4px"><div class="wrap head-inner">
+    <a class="brand" href="/" aria-label="TS Aventura · Início"><span class="mark"><img src="/trans-serrano-294.webp" width="294" height="156" alt=""></span>TS Aventura</a>
+    <nav id="menu" aria-label="Navegação principal" tabindex="-1"><a href="/atividades/">Atividades</a><a href="/escolas/">Escolas</a><a href="/grupos/">Grupos</a><a href="/empresas/">Empresas</a><a href="/historias/">Histórias</a><a href="/sobre-nos/">Sobre nós</a><a href="/contactos/">Contactos</a>
+      <div class="mobile-links"><a class="btn reserve" href="/como-reservar/?atividade=canoaceira">Como reservar <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/vouchers/">Vales-oferta</a><a href="/perguntas-frequentes/">Perguntas frequentes</a><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a></div>
+    </nav>
+    <div class="actions">
+      <a class="btn book" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABCanoagem%20no%20Ceira%C2%BB." aria-label="Perguntar pelo WhatsApp"><span>Perguntar</span> <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="menu-link circle" href="#menu" aria-label="Ir para o menu"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></a>
+      <button class="toggle circle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div></header>
+<main id="conteudo" tabindex="-1"><article class="activity-sheet">
+    <a class="skip" href="#percurso">Saltar para os detalhes da atividade</a>
+    <header class="hero-media" role="region" aria-label="Canoagem no Ceira" aria-roledescription="carrossel" tabindex="0">
+    <div class="hero-track" tabindex="0" role="region" aria-label="Galeria de fotografias"><figure style="--frame-pos:56% 45%" class="current"><picture><source type="image/avif" srcset="/fotos/canoaceira-caiaque-laranja-s.avif 480w, /fotos/canoaceira-caiaque-laranja-m.avif 800w, /fotos/canoaceira-caiaque-laranja-l.avif 1120w, /fotos/canoaceira-caiaque-laranja.avif 1920w" sizes="(max-width:760px) max(100vw, calc(clamp(300px, 40svh, 380px) * 1.333)), 100vw"><img src="/fotos/canoaceira-caiaque-laranja.webp" srcset="/fotos/canoaceira-caiaque-laranja-tile.webp 200w, /fotos/canoaceira-caiaque-laranja-s.webp 480w, /fotos/canoaceira-caiaque-laranja-m.webp 800w, /fotos/canoaceira-caiaque-laranja-l.webp 1120w, /fotos/canoaceira-caiaque-laranja.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Caiaque laranja a descer um rápido do Ceira com o canoísta de capacete branco" data-photo="canoaceira-caiaque-laranja" fetchpriority="high" loading="eager" decoding="async"></picture></figure><figure style="--frame-pos:49% 93%"><img src="/fotos/canoaceira-grupo-garganta.webp" srcset="/fotos/canoaceira-grupo-garganta-s.webp 480w, /fotos/canoaceira-grupo-garganta-m.webp 800w, /fotos/canoaceira-grupo-garganta-l.webp 1120w, /fotos/canoaceira-grupo-garganta.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Cinco canoístas entre as paredes de pedra de uma garganta do Ceira" data-photo="canoaceira-grupo-garganta" fetchpriority="low" loading="lazy" decoding="async"></figure></div>
+    <div class="hero-tools wrap">
+      <a href="/fotos/canoaceira-caiaque-laranja.webp" data-open-gallery><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span data-js-only>Ver 4 fotos</span><span class="hero-enlarge">Ampliar capa</span></a>
+      <button class="hero-pause paused" aria-label="Reproduzir apresentação" data-js-only></button>
+    </div>
+    <span class="sr" aria-live="polite" aria-atomic="true"></span>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-title">
+          <h1>Canoagem de Góis a Vila Nova do Ceira</h1>
+          <div class="hero-price"><strong>Preço sob consulta</strong></div>
+          
+        </div>
+        <div class="hero-buttons">
+          <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABCanoagem%20no%20Ceira%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+          <a class="btn outline" href="/contactos/?atividade=canoaceira">Contactos</a>
+          <small class="registration">Trans Serrano · RNAAT n.º 24</small>
+        </div>
+        <div class="hero-controls" data-js-only>
+          <button class="circle" aria-label="Foto anterior"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <div class="hero-dots"><button class="hero-dot" aria-label="Ir para a foto 1" aria-current="true"></button><button class="hero-dot" aria-label="Ir para a foto 2"></button></div>
+          <button class="circle" aria-label="Foto seguinte"><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+    <div class="detail-cover">
+      <div class="wrap detail-summary">
+        <div class="quick-facts">
+    <div class="jump">
+      <p class="label" id="resumo-ficha">Em 5 segundos</p>
+      <a href="#faq">Perguntas frequentes <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+    <dl aria-labelledby="resumo-ficha"><div><dt>Local</dt><dd>Góis</dd></div></dl>
+  </div>
+        <p class="intro">Se já sabes remar em corrente, desce o Ceira de canoa desde Góis. Pede-nos para confirmar o preço e a duração da descida na tua data.</p>
+        <nav class="trail" aria-label="Percurso de navegação"><p><small>
+    <a class="more" href="/">Início</a> <span aria-hidden="true">›&nbsp;</span><a class="more" href="/atividades/">Atividades</a> <span aria-hidden="true">›&nbsp;</span><span aria-current="page">Canoagem de Góis a Vila Nova do Ceira</span>
+  </small></p></nav>
+        <div id="regresso-filtro" hidden><div class="detail-copy"><div class="trail"><a class="back" href="/atividades/#atividades"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Filtrar atividades</a>
+          <span class="label"><svg class="icon i-water" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6q2.5 2.3 5 0t5 0 5 0 5 0M2 12q2.5 2.3 5 0t5 0 5 0 5 0M2 18q2.5 2.3 5 0t5 0 5 0 5 0"/></svg>Água</span></div></div></div>
+      </div>
+    </div>
+    <div class="wrap detail-grid pad local-activity">
+      <aside id="planear" tabindex="-1" class="book-panel" aria-label="Planear a atividade" data-review-price="false">
+      <strong>Preço sob consulta</strong>
+      <p>Indica a data e o número de pessoas para pedires uma proposta.</p>
+      
+      <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABCanoagem%20no%20Ceira%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Ligar +351 961 787 772</a>
+      <small class="registration">Trans Serrano · RNAAT n.º 24</small>
+      <dl><div><dt>Zona de encontro</dt><dd>Góis</dd></div></dl>
+      <a class="fine" href="/condicoes/">Condições da reserva</a>
+    </aside>
+      <div class="prose">
+        <h2 id="percurso" tabindex="-1" style="scroll-margin-top:var(--gutter)">Como decorre</h2><p>Acima do açude mal ouves o Ceira. O som da queda de água aumenta à medida que te aproximas da passagem.</p><p>À saída de Góis, tens espaço para acertar o ritmo das remadas. Nos açudes, a corrente acelera e tens menos espaço para virar. O destino é Vila Nova do Ceira.</p><p>Foi em Góis que começámos a alugar canoas. Conhecemos bem a diferença entre remar junto à vila e enfrentar os açudes rio abaixo.</p><section class="gallery" aria-label="Galeria de fotografias">
+    <p>Canoas no Ceira e passagens entre as margens de rocha.</p>
+    <div class="photo-grid"><a href="/fotos/ceira-corrente.webp" class="tile" data-gallery="0" aria-label="Ampliar fotografia · Caiaque laranja a descer um rápido do Ceira com o canoísta de capacete branco"><img src="/fotos/ceira-corrente.webp" srcset="/fotos/ceira-corrente-tile.webp 200w, /fotos/ceira-corrente-xs.webp 360w, /fotos/ceira-corrente-s.webp 480w, /fotos/ceira-corrente-m.webp 800w, /fotos/ceira-corrente.webp 1600w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.694444), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.694444), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="1600" height="1200" alt="Caiaque laranja a descer um rápido do Ceira com o canoísta de capacete branco" data-photo="ceira-corrente" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/ceira-garganta.webp" class="tile" data-gallery="2" aria-label="Ampliar fotografia · Canoísta de pagaia vermelha erguida junto a uma abertura na rocha do Ceira"><img src="/fotos/ceira-garganta.webp" srcset="/fotos/ceira-garganta-tile.webp 200w, /fotos/ceira-garganta-xs.webp 360w, /fotos/ceira-garganta-s.webp 480w, /fotos/ceira-garganta-m.webp 800w, /fotos/ceira-garganta.webp 1600w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.694444), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.694444), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="1600" height="1200" alt="Canoísta de pagaia vermelha erguida junto a uma abertura na rocha do Ceira" data-photo="ceira-garganta" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a></div>
+    <template data-gallery-more><img src="/fotos/canoaceira-pagaia-vermelha.webp" srcset="/fotos/canoaceira-pagaia-vermelha-s.webp 480w, /fotos/canoaceira-pagaia-vermelha-m.webp 800w, /fotos/canoaceira-pagaia-vermelha-l.webp 1120w, /fotos/canoaceira-pagaia-vermelha.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Canoísta de pagaia vermelha erguida junto a uma abertura na rocha do Ceira" data-photo="canoaceira-pagaia-vermelha" loading="lazy" decoding="async"><img src="/fotos/canoaceira-crista-acude.webp" srcset="/fotos/canoaceira-crista-acude-s.webp 480w, /fotos/canoaceira-crista-acude-m.webp 800w, /fotos/canoaceira-crista-acude-l.webp 1120w, /fotos/canoaceira-crista-acude.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Caiaque no topo de um açude do Ceira" data-photo="canoaceira-crista-acude" loading="lazy" decoding="async"></template>
+    <dialog aria-label="Fotografias de Canoagem no Ceira" class="lightbox">
+      <button class="circle" aria-label="Fechar galeria" data-close><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <figure><span data-photo-placeholder hidden></span><figcaption aria-live="polite"></figcaption></figure>
+      <div class="gal-actions"><button class="circle" aria-label="Fotografia anterior" data-prev><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+      
+      <button class="circle" aria-label="Fotografia seguinte" data-next><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+  </section><div class="reading-band"><h2>O que inclui / não inclui</h2><p>Ao pedires o orçamento, pergunta se inclui o equipamento, o acompanhamento, o seguro e o transporte dos condutores.</p></div><h2>O que trazer</h2><p>Confirma se deves levar lanche, roupa seca e calçado para a água.</p><div class="reading-band"><h2>Para quem é e nível de dificuldade</h2><p>Se só remaste em água parada, começa pelo Mondego. Aqui tens de corrigir a direção em corrente.</p></div><h2>Preços e como reservar</h2><p>Escolhe «Pedir informação» para saberes quanto paga cada pessoa e se há um valor mínimo por saída. Pergunta pelo IVA, pelo sinal e pelas condições de cancelamento.</p><p>Se chover ou o caudal mudar, liga antes de saíres de casa para saberes se a descida se mantém.</p>
+        
+        
+        
+        <a class="story-link" href="/canoagem-perto-de-coimbra/">Guia de canoagem no Mondego, no Ceira e no Alva <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="story-link" href="/o-que-fazer-em-gois/">O que fazer em Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="story-link" href="/historias/trans-serrano-desde-1999/">As nossas primeiras canoas no Ceira e no Mondego <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        
+        
+        
+        <a class="story-link" href="/atividades/?tipo=canoagem">Comparar as descidas de canoa <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        <small>Atualizado a <time datetime="2026-12-15">15 de dezembro de 2026</time></small>
+        
+        
+        <div class="reading-band"><section class="faq" tabindex="-1" aria-label="Perguntas frequentes" style="scroll-margin-top:var(--gutter)" id="faq"><h2>Perguntas frequentes</h2>
+    <h3>É o mesmo percurso da caminhada aquática?</h3><p>A caminhada regressa à sede em Góis. De canoa segues até Vila Nova do Ceira.</p><h3>Preciso de saber nadar?</h3><p>Confirma com a equipa se é obrigatório saber nadar nesta descida. Antes de marcares, diz-nos se alguém tem receio de cair à água.</p><h3>Onde deixo o carro?</h3><p>Antes da viagem, combina connosco onde estacionar e como regressar ao carro.</p><h3>Posso marcar para um grupo pequeno?</h3><p>Pergunta qual é o mínimo para a tua data. Indica quantos vão remar e que experiência têm em corrente.</p>
+  </section></div>
+        <p class="faq-actions"><a href="/atividades/?tipo=grupos">Programas para grupos</a> <a href="/contactos/">Fala com a equipa de Góis</a></p>
+        
+        <div class="booking-end" role="region" aria-label="Planear a saída · Canoagem no Ceira">
+    <span class="dock-price">Preço sob consulta</span>
+    <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABCanoagem%20no%20Ceira%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação</a>
+  </div>
+      </div>
+    </div></article>
+    <section class="wrap pad related"><div class="section-top"><h2>Outras atividades</h2><a class="more" href="/atividades/">Ver todas <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="grid cards compact"><a class="activity-card" data-category="agua" data-duracao="4" data-tempos="meiodia" data-preco="21.5" data-familia="false" href="/atividades/canoagem-mondego/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/mondego-canoa-amarela-s.avif 480w, /fotos/mondego-canoa-amarela-m.avif 800w, /fotos/mondego-canoa-amarela-l.avif 1120w, /fotos/mondego-canoa-amarela.avif 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/mondego-canoa-amarela.webp" srcset="/fotos/mondego-canoa-amarela-tile.webp 200w, /fotos/mondego-canoa-amarela-s.webp 480w, /fotos/mondego-canoa-amarela-m.webp 800w, /fotos/mondego-canoa-amarela-l.webp 1120w, /fotos/mondego-canoa-amarela.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Dupla de colete vermelho a remar numa canoa amarela no Mondego" data-photo="mondego-canoa-amarela" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-mondego"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> Cerca de 4 h · Iniciação</span>
+    <div class="tile-text">
+      <span class="place" id="local-mondego"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Penacova e Coimbra</span>
+      <h3 id="nome-mondego">Canoagem no Mondego</h3>
+      <p>Rema do açude da Carvoeira até à praia dos Palheiros.</p>
+      <div class="card-foot" id="preco-mondego"><span class="amount" data-review-price="true">Desde 21,50 € <small>por pessoa, com 50 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="agua" data-topic="caminhada-aquatica" data-duracao="4" data-tempos="meiodia" data-preco="22.5" data-familia="true" href="/atividades/caminhada-aquatica-ceira/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/ceira-grupo-queda-s.avif 480w, /fotos/ceira-grupo-queda-m.avif 800w, /fotos/ceira-grupo-queda-l.avif 1120w, /fotos/ceira-grupo-queda.avif 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/ceira-grupo-queda.webp" srcset="/fotos/ceira-grupo-queda-tile.webp 200w, /fotos/ceira-grupo-queda-s.webp 480w, /fotos/ceira-grupo-queda-m.webp 800w, /fotos/ceira-grupo-queda-l.webp 1120w, /fotos/ceira-grupo-queda.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Seis participantes de capacete amarelo na água junto a uma cascata do Ceira, em Góis" data-photo="ceira-grupo-queda" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-ceira"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> Cerca de 4 h · A partir dos 8 anos</span>
+    <div class="tile-text">
+      <span class="place" id="local-ceira"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-ceira">Caminhada aquática no Ceira</h3>
+      <p>Segue o Ceira a pé, atravessa os poços a nado e procura a cascata pelo caminho.</p>
+      <div class="card-foot" id="preco-ceira"><span class="amount" data-review-price="true">Desde 22,50 € <small>por pessoa, com 40 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="alugueres" data-duracao="0" data-tempos="" data-preco="" data-familia="false" href="/atividades/aluguer-de-canoas/">
+    <div class="tile"><img src="/fotos/canoaceira-caiaque-laranja.webp" srcset="/fotos/canoaceira-caiaque-laranja-tile.webp 200w, /fotos/canoaceira-caiaque-laranja-s.webp 480w, /fotos/canoaceira-caiaque-laranja-m.webp 800w, /fotos/canoaceira-caiaque-laranja-l.webp 1120w, /fotos/canoaceira-caiaque-laranja.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Caiaque laranja a descer um rápido do Ceira com o canoísta de capacete branco" data-photo="canoaceira-caiaque-laranja" loading="lazy" decoding="async"></div>
+    
+    <div class="tile-text">
+      <span class="place" id="local-canoas"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-canoas">Aluguer de canoas em Góis</h3>
+      <p>No verão, procura as canoas na praia da Peneda. Para eventos, pede transporte até ao teu destino.</p>
+      <div class="card-foot" id="preco-canoas"><span class="quote">Preço sob consulta</span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="grupos" data-duracao="0" data-tempos="" data-preco="" data-familia="false" href="/empresas/">
+    <div class="tile"><img src="/fotos/empresas-equipa.webp" srcset="/fotos/empresas-equipa-tile.webp 200w, /fotos/empresas-equipa-xs.webp 360w, /fotos/empresas-equipa-s.webp 480w, /fotos/empresas-equipa-mid.webp 640w, /fotos/empresas-equipa-m.webp 800w, /fotos/empresas-equipa-l.webp 1120w, /fotos/empresas-equipa.webp 1600w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1600" height="1200" alt="Colegas reunidos num desafio de grupo ao ar livre" data-photo="empresas-equipa" loading="lazy" decoding="async"></div>
+    
+    <div class="tile-text">
+      <span class="place" id="local-empresas"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis e Serra da Lousã</span>
+      <h3 id="nome-empresas">Atividades para empresas</h3>
+      <p>Divide as tarefas com os teus colegas numa prova de orientação ou segue de jipe até às aldeias.</p>
+      <div class="card-foot" id="preco-empresas"><span class="quote">Preço sob consulta</span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a></div></section></main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="/" aria-label="TS Aventura · Início"><span class="mark"><img src="/trans-serrano-294.webp" width="294" height="156" alt=""></span>TS Aventura</a><p>Trans Serrano Aventura<br>Rua D. Luís da Silveira, 2 (Bairro S. Paulo),<br>3330-304 Góis</p><a href="mailto:geral@transserrano.com">geral@transserrano.com</a></div>
+    <nav aria-label="Explorar"><a href="/atividades/">Atividades</a><a href="/escolas/">Escolas</a><a href="/grupos/">Grupos</a><a href="/empresas/">Empresas</a><a href="/historias/">Histórias</a><a href="/sobre-nos/">Sobre nós</a><a href="/contactos/">Contactos</a><a href="/expedicoes/">Expedições e rotas culturais</a></nav>
+    <nav aria-label="Planear a saída"><a href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABCanoagem%20no%20Ceira%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação</a><a href="/vouchers/">Vales-oferta</a><a href="/perguntas-frequentes/">Perguntas frequentes</a><a href="/fichas-preparacao/">Fichas por tema</a><a href="/preparar-a-atividade/">Preparação e seguro</a><a href="/contactos/#encontro">Ponto de encontro</a></nav>
+    <div><p class="label">Fala com a TS Aventura</p><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a><p>Chamada para a rede móvel nacional</p></div>
+  </div>
+  <div class="foot-grid local-footer">
+    <details><summary class="label">Escolhe a tua saída <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Escolhe a tua saída"><a href="/grupos/">Grupos</a><a href="/escolas/">Escolas</a><a href="/preparar-atividade-aquatica/">O que levar para o rio</a><a href="/o-que-fazer-na-lousa/">O que fazer na Lousã e arredores</a><a href="/atividades-com-criancas-gois/">Atividades com crianças em Góis</a><a href="/escalada-espeleologia-gois/">Escalada em Góis e espeleologia em Penela</a></nav>
+  </details>
+    <details><summary class="label">Perto de ti <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Perto de ti"><a href="/onde-ficar/">Onde ficar</a><a href="/canyoning-gois/">Canyoning em Góis</a><a href="/off-road-perto-de-coimbra/">Jipe 4x4 e buggy perto de Coimbra</a><a href="/caminhada-aquatica-gois/">Caminhada aquática em Góis e Arganil</a><a href="/aldeias-do-xisto-lousa-gois/">Aldeias do Xisto na Lousã e em Góis</a><a href="/paintball-coimbra-gois/">Paintball em Coimbra e Góis</a><a href="/serra-do-acor-arganil/">Serra do Açor e rios de Arganil</a><a href="/serra-da-estrela/">Serra da Estrela a pé, de jipe ou de carrinha</a><a href="/serra-do-sico/">Serra do Sicó de jipe 4x4 ou carrinha</a><a href="/team-building-perto-de-coimbra/">Atividades para empresas perto de Coimbra, em Góis</a><a href="/btt-e-bicicletas-gois/">BTT e aluguer de bicicletas em Góis</a></nav>
+  </details>
+    <nav aria-label="Rede Trans Serrano"><p class="label">Rede Trans Serrano</p>
+      <a href="/trans-serrano-viagens/">Trans Serrano Viagens</a>
+      <a href="https://transserranoviagens.pt/" rel="noopener">Viagens organizadas da Trans Serrano Viagens</a>
+      <a href="https://www.facebook.com/TransSerranoAventura" rel="noopener">Facebook</a><a href="https://www.instagram.com/trans_serrano/" rel="noopener">Instagram</a><a href="https://www.youtube.com/@transserrano" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+  <div class="foot-row"><a href="/condicoes/">Condições</a><a href="/seguro/">Seguro</a><a href="/privacidade/">Privacidade</a><a href="/cookies/">Cookies</a><a href="/acessibilidade/">Acessibilidade</a><a href="/condicoes/#reclamacoes">Reclamações e RAL</a><button data-cookies>Gerir cookies</button>
+    <a class="circle" href="#topo" aria-label="Voltar ao topo"><svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</div></footer>
+<nav class="mobile-booking call-dock" aria-label="Atalhos">
+    <a href="/atividades/"><svg class="icon i-grid" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg> Atividades</a>
+    <a href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Ligar</a>
+    <a class="btn dock-reserve" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABCanoagem%20no%20Ceira%C2%BB." aria-label="Perguntar pelo WhatsApp"><span>Perguntar</span> <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+  </nav>
+<dialog id="cookies" class="cookie-panel" aria-label="Preferências de cookies" aria-describedby="cookies-info cookies-state" style="overflow-wrap:anywhere" hidden>
+    <button class="close-consent circle" aria-label="Fechar preferências"><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <strong style="padding-right:40px">Privacidade e cookies</strong>
+    <p id="cookies-info">A análise de navegação está desligada. Podes guardar a tua preferência para quando estiver disponível. <a href="/cookies/">Política de cookies</a></p>
+    <p id="cookies-state" role="status" aria-atomic="true"></p>
+    <div><button class="btn outline" data-choice="no">Recusar</button>
+    <button class="btn outline" data-choice="yes">Aceitar análise</button></div>
+  </dialog>
+</body></html>

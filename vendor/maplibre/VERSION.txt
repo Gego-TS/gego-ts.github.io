@@ -1,0 +1,1 @@
+maplibre-gl 5.24.1 (BSD-3-Clause) — vendorizado de unpkg em 14/12/2026

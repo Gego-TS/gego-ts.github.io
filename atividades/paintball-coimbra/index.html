@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-PT">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b09">
+
+<link rel="icon" type="image/png" href="/simbolo.png">
+<script>
+  {
+    const root=document.documentElement
+    root.classList.add('js-pending')
+    
+    // DOMContentLoaded espera pelo defer, mesmo numa ligação lenta.
+    window.addEventListener('DOMContentLoaded',()=>{
+      if(!root.classList.contains('js-pending'))return
+      const shortcut=document.querySelector('.menu-link:focus')
+      root.classList.remove('js-pending')
+      if(shortcut)document.querySelector('#menu a').focus()
+      
+      
+    },{once:true})
+    
+  }
+  {
+    const root=document.documentElement
+    const events=new AbortController()
+    const show=event=>{
+      if(event.type!=='load' && !event.target.closest?.('.hero-media'))return
+      root.classList.remove('cover-only')
+      events.abort()
+    }
+    for(const type of ['pointerdown','wheel','keydown','click','scroll'])
+      document.addEventListener(type,show,{capture:true,passive:true,signal:events.signal})
+    window.addEventListener('load',show,{signal:events.signal})
+    root.classList.add('cover-only')
+  }
+</script>
+<style>.cover-only .hero-track figure+figure img{display:none}</style>
+<link rel="preload" href="/fonts/BarlowCondensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+<title>Paintball em Coimbra | Trans Serrano</title>
+<meta name="description" content="Junta o grupo para 3 h de paintball em Coimbra, de manhã ou à tarde. Desde 24 € por pessoa com 100 bolas incluídas. Podes propor outro local.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.transserranoaventura.com/atividades/paintball-coimbra/">
+<link rel="alternate" hreflang="pt-PT" href="https://www.transserranoaventura.com/atividades/paintball-coimbra/">
+<link rel="alternate" hreflang="x-default" href="https://www.transserranoaventura.com/atividades/paintball-coimbra/">
+<meta property="og:url" content="https://www.transserranoaventura.com/atividades/paintball-coimbra/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Paintball em Coimbra | Trans Serrano">
+<meta property="og:description" content="Junta o grupo para 3 h de paintball em Coimbra, de manhã ou à tarde. Desde 24 € por pessoa com 100 bolas incluídas. Podes propor outro local.">
+<meta property="og:site_name" content="TS Aventura">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paintball em Coimbra | Trans Serrano">
+<meta name="twitter:description" content="Junta o grupo para 3 h de paintball em Coimbra, de manhã ou à tarde. Desde 24 € por pessoa com 100 bolas incluídas. Podes propor outro local.">
+<meta property="og:image" content="https://www.transserranoaventura.com/fotos/paintballcoimbra-perfil.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1440">
+<meta property="og:image:alt" content="Jogador de perfil com máscara entre os arbustos no campo de paintball de Coimbra">
+<meta name="twitter:image" content="https://www.transserranoaventura.com/fotos/paintballcoimbra-perfil.webp">
+<meta name="twitter:image:alt" content="Jogador de perfil com máscara entre os arbustos no campo de paintball de Coimbra">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#pagina","url":"https://www.transserranoaventura.com/atividades/paintball-coimbra/","name":"Paintball em Coimbra | Trans Serrano","description":"Junta o grupo para 3 h de paintball em Coimbra, de manhã ou à tarde. Desde 24 € por pessoa com 100 bolas incluídas. Podes propor outro local.","inLanguage":"pt-PT","isPartOf":{"@id":"https://www.transserranoaventura.com/#site"},"publisher":{"@id":"https://www.transserranoaventura.com/#aventura"},"breadcrumb":{"@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#percurso"},"mainEntity":{"@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#conteudo"},"hasPart":{"@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#faq"}},{"@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#percurso","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Início","position":1,"item":"https://www.transserranoaventura.com/"},{"@type":"ListItem","name":"Atividades","position":2,"item":"https://www.transserranoaventura.com/atividades/"},{"@type":"ListItem","name":"Paintball em Coimbra","position":3,"item":"https://www.transserranoaventura.com/atividades/paintball-coimbra/"}]},{"@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#conteudo","url":"https://www.transserranoaventura.com/atividades/paintball-coimbra/","description":"Junta o grupo para 3 h de paintball em Coimbra, de manhã ou à tarde. Desde 24 € por pessoa com 100 bolas incluídas. Podes propor outro local.","image":"https://www.transserranoaventura.com/fotos/paintballcoimbra-perfil.webp","mainEntityOfPage":{"@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#pagina"},"@type":"TouristTrip","name":"Paintball em Coimbra","provider":{"@type":"Organization","@id":"https://www.transserranoaventura.com/#aventura","name":"Trans Serrano Aventura"},"areaServed":{"@type":"Place","name":"Coimbra"},"offers":{"@type":"Offer","url":"https://www.transserranoaventura.com/atividades/paintball-coimbra/","price":24,"priceCurrency":"EUR","description":"Por pessoa, com IVA de 23 % incluído, pagas 32,50 € num grupo de 10, 27,50 € com 20, 25 € com 30 ou 24 € com 40. O mínimo por sessão é de 325 €.","offeredBy":{"@id":"https://www.transserranoaventura.com/#aventura"},"priceSpecification":{"@type":"UnitPriceSpecification","minPrice":24,"priceCurrency":"EUR","unitText":"pessoa","valueAddedTaxIncluded":true}}},{"@id":"https://www.transserranoaventura.com/atividades/paintball-coimbra/#faq","@type":"FAQPage","inLanguage":"pt-PT","mainEntity":[{"@type":"Question","name":"Podemos jogar num espaço nosso?","acceptedAnswer":{"@type":"Answer","text":"Propõe o local quando nos contactares. Para sair dos campos de Coimbra, preparamos um orçamento para o teu grupo."}},{"@type":"Question","name":"Quantos jogos cabem na sessão?","acceptedAnswer":{"@type":"Answer","text":"A sessão dura 3 h. Pergunta à nossa equipa quantas partidas prevê para o teu grupo nesse tempo."}},{"@type":"Question","name":"Quantas bolas estão incluídas?","acceptedAnswer":{"@type":"Answer","text":"Cada pessoa começa com 100 bolas. Mais 100 custam 5 € e uma caixa de 2 000 custa 70 €."}},{"@type":"Question","name":"O que fica por vossa conta?","acceptedAnswer":{"@type":"Answer","text":"Tratamos do equipamento de jogo, das proteções, do acompanhamento e do seguro. Também te oferecemos fotografias da sessão."}}]}]}</script>
+</head>
+<body class="page-activity" data-activity="paintballCoimbra" data-clarity="">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+  <header id="topo" class="main-header" tabindex="-1" style="outline-offset:-4px"><div class="wrap head-inner">
+    <a class="brand" href="/" aria-label="TS Aventura · Início"><span class="mark"><img src="/trans-serrano-294.webp" width="294" height="156" alt=""></span>TS Aventura</a>
+    <nav id="menu" aria-label="Navegação principal" tabindex="-1"><a href="/atividades/">Atividades</a><a href="/escolas/">Escolas</a><a href="/grupos/">Grupos</a><a href="/empresas/">Empresas</a><a href="/historias/">Histórias</a><a href="/sobre-nos/">Sobre nós</a><a href="/contactos/">Contactos</a>
+      <div class="mobile-links"><a class="btn reserve" href="/como-reservar/?atividade=paintballCoimbra">Como reservar <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/vouchers/">Vales-oferta</a><a href="/perguntas-frequentes/">Perguntas frequentes</a><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a></div>
+    </nav>
+    <div class="actions">
+      <a class="btn book" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20reservar%20a%20atividade%20%C2%ABPaintball%20em%20Coimbra%C2%BB."><span>Reservar</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="menu-link circle" href="#menu" aria-label="Ir para o menu"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></a>
+      <button class="toggle circle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div></header>
+<main id="conteudo" tabindex="-1"><article class="activity-sheet">
+    <a class="skip" href="#percurso">Saltar para os detalhes da atividade</a>
+    <header class="hero-media" role="region" aria-label="Paintball em Coimbra" aria-roledescription="carrossel" tabindex="0">
+    <div class="hero-track" tabindex="0" role="region" aria-label="Galeria de fotografias"><figure style="--frame-pos:44% 56%" class="current"><picture><source type="image/avif" srcset="/fotos/paintballcoimbra-perfil-s.avif 480w, /fotos/paintballcoimbra-perfil-m.avif 800w, /fotos/paintballcoimbra-perfil-l.avif 1120w, /fotos/paintballcoimbra-perfil.avif 1920w" sizes="(max-width:760px) max(100vw, calc(clamp(300px, 40svh, 380px) * 1.333)), 100vw"><img src="/fotos/paintballcoimbra-perfil.webp" srcset="/fotos/paintballcoimbra-perfil-tile.webp 200w, /fotos/paintballcoimbra-perfil-s.webp 480w, /fotos/paintballcoimbra-perfil-m.webp 800w, /fotos/paintballcoimbra-perfil-l.webp 1120w, /fotos/paintballcoimbra-perfil.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Jogador de perfil com máscara entre os arbustos no campo de paintball de Coimbra" data-photo="paintballcoimbra-perfil" fetchpriority="high" loading="eager" decoding="async"></picture></figure><figure style="--frame-pos:33% 46%"><img src="/fotos/paintballcoimbra-pinheiro-pneus.webp" srcset="/fotos/paintballcoimbra-pinheiro-pneus-s.webp 480w, /fotos/paintballcoimbra-pinheiro-pneus-m.webp 800w, /fotos/paintballcoimbra-pinheiro-pneus-l.webp 1120w, /fotos/paintballcoimbra-pinheiro-pneus.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Jogadora de máscara junto ao pinheiro e outro jogador atrás dos pneus no campo de paintball de Coimbra" data-photo="paintballcoimbra-pinheiro-pneus" fetchpriority="low" loading="lazy" decoding="async"></figure><figure style="--frame-pos:32% 44%"><img src="/fotos/paintballcoimbra-palete-azul.webp" srcset="/fotos/paintballcoimbra-palete-azul-s.webp 480w, /fotos/paintballcoimbra-palete-azul-m.webp 800w, /fotos/paintballcoimbra-palete-azul-l.webp 1120w, /fotos/paintballcoimbra-palete-azul.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Jogador de camuflado agachado ao lado da palete azul no campo de paintball de Coimbra" data-photo="paintballcoimbra-palete-azul" fetchpriority="low" loading="lazy" decoding="async"></figure><figure style="--frame-pos:66% 47%"><img src="/fotos/paintballcoimbra-jogador-mata.webp" srcset="/fotos/paintballcoimbra-jogador-mata-s.webp 480w, /fotos/paintballcoimbra-jogador-mata-m.webp 800w, /fotos/paintballcoimbra-jogador-mata-l.webp 1120w, /fotos/paintballcoimbra-jogador-mata.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Jogador de máscara e fato verde a passar entre as árvores no campo de paintball de Coimbra" data-photo="paintballcoimbra-jogador-mata" fetchpriority="low" loading="lazy" decoding="async"></figure><figure style="--frame-pos:66% 9%"><img src="/fotos/paintballcoimbra-pneus-pinhal.webp" srcset="/fotos/paintballcoimbra-pneus-pinhal-s.webp 480w, /fotos/paintballcoimbra-pneus-pinhal-m.webp 800w, /fotos/paintballcoimbra-pneus-pinhal-l.webp 1120w, /fotos/paintballcoimbra-pneus-pinhal.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Jogador ajoelhado junto aos pneus no pinhal do campo de paintball de Coimbra" data-photo="paintballcoimbra-pneus-pinhal" fetchpriority="low" loading="lazy" decoding="async"></figure></div>
+    <div class="hero-tools wrap">
+      <a href="/fotos/paintballcoimbra-perfil.webp" data-open-gallery><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span data-js-only>Ver 8 fotos</span><span class="hero-enlarge">Ampliar capa</span></a>
+      <button class="hero-pause paused" aria-label="Reproduzir apresentação" data-js-only></button>
+    </div>
+    <span class="sr" aria-live="polite" aria-atomic="true"></span>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-title">
+          <h1>Paintball em Coimbra</h1>
+          <div class="hero-price" data-review-price="true"><strong>Desde 24 €</strong> por pessoa, com 40 pessoas</div>
+          <p class="hero-group-price" data-review-price="true">10 pessoas · 32,50 € por pessoa</p>
+        </div>
+        <div class="hero-buttons">
+          <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20reservar%20a%20atividade%20%C2%ABPaintball%20em%20Coimbra%C2%BB.">Reservar pelo WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+          <a class="btn outline" href="/contactos/?atividade=paintballCoimbra">Contactos</a>
+          <small class="registration">Trans Serrano · RNAAT n.º 24</small>
+        </div>
+        <div class="hero-controls" data-js-only>
+          <button class="circle" aria-label="Foto anterior"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <div class="hero-dots"><button class="hero-dot" aria-label="Ir para a foto 1" aria-current="true"></button><button class="hero-dot" aria-label="Ir para a foto 2"></button><button class="hero-dot" aria-label="Ir para a foto 3"></button><button class="hero-dot" aria-label="Ir para a foto 4"></button><button class="hero-dot" aria-label="Ir para a foto 5"></button></div>
+          <button class="circle" aria-label="Foto seguinte"><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+    <div class="detail-cover">
+      <div class="wrap detail-summary">
+        <div class="quick-facts">
+    <div class="jump">
+      <p class="label" id="resumo-ficha">Em 5 segundos</p>
+      <a href="#faq">Perguntas frequentes <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+    <dl aria-labelledby="resumo-ficha"><div><dt>Duração</dt><dd>3 h</dd></div><div><dt>Idade mínima</dt><dd>10 anos</dd></div><div><dt>Local</dt><dd>Coimbra</dd></div></dl>
+  </div>
+        <p class="intro">A partir dos 10 anos, podes jogar paintball em Coimbra. Conta com 3 h de atividade, desde 24 € por pessoa, com 40 pessoas.</p>
+        <nav class="trail" aria-label="Percurso de navegação"><p><small>
+    <a class="more" href="/">Início</a> <span aria-hidden="true">›&nbsp;</span><a class="more" href="/atividades/">Atividades</a> <span aria-hidden="true">›&nbsp;</span><span aria-current="page">Paintball em Coimbra</span>
+  </small></p></nav>
+        <div id="regresso-filtro" hidden><div class="detail-copy"><div class="trail"><a class="back" href="/atividades/#atividades"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Filtrar atividades</a>
+          <span class="label"><svg class="icon i-group" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20v-1a6 6 0 0 1 12 0v1M11.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM15 4a3.5 3.5 0 0 1 0 7m2 2a6 6 0 0 1 5 6v1"/></svg>Grupos</span></div></div></div>
+      </div>
+    </div>
+    <div class="wrap detail-grid pad local-activity">
+      <aside id="planear" tabindex="-1" class="book-panel" aria-label="Planear a atividade" data-review-price="true">
+      <strong>Desde 24 €</strong>
+      <p>Por pessoa, com IVA de 23 % incluído, pagas 32,50 € num grupo de 10, 27,50 € com 20, 25 € com 30 ou 24 € com 40. O mínimo por sessão é de 325 €.</p>
+      
+      <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20reservar%20a%20atividade%20%C2%ABPaintball%20em%20Coimbra%C2%BB.">Reservar pelo WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Ligar +351 961 787 772</a>
+      <small class="registration">Trans Serrano · RNAAT n.º 24</small>
+      <dl><div><dt>Duração</dt><dd>3 h</dd></div><div><dt>Zona de encontro</dt><dd>Às 9h30 ou às 14h30 em Coimbra ou noutro local combinado</dd></div><div><dt>Idade mínima</dt><dd>10 anos</dd></div><div><dt>Inclui</dt><dd>100 bolas, material e seguro</dd></div></dl>
+      <a class="fine" href="/condicoes/">Condições da reserva</a>
+    </aside>
+      <div class="prose">
+        <h2 id="percurso" tabindex="-1" style="scroll-margin-top:var(--gutter)">Como decorre</h2><p>Em Coimbra, acompanhamos cada partida. A tua equipa pode ter de fazer um resgate num jogo e disputar uma bandeira no seguinte.</p><p>Adaptamos o jogo ao espaço e ao grupo. Os monitores recebem-te no campo e explicam a partida antes de formarmos as equipas. Também organizamos o encontro num recinto que proponhas.</p><section class="gallery" aria-label="Galeria de fotografias">
+    <p>Paintball entre as árvores. O campo depende do local escolhido.</p>
+    <div class="photo-grid"><a href="/fotos/coimbra-arvore.webp" class="tile" data-gallery="6" aria-label="Ampliar fotografia · Jogador de paintball protegido pelo tronco de uma árvore"><img src="/fotos/coimbra-arvore.webp" srcset="/fotos/coimbra-arvore-tile.webp 200w, /fotos/coimbra-arvore-xs.webp 360w, /fotos/coimbra-arvore-s.webp 480w, /fotos/coimbra-arvore.webp 560w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.694444), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.694444), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="560" height="420" alt="Jogador de paintball protegido pelo tronco de uma árvore" data-photo="coimbra-arvore" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/coimbra-equipa.webp" class="tile" data-gallery="7" aria-label="Ampliar fotografia · Equipa de paintball com máscaras entre obstáculos de madeira"><img src="/fotos/coimbra-equipa.webp" srcset="/fotos/coimbra-equipa-tile.webp 200w, /fotos/coimbra-equipa-xs.webp 360w, /fotos/coimbra-equipa-s.webp 480w, /fotos/coimbra-equipa.webp 562w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.693622), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.693622), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="562" height="422" alt="Equipa de paintball com máscaras entre obstáculos de madeira" data-photo="coimbra-equipa" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a></div>
+    <template data-gallery-more><img src="/fotos/coimbra-mascara.webp" srcset="/fotos/coimbra-mascara-tile.webp 200w, /fotos/coimbra-mascara-xs.webp 360w, /fotos/coimbra-mascara-s.webp 480w, /fotos/coimbra-mascara-mid.webp 640w, /fotos/coimbra-mascara.webp 800w" sizes="100vw" width="800" height="600" alt="Participante de máscara de paintball entre os fetos num pinhal" data-photo="coimbra-mascara" loading="lazy" decoding="async"><img src="/fotos/coimbra-arvore.webp" srcset="/fotos/coimbra-arvore-tile.webp 200w, /fotos/coimbra-arvore-xs.webp 360w, /fotos/coimbra-arvore-s.webp 480w, /fotos/coimbra-arvore.webp 560w" sizes="100vw" width="560" height="420" alt="Jogador de paintball protegido pelo tronco de uma árvore" data-photo="coimbra-arvore" loading="lazy" decoding="async"><img src="/fotos/coimbra-equipa.webp" srcset="/fotos/coimbra-equipa-tile.webp 200w, /fotos/coimbra-equipa-xs.webp 360w, /fotos/coimbra-equipa-s.webp 480w, /fotos/coimbra-equipa.webp 562w" sizes="100vw" width="562" height="422" alt="Equipa de paintball com máscaras entre obstáculos de madeira" data-photo="coimbra-equipa" loading="lazy" decoding="async"></template>
+    <dialog aria-label="Fotografias de Paintball em Coimbra" class="lightbox">
+      <button class="circle" aria-label="Fechar galeria" data-close><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <figure><span data-photo-placeholder hidden></span><figcaption aria-live="polite"></figcaption></figure>
+      <div class="gal-actions"><button class="circle" aria-label="Fotografia anterior" data-prev><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+      
+      <button class="circle" aria-label="Fotografia seguinte" data-next><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+  </section><div class="reading-band"><h2>O que inclui / não inclui</h2><p>Tens acompanhamento, material, proteções, seguro e fotos. Cada jogador recebe 100 bolas. As recargas são pagas à parte.</p></div><h2>O que trazer</h2><p>Escolhe roupa leve e sapatilhas ou botas com boa aderência. Leva água e, se quiseres, uma muda de roupa.</p><div class="reading-band"><h2>Para quem é e nível de dificuldade</h2><p>Jogar em equipa pede atenção às chamadas dos colegas e rapidez de reação. Se preferes resolver pistas sem confronto direto, espreita a caça ao tesouro. Pergunta pelo grau de dificuldade e pelo esforço físico necessário.</p></div><h2>Preços e como reservar</h2><p>Para calcularmos o total, diz-nos por telefone ou por mensagem que horário e que campo preferes. Por cada 25 pessoas que pagam na mesma reserva, uma participa gratuitamente.</p><p>Ao reservar, indica o nome completo, telefone e email do responsável. Se representas uma empresa ou outra entidade, adianta 50% até 5 dias antes e envia o comprovativo por email. Se reservas como particular, pergunta se precisas de dar sinal.</p><p>Se faltares ou desistires nas últimas 24 h sem aviso prévio, podemos cobrar ou reter 50% do valor.</p><p>Por segurança, podemos mudar o percurso ou cancelar a saída se o tempo ou a condição dos participantes o exigirem.</p>
+        
+        <a class="story-link" href="/precos-grupos-jovens/#precos">Preços OTL para grupos de jovens <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        <a class="story-link" href="/paintball-coimbra-gois/">Paintball em Coimbra e Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="story-link" href="/atividades-com-criancas-gois/">Idades mínimas nas atividades com crianças em Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        <a class="story-link" href="/atividades/?tipo=paintball">Comparar opções de paintball</a>
+        
+        
+        
+        
+        
+        <small>Atualizado a <time datetime="2026-12-15">15 de dezembro de 2026</time></small>
+        
+        
+        <div class="reading-band"><section class="faq" tabindex="-1" aria-label="Perguntas frequentes" style="scroll-margin-top:var(--gutter)" id="faq"><h2>Perguntas frequentes</h2>
+    <h3>Podemos jogar num espaço nosso?</h3><p>Propõe o local quando nos contactares. Para sair dos campos de Coimbra, preparamos um orçamento para o teu grupo.</p><h3>Quantos jogos cabem na sessão?</h3><p>A sessão dura 3 h. Pergunta à nossa equipa quantas partidas prevê para o teu grupo nesse tempo.</p><h3>Quantas bolas estão incluídas?</h3><p>Cada pessoa começa com 100 bolas. Mais 100 custam 5 € e uma caixa de 2 000 custa 70 €.</p><h3>O que fica por vossa conta?</h3><p>Tratamos do equipamento de jogo, das proteções, do acompanhamento e do seguro. Também te oferecemos fotografias da sessão.</p>
+  </section></div>
+        <p class="faq-actions"><a href="/atividades/?tipo=grupos">Programas para grupos</a> <a href="/contactos/">Fala com a equipa de Góis</a></p>
+        
+        <div class="booking-end" role="region" aria-label="Planear a saída · Paintball em Coimbra">
+    <span class="dock-price">Desde 24 €</span>
+    <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20reservar%20a%20atividade%20%C2%ABPaintball%20em%20Coimbra%C2%BB.">Reservar pelo WhatsApp</a>
+  </div>
+      </div>
+    </div></article>
+    <section class="wrap pad related"><div class="section-top"><h2>Outras atividades</h2><a class="more" href="/atividades/">Ver todas <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="grid cards compact"><a class="activity-card" data-category="grupos" data-topic="paintball" data-duracao="3" data-tempos="ate3h" data-preco="21.5" data-familia="false" href="/atividades/paintball/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/paintball-muro-pedra-s.avif 480w, /fotos/paintball-muro-pedra-m.avif 800w, /fotos/paintball-muro-pedra-l.avif 1120w, /fotos/paintball-muro-pedra.avif 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/paintball-muro-pedra.webp" srcset="/fotos/paintball-muro-pedra-tile.webp 200w, /fotos/paintball-muro-pedra-s.webp 480w, /fotos/paintball-muro-pedra-m.webp 800w, /fotos/paintball-muro-pedra-l.webp 1120w, /fotos/paintball-muro-pedra.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Jogador de paintball de máscara junto ao muro de pedra, em Relvas · Fotografia ilustrativa" data-photo="paintball-muro-pedra" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-paintball"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-paintball"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Cabreia, Serra da Lousã</span>
+      <h3 id="nome-paintball">Paintball na Aldeia Abandonada</h3>
+      <p>Joga paintball na Aldeia Abandonada, em Góis. <span id="foto-paintball">Fotografia ilustrativa de Relvas.</span></p>
+      <div class="card-foot" id="preco-paintball"><span class="amount" data-review-price="true">Desde 21,50 € <small>por pessoa, com 40 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="grupos" data-duracao="4" data-tempos="meiodia" data-preco="18.5" data-familia="false" href="/atividades/orientacao/">
+    <div class="tile"><img src="/fotos/orientacao-percurso-bussola.webp" srcset="/fotos/orientacao-percurso-bussola-tile.webp 200w, /fotos/orientacao-percurso-bussola-s.webp 480w, /fotos/orientacao-percurso-bussola-m.webp 800w, /fotos/orientacao-percurso-bussola-l.webp 1120w, /fotos/orientacao-percurso-bussola.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1080" alt="Equipa com uma bússola a consultar a folha de percurso numa rua de pedra · Fotografia ilustrativa" data-photo="orientacao-percurso-bussola" loading="lazy" decoding="async"></div>
+    <span class="card-facts" id="dados-orientacao"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 a 4 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-orientacao"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-orientacao">Prova de orientação</h3>
+      <p>Procura balizas na serra com mapa e bússola.</p>
+      <div class="card-foot" id="preco-orientacao"><span class="amount" data-review-price="true">Desde 18,50 € <small>por pessoa, com 20 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="grupos" data-duracao="7.5" data-tempos="dia" data-preco="25" data-familia="false" href="/atividades/caca-ao-tesouro/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/tesouro-ponte-s.avif 480w, /fotos/tesouro-ponte-m.avif 800w, /fotos/tesouro-ponte-l.avif 1120w, /fotos/tesouro-ponte.avif 1600w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx)"><img src="/fotos/tesouro-ponte.webp" srcset="/fotos/tesouro-ponte-tile.webp 200w, /fotos/tesouro-ponte-xs.webp 360w, /fotos/tesouro-ponte-s.webp 480w, /fotos/tesouro-ponte-mid.webp 640w, /fotos/tesouro-ponte-m.webp 800w, /fotos/tesouro-ponte.webp 1600w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1600" height="1200" alt="Passagem suspensa sobre a água junto à ponte de pedra em Góis" data-photo="tesouro-ponte" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-tesouro"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 7 h 30</span>
+    <div class="tile-text">
+      <span class="place" id="local-tesouro"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-tesouro">Caça ao tesouro</h3>
+      <p>Segue pistas pelo Parque do Cerejal e pelas margens do Ceira.</p>
+      <div class="card-foot" id="preco-tesouro"><span class="amount" data-review-price="true">Desde 25 € <small>por pessoa, com 50 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="grupos" data-topic="multiatividades" data-duracao="6" data-tempos="meiodia" data-preco="26.5" data-familia="false" href="/atividades/multiatividades-slide-rapel-escalada/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/cabril-slide-canoas-s.avif 480w, /fotos/cabril-slide-canoas-m.avif 800w, /fotos/cabril-slide-canoas-l.avif 1120w, /fotos/cabril-slide-canoas.avif 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/cabril-slide-canoas.webp" srcset="/fotos/cabril-slide-canoas-tile.webp 200w, /fotos/cabril-slide-canoas-s.webp 480w, /fotos/cabril-slide-canoas-m.webp 800w, /fotos/cabril-slide-canoas-l.webp 1120w, /fotos/cabril-slide-canoas.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Participante em slide sobre o Cabril do Ceira a caminho da margem onde estão as canoas" data-photo="cabril-slide-canoas" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-cabril"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 5 a 6 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-cabril"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-cabril">Slide, rapel e escalada no Cabril do Ceira</h3>
+      <p>Atravessa a garganta do Ceira em slide e descobre o túnel onde nunca passou um comboio.</p>
+      <div class="card-foot" id="preco-cabril"><span class="amount" data-review-price="true">Desde 26,50 € <small>por pessoa</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a></div></section></main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="/" aria-label="TS Aventura · Início"><span class="mark"><img src="/trans-serrano-294.webp" width="294" height="156" alt=""></span>TS Aventura</a><p>Trans Serrano Aventura<br>Rua D. Luís da Silveira, 2 (Bairro S. Paulo),<br>3330-304 Góis</p><a href="mailto:geral@transserrano.com">geral@transserrano.com</a></div>
+    <nav aria-label="Explorar"><a href="/atividades/">Atividades</a><a href="/escolas/">Escolas</a><a href="/grupos/">Grupos</a><a href="/empresas/">Empresas</a><a href="/historias/">Histórias</a><a href="/sobre-nos/">Sobre nós</a><a href="/contactos/">Contactos</a><a href="/expedicoes/">Expedições e rotas culturais</a></nav>
+    <nav aria-label="Planear a saída"><a href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20reservar%20a%20atividade%20%C2%ABPaintball%20em%20Coimbra%C2%BB.">Reservar pelo WhatsApp</a><a href="/vouchers/">Vales-oferta</a><a href="/perguntas-frequentes/">Perguntas frequentes</a><a href="/fichas-preparacao/">Fichas por tema</a><a href="/preparar-a-atividade/">Preparação e seguro</a><a href="/contactos/#encontro">Ponto de encontro</a></nav>
+    <div><p class="label">Fala com a TS Aventura</p><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a><p>Chamada para a rede móvel nacional</p></div>
+  </div>
+  <div class="foot-grid local-footer">
+    <details><summary class="label">Escolhe a tua saída <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Escolhe a tua saída"><a href="/grupos/">Grupos</a><a href="/escolas/">Escolas</a><a href="/preparar-atividade-aquatica/">O que levar para o rio</a><a href="/o-que-fazer-em-gois/">O que fazer em Góis</a><a href="/o-que-fazer-na-lousa/">O que fazer na Lousã e arredores</a><a href="/escalada-espeleologia-gois/">Escalada em Góis e espeleologia em Penela</a></nav>
+  </details>
+    <details><summary class="label">Perto de ti <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Perto de ti"><a href="/onde-ficar/">Onde ficar</a><a href="/canyoning-gois/">Canyoning em Góis</a><a href="/off-road-perto-de-coimbra/">Jipe 4x4 e buggy perto de Coimbra</a><a href="/caminhada-aquatica-gois/">Caminhada aquática em Góis e Arganil</a><a href="/canoagem-perto-de-coimbra/">Canoagem perto de Coimbra</a><a href="/aldeias-do-xisto-lousa-gois/">Aldeias do Xisto na Lousã e em Góis</a><a href="/serra-do-acor-arganil/">Serra do Açor e rios de Arganil</a><a href="/serra-da-estrela/">Serra da Estrela a pé, de jipe ou de carrinha</a><a href="/serra-do-sico/">Serra do Sicó de jipe 4x4 ou carrinha</a><a href="/team-building-perto-de-coimbra/">Atividades para empresas perto de Coimbra, em Góis</a><a href="/btt-e-bicicletas-gois/">BTT e aluguer de bicicletas em Góis</a></nav>
+  </details>
+    <nav aria-label="Rede Trans Serrano"><p class="label">Rede Trans Serrano</p>
+      <a href="/trans-serrano-viagens/">Trans Serrano Viagens</a>
+      <a href="https://transserranoviagens.pt/" rel="noopener">Viagens organizadas da Trans Serrano Viagens</a>
+      <a href="https://www.facebook.com/TransSerranoAventura" rel="noopener">Facebook</a><a href="https://www.instagram.com/trans_serrano/" rel="noopener">Instagram</a><a href="https://www.youtube.com/@transserrano" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+  <div class="foot-row"><a href="/condicoes/">Condições</a><a href="/seguro/">Seguro</a><a href="/privacidade/">Privacidade</a><a href="/cookies/">Cookies</a><a href="/acessibilidade/">Acessibilidade</a><a href="/condicoes/#reclamacoes">Reclamações e RAL</a><button data-cookies>Gerir cookies</button>
+    <a class="circle" href="#topo" aria-label="Voltar ao topo"><svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</div></footer>
+<nav class="mobile-booking call-dock" aria-label="Atalhos">
+    <a href="/atividades/"><svg class="icon i-grid" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg> Atividades</a>
+    <a href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABPaintball%20em%20Coimbra%C2%BB."><svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg> WhatsApp</a>
+    <a class="btn dock-reserve" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20reservar%20a%20atividade%20%C2%ABPaintball%20em%20Coimbra%C2%BB."><span>Reservar</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+<dialog id="cookies" class="cookie-panel" aria-label="Preferências de cookies" aria-describedby="cookies-info cookies-state" style="overflow-wrap:anywhere" hidden>
+    <button class="close-consent circle" aria-label="Fechar preferências"><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <strong style="padding-right:40px">Privacidade e cookies</strong>
+    <p id="cookies-info">A análise de navegação está desligada. Podes guardar a tua preferência para quando estiver disponível. <a href="/cookies/">Política de cookies</a></p>
+    <p id="cookies-state" role="status" aria-atomic="true"></p>
+    <div><button class="btn outline" data-choice="no">Recusar</button>
+    <button class="btn outline" data-choice="yes">Aceitar análise</button></div>
+  </dialog>
+</body></html>

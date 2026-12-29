@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-PT">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b09">
+
+<link rel="icon" type="image/png" href="/simbolo.png">
+<script>
+  {
+    const root=document.documentElement
+    root.classList.add('js-pending')
+    
+    // DOMContentLoaded espera pelo defer, mesmo numa ligação lenta.
+    window.addEventListener('DOMContentLoaded',()=>{
+      if(!root.classList.contains('js-pending'))return
+      const shortcut=document.querySelector('.menu-link:focus')
+      root.classList.remove('js-pending')
+      if(shortcut)document.querySelector('#menu a').focus()
+      
+      
+    },{once:true})
+    
+  }
+  {
+    const root=document.documentElement
+    const events=new AbortController()
+    const show=event=>{
+      if(event.type!=='load' && !event.target.closest?.('.hero-media'))return
+      root.classList.remove('cover-only')
+      events.abort()
+    }
+    for(const type of ['pointerdown','wheel','keydown','click','scroll'])
+      document.addEventListener(type,show,{capture:true,passive:true,signal:events.signal})
+    window.addEventListener('load',show,{signal:events.signal})
+    root.classList.add('cover-only')
+  }
+</script>
+<style>.cover-only .hero-track figure+figure img{display:none}</style>
+<link rel="preload" href="/fonts/BarlowCondensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+<title>Atividades para empresas em Góis | Trans Serrano</title>
+<meta name="description" content="Organiza uma saída de equipa em Góis com orientação, caça ao tesouro no Ceira ou passeio de jipe na Serra da Lousã. Pede uma proposta para a empresa.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.transserranoaventura.com/empresas/">
+<link rel="alternate" hreflang="pt-PT" href="https://www.transserranoaventura.com/empresas/">
+<link rel="alternate" hreflang="x-default" href="https://www.transserranoaventura.com/empresas/">
+<meta property="og:url" content="https://www.transserranoaventura.com/empresas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atividades para empresas em Góis | Trans Serrano">
+<meta property="og:description" content="Organiza uma saída de equipa em Góis com orientação, caça ao tesouro no Ceira ou passeio de jipe na Serra da Lousã. Pede uma proposta para a empresa.">
+<meta property="og:site_name" content="TS Aventura">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atividades para empresas em Góis | Trans Serrano">
+<meta name="twitter:description" content="Organiza uma saída de equipa em Góis com orientação, caça ao tesouro no Ceira ou passeio de jipe na Serra da Lousã. Pede uma proposta para a empresa.">
+<meta property="og:image" content="https://www.transserranoaventura.com/fotos/empresas-equipa.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Colegas reunidos num desafio de grupo ao ar livre">
+<meta name="twitter:image" content="https://www.transserranoaventura.com/fotos/empresas-equipa.webp">
+<meta name="twitter:image:alt" content="Colegas reunidos num desafio de grupo ao ar livre">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.transserranoaventura.com/empresas/#pagina","url":"https://www.transserranoaventura.com/empresas/","name":"Atividades para empresas em Góis | Trans Serrano","description":"Organiza uma saída de equipa em Góis com orientação, caça ao tesouro no Ceira ou passeio de jipe na Serra da Lousã. Pede uma proposta para a empresa.","inLanguage":"pt-PT","isPartOf":{"@id":"https://www.transserranoaventura.com/#site"},"publisher":{"@id":"https://www.transserranoaventura.com/#aventura"},"breadcrumb":{"@id":"https://www.transserranoaventura.com/empresas/#percurso"},"mainEntity":{"@id":"https://www.transserranoaventura.com/empresas/#conteudo"},"hasPart":{"@id":"https://www.transserranoaventura.com/empresas/#faq"}},{"@id":"https://www.transserranoaventura.com/empresas/#percurso","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Início","position":1,"item":"https://www.transserranoaventura.com/"},{"@type":"ListItem","name":"Atividades para empresas em Góis","position":2,"item":"https://www.transserranoaventura.com/empresas/"}]},{"@id":"https://www.transserranoaventura.com/empresas/#conteudo","url":"https://www.transserranoaventura.com/empresas/","description":"Organiza uma saída de equipa em Góis com orientação, caça ao tesouro no Ceira ou passeio de jipe na Serra da Lousã. Pede uma proposta para a empresa.","image":"https://www.transserranoaventura.com/fotos/empresas-equipa.webp","mainEntityOfPage":{"@id":"https://www.transserranoaventura.com/empresas/#pagina"},"@type":"Service","name":"Atividades para empresas em Góis","provider":{"@type":"Organization","@id":"https://www.transserranoaventura.com/#aventura","name":"Trans Serrano Aventura"}},{"@id":"https://www.transserranoaventura.com/empresas/#faq","@type":"FAQPage","inLanguage":"pt-PT","mainEntity":[{"@type":"Question","name":"Que opções há para ficar em terra?","acceptedAnswer":{"@type":"Answer","text":"Na orientação, a equipa percorre a pé os pontos do mapa. Outra opção é conhecer de jipe as aldeias da Serra da Lousã."}},{"@type":"Question","name":"Podemos fazer uma atividade sem competição?","acceptedAnswer":{"@type":"Answer","text":"O passeio pelas Aldeias do Xisto não depende de uma classificação. Para a caça ao tesouro, pergunta se é possível jogar sem resultado final."}},{"@type":"Question","name":"Podemos pedir uma proposta sem saber quantos somos?","acceptedAnswer":{"@type":"Answer","text":"Sim. Dá uma estimativa e pede preços para grupos de vários tamanhos."}},{"@type":"Question","name":"O que devo confirmar antes de reservar?","acceptedAnswer":{"@type":"Answer","text":"Confirma horário, ponto de encontro, preço, condições de pagamento e desistência. Para atividades ao ar livre, pergunta também o que acontece se chover."}}]}]}</script>
+</head>
+<body class="page-business" data-activity="empresas" data-clarity="">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+  <header id="topo" class="main-header" tabindex="-1" style="outline-offset:-4px"><div class="wrap head-inner">
+    <a class="brand" href="/" aria-label="TS Aventura · Início"><span class="mark"><img src="/trans-serrano-294.webp" width="294" height="156" alt=""></span>TS Aventura</a>
+    <nav id="menu" aria-label="Navegação principal" tabindex="-1"><a href="/atividades/">Atividades</a><a href="/escolas/">Escolas</a><a href="/grupos/">Grupos</a><a href="/empresas/" aria-current="page">Empresas</a><a href="/historias/">Histórias</a><a href="/sobre-nos/">Sobre nós</a><a href="/contactos/">Contactos</a>
+      <div class="mobile-links"><a class="btn reserve" href="/como-reservar/?atividade=empresas">Como reservar <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/vouchers/">Vales-oferta</a><a href="/perguntas-frequentes/">Perguntas frequentes</a><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a></div>
+    </nav>
+    <div class="actions">
+      <a class="btn book" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABAtividades%20para%20empresas%C2%BB." aria-label="Perguntar pelo WhatsApp"><span>Perguntar</span> <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="menu-link circle" href="#menu" aria-label="Ir para o menu"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></a>
+      <button class="toggle circle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div></header>
+<main id="conteudo" tabindex="-1"><article>
+    <header class="hero-media" role="region" aria-label="Atividades para empresas" aria-roledescription="carrossel" tabindex="0">
+    <div class="hero-track" tabindex="0" role="region" aria-label="Galeria de fotografias"><figure style="--frame-pos:45% 67%" class="current"><picture><source type="image/avif" srcset="/fotos/empresas-equipa-s.avif 480w, /fotos/empresas-equipa-m.avif 800w, /fotos/empresas-equipa-l.avif 1120w, /fotos/empresas-equipa.avif 1600w" sizes="(max-width:760px) max(100vw, calc(clamp(300px, 40svh, 380px) * 1.333)), 100vw"><img src="/fotos/empresas-equipa.webp" srcset="/fotos/empresas-equipa-tile.webp 200w, /fotos/empresas-equipa-xs.webp 360w, /fotos/empresas-equipa-s.webp 480w, /fotos/empresas-equipa-mid.webp 640w, /fotos/empresas-equipa-m.webp 800w, /fotos/empresas-equipa-l.webp 1120w, /fotos/empresas-equipa.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Colegas reunidos num desafio de grupo ao ar livre" data-photo="empresas-equipa" fetchpriority="high" loading="eager" decoding="async"></picture></figure><figure style="--frame-pos:50% 63%"><picture><source type="image/avif" srcset="/fotos/empresas-slide-piscina-s.avif 480w, /fotos/empresas-slide-piscina-m.avif 800w, /fotos/empresas-slide-piscina-l.avif 1120w, /fotos/empresas-slide-piscina.avif 1920w" sizes="(max-width:760px) max(100vw, calc(clamp(300px, 40svh, 380px) * 1.333)), 100vw"><img src="/fotos/empresas-slide-piscina.webp" srcset="/fotos/empresas-slide-piscina-s.webp 480w, /fotos/empresas-slide-piscina-m.webp 800w, /fotos/empresas-slide-piscina-l.webp 1120w, /fotos/empresas-slide-piscina.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Participante de arnês e capacete em plena descida de slide sobre a piscina · Fotografia ilustrativa" data-photo="empresas-slide-piscina" fetchpriority="low" loading="lazy" decoding="async"></picture></figure><figure style="--frame-pos:68% 23%"><picture><source type="image/avif" srcset="/fotos/empresas-cabo-baixo-s.avif 480w, /fotos/empresas-cabo-baixo-m.avif 800w, /fotos/empresas-cabo-baixo-l.avif 1120w, /fotos/empresas-cabo-baixo.avif 1920w" sizes="(max-width:760px) max(100vw, calc(clamp(300px, 40svh, 380px) * 1.333)), 100vw" media="(min-width: 201px) and (min-resolution: 1dppx), (min-width: 267px) and (min-resolution: 0.75dppx), (min-width: 401px) and (min-resolution: 0.5dppx), (min-width: 801px) and (min-resolution: 0.25dppx)"><img src="/fotos/empresas-cabo-baixo.webp" srcset="/fotos/empresas-cabo-baixo-tile.webp 200w, /fotos/empresas-cabo-baixo-s.webp 480w, /fotos/empresas-cabo-baixo-m.webp 800w, /fotos/empresas-cabo-baixo-l.webp 1120w, /fotos/empresas-cabo-baixo.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Entre as árvores, uma participante atravessa um cabo com as mãos apoiadas no de cima · Fotografia ilustrativa" data-photo="empresas-cabo-baixo" fetchpriority="low" loading="lazy" decoding="async"></picture></figure><figure style="--frame-pos:66% 28%"><img src="/fotos/empresas-slide-varandas.webp" srcset="/fotos/empresas-slide-varandas-s.webp 480w, /fotos/empresas-slide-varandas-m.webp 800w, /fotos/empresas-slide-varandas-l.webp 1120w, /fotos/empresas-slide-varandas.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Participante em slide com as varandas de um edifício ao fundo · Fotografia ilustrativa" data-photo="empresas-slide-varandas" fetchpriority="low" loading="lazy" decoding="async"></figure></div>
+    <div class="hero-tools wrap">
+      <a href="/fotos/empresas-equipa.webp" data-open-gallery><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span data-js-only>Ver 5 fotos</span><span class="hero-enlarge">Ampliar capa</span></a>
+      <button class="hero-pause paused" aria-label="Reproduzir apresentação" data-js-only></button>
+    </div>
+    <span class="sr" aria-live="polite" aria-atomic="true"></span>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-title">
+          <h1>Atividades para empresas em Góis</h1>
+          <div class="hero-price"><strong>Preço sob consulta</strong></div>
+          
+        </div>
+        <div class="hero-buttons">
+          <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABAtividades%20para%20empresas%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+          <a class="btn outline" href="/contactos/?atividade=empresas">Contactos</a>
+          <small class="registration">Trans Serrano · RNAAT n.º 24</small>
+        </div>
+        <div class="hero-controls" data-js-only>
+          <button class="circle" aria-label="Foto anterior"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <div class="hero-dots"><button class="hero-dot" aria-label="Ir para a foto 1" aria-current="true"></button><button class="hero-dot" aria-label="Ir para a foto 2"></button><button class="hero-dot" aria-label="Ir para a foto 3"></button><button class="hero-dot" aria-label="Ir para a foto 4"></button></div>
+          <button class="circle" aria-label="Foto seguinte"><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </header>
+    
+    <div class="detail-cover">
+      <div class="wrap detail-summary">
+        <div class="detail-copy">
+          <div class="trail"><a class="back" href="/atividades/"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Atividades</a>
+          <span class="label"><svg class="icon i-group" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20v-1a6 6 0 0 1 12 0v1M11.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM15 4a3.5 3.5 0 0 1 0 7m2 2a6 6 0 0 1 5 6v1"/></svg>Grupos</span></div>
+          <p class="intro">Quem lê o mapa e quem pega na pagaia? Traz a tua equipa a Góis para uma caça ao tesouro junto ao Ceira, desde 25 € por pessoa, com 50 pessoas. Se tens 3 h, sobe à Serra da Lousã desde 210 € por jipe.</p>
+          <div class="jump"><a href="#percurso">Programas <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a href="#faq">Perguntas frequentes <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap detail-grid pad">
+      <aside id="planear" tabindex="-1" class="book-panel" aria-label="Planear a atividade" data-review-price="false">
+      <strong>Preço sob consulta</strong>
+      <p>Indica a data, o número de participantes e o tempo disponível em Góis.</p>
+      
+      <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABAtividades%20para%20empresas%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Ligar +351 961 787 772</a>
+      <small class="registration">Trans Serrano · RNAAT n.º 24</small>
+      <dl><div><dt>Com mapa</dt><dd>Prova de orientação</dd></div><div><dt>Junto ao Ceira</dt><dd>Caça ao tesouro</dd></div><div><dt>Passeio de jipe</dt><dd>Aldeias do Xisto</dd></div></dl>
+      <a class="fine" href="/condicoes/">Condições da reserva</a>
+    </aside>
+      <div class="prose">
+        <h2 id="percurso" tabindex="-1" style="scroll-margin-top:var(--gutter)">Escolher a atividade</h2><p>Na prova de orientação em Góis, a equipa procura balizas com mapa e decide o trajeto. Uma encosta pode tornar um atalho mais demorado do que parece.</p><p>Na caça ao tesouro, as pistas levam a equipa até ao Ceira. Alguns participantes podem remar e outros resolver provas em terra. Pergunta como se dividem as tarefas.</p><p>De jipe, podes visitar 2 Aldeias do Xisto em meio dia ou 3 a 4 no programa de 6 h.</p><section class="gallery" aria-label="Galeria de fotografias">
+    <p>Slide sobre a piscina.</p>
+    <div class="photo-grid"><a href="/fotos/empresas-piscina.webp" class="tile" data-gallery="1" aria-label="Ampliar fotografia · Participante de arnês e capacete em plena descida de slide sobre a piscina · Fotografia ilustrativa"><img src="/fotos/empresas-piscina.webp" srcset="/fotos/empresas-piscina-tile.webp 200w, /fotos/empresas-piscina-xs.webp 360w, /fotos/empresas-piscina-s.webp 480w, /fotos/empresas-piscina-m.webp 800w, /fotos/empresas-piscina.webp 1600w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.694444), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.694444), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="1600" height="1200" alt="Participante de arnês e capacete em plena descida de slide sobre a piscina · Fotografia ilustrativa" data-photo="empresas-piscina" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/empresas-percurso.webp" class="tile" data-gallery="4" aria-label="Ampliar fotografia · Participante suspenso sobre a piscina numa prova de equipa"><img src="/fotos/empresas-percurso.webp" srcset="/fotos/empresas-percurso-tile.webp 200w, /fotos/empresas-percurso-xs.webp 360w, /fotos/empresas-percurso-s.webp 480w, /fotos/empresas-percurso-m.webp 800w, /fotos/empresas-percurso.webp 1600w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.694444), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.694444), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="1600" height="1200" alt="Participante suspenso sobre a piscina numa prova de equipa" data-photo="empresas-percurso" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a></div>
+    <template data-gallery-more><img src="/fotos/empresas-percurso.webp" srcset="/fotos/empresas-percurso-tile.webp 200w, /fotos/empresas-percurso-xs.webp 360w, /fotos/empresas-percurso-s.webp 480w, /fotos/empresas-percurso-m.webp 800w, /fotos/empresas-percurso.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Participante suspenso sobre a piscina numa prova de equipa" data-photo="empresas-percurso" loading="lazy" decoding="async"></template>
+    <dialog aria-label="Fotografias de Atividades para empresas" class="lightbox">
+      <button class="circle" aria-label="Fechar galeria" data-close><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <figure><span data-photo-placeholder hidden></span><figcaption aria-live="polite"></figcaption></figure>
+      <div class="gal-actions"><button class="circle" aria-label="Fotografia anterior" data-prev><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+      
+      <button class="circle" aria-label="Fotografia seguinte" data-next><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+  </section><div class="reading-band"><h2>O que organizamos em Góis</h2><p>Em 2006 fizemos o primeiro passeio de jipe pelas Aigras e pela Pena. Hoje a lotação máxima varia de 4 a 8 passageiros por jipe. O guia conduz e o seguro de acidentes pessoais está incluído.</p><p>Na caça ao tesouro, pergunta quanto tempo dura a prova e se inclui seguro. Pede transporte, almoço e alojamento na proposta.</p></div><h2>Pedir um orçamento</h2><p>Diz-nos a que horas termina a reunião em Góis e quando parte o autocarro. Assim contamos o tempo das deslocações. Indica também se alguém prefere evitar alturas ou ficar em terra.</p><p>Se ainda não sabes quantos vêm, pede à equipa de Góis uma proposta para 2 tamanhos de grupo.</p><nav aria-label="Fichas dos programas"><ul><li><a href="/atividades/orientacao/">Prova de orientação em Góis</a></li><li><a href="/atividades/caca-ao-tesouro/">Caça ao tesouro em Góis, junto ao Ceira</a></li><li><a href="/atividades/jipe-serra-da-lousa/">Passeio de jipe 4×4 na Serra da Lousã</a></li></ul>
+    <a href="/atividades/?tipo=grupos">Ver as atividades para grupos</a></nav>
+        
+        <p>Para uma saída de vários dias com a tua equipa, pede uma <a href="/expedicoes/">expedição com estadia e refeições</a>.</p><p>Se organizas uma saída com jovens, consulta os <a class="more" href="/precos-grupos-jovens/">preços por tamanho do grupo</a>.</p>
+        <a class="story-link" href="/atividades/catering-luisa/">Catering da Luísa para grupos <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="story-link" href="/team-building-perto-de-coimbra/">Atividades para empresas perto de Coimbra, em Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        
+        
+        
+        
+        
+        
+        <small>Atualizado a <time datetime="2026-12-15">15 de dezembro de 2026</time></small>
+        
+        
+        <div class="reading-band"><section class="faq" tabindex="-1" aria-label="Perguntas frequentes" style="scroll-margin-top:var(--gutter)" id="faq"><h2>Perguntas frequentes</h2>
+    <h3>Que opções há para ficar em terra?</h3><p>Na orientação, a equipa percorre a pé os pontos do mapa. Outra opção é conhecer de jipe as aldeias da Serra da Lousã.</p><h3>Podemos fazer uma atividade sem competição?</h3><p>O passeio pelas Aldeias do Xisto não depende de uma classificação. Para a caça ao tesouro, pergunta se é possível jogar sem resultado final.</p><h3>Podemos pedir uma proposta sem saber quantos somos?</h3><p>Sim. Dá uma estimativa e pede preços para grupos de vários tamanhos.</p><h3>O que devo confirmar antes de reservar?</h3><p>Confirma horário, ponto de encontro, preço, condições de pagamento e desistência. Para atividades ao ar livre, pergunta também o que acontece se chover.</p>
+  </section></div>
+        
+        
+        <div class="booking-end" role="region" aria-label="Planear a saída · Atividades para empresas">
+    <span class="dock-price">Preço sob consulta</span>
+    <a class="btn" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABAtividades%20para%20empresas%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação</a>
+  </div>
+      </div>
+    </div></article>
+    <section class="wrap pad related"><div class="section-top"><h2>Outras atividades</h2><a class="more" href="/atividades/">Ver todas <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="grid cards compact"><a class="activity-card" data-category="grupos" data-duracao="4" data-tempos="meiodia" data-preco="18.5" data-familia="false" href="/atividades/orientacao/">
+    <div class="tile"><img src="/fotos/orientacao-percurso-bussola.webp" srcset="/fotos/orientacao-percurso-bussola-tile.webp 200w, /fotos/orientacao-percurso-bussola-s.webp 480w, /fotos/orientacao-percurso-bussola-m.webp 800w, /fotos/orientacao-percurso-bussola-l.webp 1120w, /fotos/orientacao-percurso-bussola.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1080" alt="Equipa com uma bússola a consultar a folha de percurso numa rua de pedra · Fotografia ilustrativa" data-photo="orientacao-percurso-bussola" loading="lazy" decoding="async"></div>
+    <span class="card-facts" id="dados-orientacao"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 a 4 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-orientacao"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-orientacao">Prova de orientação</h3>
+      <p>Procura balizas na serra com mapa e bússola.</p>
+      <div class="card-foot" id="preco-orientacao"><span class="amount" data-review-price="true">Desde 18,50 € <small>por pessoa, com 20 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="grupos" data-duracao="7.5" data-tempos="dia" data-preco="25" data-familia="false" href="/atividades/caca-ao-tesouro/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/tesouro-ponte-s.avif 480w, /fotos/tesouro-ponte-m.avif 800w, /fotos/tesouro-ponte-l.avif 1120w, /fotos/tesouro-ponte.avif 1600w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx)"><img src="/fotos/tesouro-ponte.webp" srcset="/fotos/tesouro-ponte-tile.webp 200w, /fotos/tesouro-ponte-xs.webp 360w, /fotos/tesouro-ponte-s.webp 480w, /fotos/tesouro-ponte-mid.webp 640w, /fotos/tesouro-ponte-m.webp 800w, /fotos/tesouro-ponte.webp 1600w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1600" height="1200" alt="Passagem suspensa sobre a água junto à ponte de pedra em Góis" data-photo="tesouro-ponte" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-tesouro"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 7 h 30</span>
+    <div class="tile-text">
+      <span class="place" id="local-tesouro"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-tesouro">Caça ao tesouro</h3>
+      <p>Segue pistas pelo Parque do Cerejal e pelas margens do Ceira.</p>
+      <div class="card-foot" id="preco-tesouro"><span class="amount" data-review-price="true">Desde 25 € <small>por pessoa, com 50 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="4x4" data-duracao="6" data-tempos="ate3h meiodia dia" data-preco="210" data-familia="false" href="/atividades/jipe-serra-da-lousa/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/jipe-grupo-tejadilho-s.avif 480w, /fotos/jipe-grupo-tejadilho-m.avif 800w, /fotos/jipe-grupo-tejadilho-l.avif 1120w, /fotos/jipe-grupo-tejadilho.avif 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/jipe-grupo-tejadilho.webp" srcset="/fotos/jipe-grupo-tejadilho-tile.webp 200w, /fotos/jipe-grupo-tejadilho-s.webp 480w, /fotos/jipe-grupo-tejadilho-m.webp 800w, /fotos/jipe-grupo-tejadilho-l.webp 1120w, /fotos/jipe-grupo-tejadilho.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Grupo de camisolas às riscas junto ao jipe e no tejadilho, no alto da Serra da Lousã" data-photo="jipe-grupo-tejadilho" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-jipe"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 h ou 6 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-jipe"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Serra da Lousã</span>
+      <h3 id="nome-jipe">Jipe 4×4 na Serra da Lousã</h3>
+      <p>Passeio de jipe de 3 h ou 6 h na Serra da Lousã.</p>
+      <div class="card-foot" id="preco-jipe"><span class="amount" data-review-price="true">Desde 210 € <small>por jipe</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="agua" data-duracao="5" data-tempos="meiodia" data-preco="40" data-familia="true" href="/atividades/canyoning-ribeira-da-pena/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/pena-passagem-agua-s.avif 480w, /fotos/pena-passagem-agua-m.avif 800w, /fotos/pena-passagem-agua-l.avif 1120w, /fotos/pena-passagem-agua.avif 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx), (max-width:639px) and (resolution &gt; calc(200px / 92vw * 1dppx))"><img src="/fotos/pena-passagem-agua.webp" srcset="/fotos/pena-passagem-agua-tile.webp 200w, /fotos/pena-passagem-agua-s.webp 480w, /fotos/pena-passagem-agua-m.webp 800w, /fotos/pena-passagem-agua-l.webp 1120w, /fotos/pena-passagem-agua.webp 1920w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1556" alt="Dois participantes de capacete descem entre as rochas da Ribeira da Pena com a água a correr" data-photo="pena-passagem-agua" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-pena"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> Cerca de 4 a 5 h · A partir dos 12 anos</span>
+    <div class="tile-text">
+      <span class="place" id="local-pena"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-pena">Canyoning na Ribeira da Pena</h3>
+      <p>Nada de poço em poço ao som das cascatas e desliza pelos escorregas naturais da Pena.</p>
+      <div class="card-foot" id="preco-pena"><span class="amount" data-review-price="true">Desde 40 € <small>por pessoa, com 20 pessoas</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a></div></section></main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="/" aria-label="TS Aventura · Início"><span class="mark"><img src="/trans-serrano-294.webp" width="294" height="156" alt=""></span>TS Aventura</a><p>Trans Serrano Aventura<br>Rua D. Luís da Silveira, 2 (Bairro S. Paulo),<br>3330-304 Góis</p><a href="mailto:geral@transserrano.com">geral@transserrano.com</a></div>
+    <nav aria-label="Explorar"><a href="/atividades/">Atividades</a><a href="/escolas/">Escolas</a><a href="/grupos/">Grupos</a><a href="/empresas/" aria-current="page">Empresas</a><a href="/historias/">Histórias</a><a href="/sobre-nos/">Sobre nós</a><a href="/contactos/">Contactos</a><a href="/expedicoes/">Expedições e rotas culturais</a></nav>
+    <nav aria-label="Planear a saída"><a href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABAtividades%20para%20empresas%C2%BB." aria-label="Pedir informação por WhatsApp" title="Pedir informação por WhatsApp">Pedir informação</a><a href="/vouchers/">Vales-oferta</a><a href="/perguntas-frequentes/">Perguntas frequentes</a><a href="/fichas-preparacao/">Fichas por tema</a><a href="/preparar-a-atividade/">Preparação e seguro</a><a href="/contactos/#encontro">Ponto de encontro</a></nav>
+    <div><p class="label">Fala com a TS Aventura</p><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a><p>Chamada para a rede móvel nacional</p></div>
+  </div>
+  <div class="foot-grid local-footer">
+    <details><summary class="label">Escolhe a tua saída <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Escolhe a tua saída"><a href="/grupos/">Grupos</a><a href="/escolas/">Escolas</a><a href="/preparar-atividade-aquatica/">O que levar para o rio</a><a href="/o-que-fazer-em-gois/">O que fazer em Góis</a><a href="/o-que-fazer-na-lousa/">O que fazer na Lousã e arredores</a><a href="/atividades-com-criancas-gois/">Atividades com crianças em Góis</a><a href="/escalada-espeleologia-gois/">Escalada em Góis e espeleologia em Penela</a></nav>
+  </details>
+    <details><summary class="label">Perto de ti <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Perto de ti"><a href="/onde-ficar/">Onde ficar</a><a href="/canyoning-gois/">Canyoning em Góis</a><a href="/off-road-perto-de-coimbra/">Jipe 4x4 e buggy perto de Coimbra</a><a href="/caminhada-aquatica-gois/">Caminhada aquática em Góis e Arganil</a><a href="/canoagem-perto-de-coimbra/">Canoagem perto de Coimbra</a><a href="/aldeias-do-xisto-lousa-gois/">Aldeias do Xisto na Lousã e em Góis</a><a href="/paintball-coimbra-gois/">Paintball em Coimbra e Góis</a><a href="/serra-do-acor-arganil/">Serra do Açor e rios de Arganil</a><a href="/serra-da-estrela/">Serra da Estrela a pé, de jipe ou de carrinha</a><a href="/serra-do-sico/">Serra do Sicó de jipe 4x4 ou carrinha</a><a href="/team-building-perto-de-coimbra/">Atividades para empresas perto de Coimbra, em Góis</a><a href="/btt-e-bicicletas-gois/">BTT e aluguer de bicicletas em Góis</a></nav>
+  </details>
+    <nav aria-label="Rede Trans Serrano"><p class="label">Rede Trans Serrano</p>
+      <a href="/trans-serrano-viagens/">Trans Serrano Viagens</a>
+      <a href="https://transserranoviagens.pt/" rel="noopener">Viagens organizadas da Trans Serrano Viagens</a>
+      <a href="https://www.facebook.com/TransSerranoAventura" rel="noopener">Facebook</a><a href="https://www.instagram.com/trans_serrano/" rel="noopener">Instagram</a><a href="https://www.youtube.com/@transserrano" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+  <div class="foot-row"><a href="/condicoes/">Condições</a><a href="/seguro/">Seguro</a><a href="/privacidade/">Privacidade</a><a href="/cookies/">Cookies</a><a href="/acessibilidade/">Acessibilidade</a><a href="/condicoes/#reclamacoes">Reclamações e RAL</a><button data-cookies>Gerir cookies</button>
+    <a class="circle" href="#topo" aria-label="Voltar ao topo"><svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</div></footer>
+<nav class="mobile-booking call-dock" aria-label="Atalhos">
+    <a href="/atividades/"><svg class="icon i-grid" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg> Atividades</a>
+    <a href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Ligar</a>
+    <a class="btn dock-reserve" href="https://wa.me/351961787772?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20%C2%ABAtividades%20para%20empresas%C2%BB." aria-label="Perguntar pelo WhatsApp"><span>Perguntar</span> <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+  </nav>
+<dialog id="cookies" class="cookie-panel" aria-label="Preferências de cookies" aria-describedby="cookies-info cookies-state" style="overflow-wrap:anywhere" hidden>
+    <button class="close-consent circle" aria-label="Fechar preferências"><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <strong style="padding-right:40px">Privacidade e cookies</strong>
+    <p id="cookies-info">A análise de navegação está desligada. Podes guardar a tua preferência para quando estiver disponível. <a href="/cookies/">Política de cookies</a></p>
+    <p id="cookies-state" role="status" aria-atomic="true"></p>
+    <div><button class="btn outline" data-choice="no">Recusar</button>
+    <button class="btn outline" data-choice="yes">Aceitar análise</button></div>
+  </dialog>
+</body></html>
