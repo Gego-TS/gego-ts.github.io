@@ -496,6 +496,51 @@ function chooser(){
   form.hidden=false
   categories.hidden=true
 }
+// Cada barra ocupa o espaço da própria faixa, sem alterar os pontos de encaixe.
+function stripProgress(){
+  const motion=matchMedia('(prefers-reduced-motion: reduce)')
+  for(const strip of all('.hero-track,.page-home .filters,.filter-types,.map-cards,.map-filters')){
+    let native
+    function draw(){
+      const width=strip.scrollWidth
+      if(motion.matches || !width)return
+      const left=Math.max(0,Math.min(strip.scrollLeft,width-strip.clientWidth))
+      strip.style.setProperty('--fraction',(strip.clientWidth+left)/width)
+    }
+    function measure(){
+      const width=strip.clientWidth
+      const enabled=!motion.matches && width>0 && strip.scrollWidth>width+1
+      strip.classList.toggle('progress-strip',enabled)
+      if(!enabled)return
+      strip.style.setProperty('--strip-gap',(parseFloat(getComputedStyle(strip).columnGap)||0)+'px')
+      if(native===undefined){
+        // Alguns motores aceitam a sintaxe mas não ligam o pseudo-elemento à faixa.
+        native=CSS.supports('animation-timeline:scroll(nearest inline)')
+        if(native){
+          strip.classList.add('native-progress')
+          native=strip.getAnimations({subtree:true}).some(a=>
+            a.animationName==='strip-progress' && a.timeline?.source===strip)
+        }
+        if(!native){
+          strip.classList.remove('native-progress')
+          strip.addEventListener('scroll',draw,{passive:true})
+        }
+      }
+      if(native)strip.style.setProperty('--fraction',width/strip.scrollWidth)
+      else draw()
+    }
+    motion.addEventListener('change',measure)
+    if(typeof ResizeObserver==='function'){
+      const sizes=new ResizeObserver(measure)
+      sizes.observe(strip)
+      // Também deteta filtros do mapa e mudanças de largura da letra.
+      for(const item of strip.children)sizes.observe(item)
+    }else{
+      measure()
+      window.addEventListener('resize',measure)
+    }
+  }
+}
 function reveals(){
   const motion=matchMedia('(prefers-reduced-motion: reduce)')
   if(motion.matches||typeof IntersectionObserver!=='function')return
@@ -516,31 +561,50 @@ function reveals(){
     el.classList.add('reveal')
     observer.observe(el)
   }
-  // Os cartões já estão visíveis. Animar uma única vez, só se vierem de baixo
-  // do ecrã, sem tocar nos candidatos a LCP nem depender do prazo das secções.
+  // Só entram elementos vistos primeiro abaixo do ecrã. O preço tem a sua
+  // própria entrada, mesmo quando o cartão é mais alto do que a área visível.
   const below=new WeakSet()
-  const cards=new IntersectionObserver(entries=>{
+  const arrivals=new IntersectionObserver(entries=>{
     const arriving=[]
-    for(const {target,isIntersecting,boundingClientRect} of entries){
+    let previous,delay=0
+    for(const entry of entries){
+      const {target,isIntersecting,boundingClientRect}=entry
       if(!isIntersecting){
         if(boundingClientRect.top>=innerHeight) below.add(target)
         continue
       }
-      cards.unobserve(target)
+      arrivals.unobserve(target)
+      if(target.matches('img')){
+        target.classList.add('in-frame')
+        continue
+      }
+      if(target.matches('.amount')){
+        target.classList.add('popping')
+        setTimeout(()=>target.classList.remove('popping'),1100)
+        continue
+      }
       if(!below.has(target) || target.matches(':focus-within'))continue
-      target.style.setProperty('--delay',Math.min(arriving.length,3)*65+'ms')
+      const sameRow=previous && previous.target.parentElement===target.parentElement &&
+        Math.abs(previous.boundingClientRect.top-boundingClientRect.top)<2
+      delay=sameRow?Math.min(delay+90,270):0
+      previous=entry
+      target.style.setProperty('--delay',delay+'ms')
       target.classList.add('arriving')
       arriving.push(target)
     }
-    // Evitar repetir a entrada ao mudar de filtro ou ao sair com Tab.
+    // A animação termina por si. Limpar também se o navegador a cancelar.
     if(arriving.length) setTimeout(()=>{
-      for(const card of arriving){
-        card.classList.remove('arriving')
-        card.style.removeProperty('--delay')
+      for(const el of arriving){
+        el.classList.remove('arriving')
+        el.style.removeProperty('--delay')
       }
-    },1000)
-  },{threshold:0})
-  for(const card of all('main .activity-card')) cards.observe(card)
+    },1100)
+  },{threshold:0,rootMargin:innerWidth<720?'0px 0px -76px 0px':'0px'})
+  const targets='h2:not(.sr),.activity-card,.story,.local-card,.photo-grid .tile,.amount'
+  const photos='.group-feature>img,.feature-image img,.programme-photo img,.practical figure img'
+  for(const el of all('main :is('+targets+','+photos+')')){
+    arrivals.observe(el)
+  }
   // O valor final fica sempre acessível. Só os quadros intermédios são decorativos.
   const counters=all('[data-count]').map(el=>{
     const visual=document.createElement('span')
@@ -567,7 +631,7 @@ function reveals(){
   }
   if(counters.length)frame=requestAnimationFrame(tick)
   motion.addEventListener('change',()=>{
-    cards.disconnect()
+    arrivals.disconnect()
     showAll()
     finish()
   },{once:true})
@@ -774,6 +838,8 @@ function heroMedia() {
   hero.onpointerleave=()=>{hover=false;update()}
   pause.onclick=()=>{
     if (pause.hidden) return
+    // Depois de iniciar a apresentação, a pausa controla também o zoom.
+    hero.classList.toggle('slideshow',true)
     stopped=!stopped
     hover=false
     update()
@@ -1522,3 +1588,4 @@ booking()
 privacy()
 footerGroups()
 lazyMaps()
+stripProgress()
