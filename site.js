@@ -516,6 +516,31 @@ function reveals(){
     el.classList.add('reveal')
     observer.observe(el)
   }
+  // Os cartões já estão visíveis. Animar uma única vez, só se vierem de baixo
+  // do ecrã, sem tocar nos candidatos a LCP nem depender do prazo das secções.
+  const below=new WeakSet()
+  const cards=new IntersectionObserver(entries=>{
+    const arriving=[]
+    for(const {target,isIntersecting,boundingClientRect} of entries){
+      if(!isIntersecting){
+        if(boundingClientRect.top>=innerHeight) below.add(target)
+        continue
+      }
+      cards.unobserve(target)
+      if(!below.has(target) || target.matches(':focus-within'))continue
+      target.style.setProperty('--delay',Math.min(arriving.length,3)*65+'ms')
+      target.classList.add('arriving')
+      arriving.push(target)
+    }
+    // Evitar repetir a entrada ao mudar de filtro ou ao sair com Tab.
+    if(arriving.length) setTimeout(()=>{
+      for(const card of arriving){
+        card.classList.remove('arriving')
+        card.style.removeProperty('--delay')
+      }
+    },1000)
+  },{threshold:0})
+  for(const card of all('main .activity-card')) cards.observe(card)
   // O valor final fica sempre acessível. Só os quadros intermédios são decorativos.
   const counters=all('[data-count]').map(el=>{
     const visual=document.createElement('span')
@@ -542,6 +567,7 @@ function reveals(){
   }
   if(counters.length)frame=requestAnimationFrame(tick)
   motion.addEventListener('change',()=>{
+    cards.disconnect()
     showAll()
     finish()
   },{once:true})
