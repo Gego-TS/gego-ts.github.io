@@ -993,7 +993,7 @@ html:not(.js) :is([data-cookies],.toggle,[data-copy],[data-js-only]:not(.hero-co
     to{opacity:1;transform:translateY(0)}
   }
   .js .arriving:not(:focus-within){
-    animation:card-in .72s cubic-bezier(.18,.72,.24,1) var(--delay,0ms) backwards
+    animation:card-in .45s cubic-bezier(.18,.72,.24,1) var(--delay,0ms) backwards
   }
   .js h2.arriving:not(:focus-within){animation-name:heading-in;animation-duration:.64s}
 
@@ -1394,6 +1394,13 @@ html:not(.js) .map-credits,.map-failed+.map-credits{display:none}
   .head-inner{--head-pad:6px}
   .actions .btn{padding-inline:9px}
 }
+@media(max-width:390px){
+  .actions .book[aria-label^="Pedir preço"]{padding-inline:9px}
+}
+@media(max-width:379px){
+  .actions .book[aria-label^="Pedir preço"]{padding-inline:7px}
+  .actions .book[aria-label^="Pedir preço"] .icon{display:none}
+}
 .call-dock,.booking-end{display:none}
 @media screen and (max-width:719px){
   html{
@@ -1416,6 +1423,7 @@ html:not(.js) .map-credits,.map-failed+.map-credits{display:none}
   .call-dock a:nth-child(2){margin-inline:auto}
   .call-dock .icon{width:20px;height:20px}
   .call-dock .btn{min-height:44px;padding-inline:min(18px,4vw);gap:7px;font-size:.8125rem}
+  .call-dock .dock-reserve[aria-label^="Pedir preço"]{white-space:nowrap;padding-inline:min(14px,3vw)}
   .call-dock.over-table:not(:focus-within),body:has(.main-header.open,dialog[open],.maplibregl-pseudo-fullscreen) .call-dock{visibility:hidden}
   .booking-end{display:grid;gap:10px;text-align:center;padding:20px 0}
   .dock-price{font-weight:750;color:var(--lime)}

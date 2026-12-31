@@ -152,7 +152,10 @@ function homeFilms() {
     video.onplay=video.onpause=sync
     video.onerror=()=>{
       controls.hidden=true
-      if(hero) video.hidden=true
+      if(hero) {
+        video.hidden=true
+        $('.hero-photo source[media]')?.remove()
+      }
       else {
         const poster=document.createElement('img')
         poster.src=video.poster
@@ -586,7 +589,7 @@ function reveals(){
       if(!below.has(target) || target.matches(':focus-within'))continue
       const sameRow=previous && previous.target.parentElement===target.parentElement &&
         Math.abs(previous.boundingClientRect.top-boundingClientRect.top)<2
-      delay=sameRow?Math.min(delay+90,270):0
+      delay=sameRow?Math.min(delay+50,150):0
       previous=entry
       target.style.setProperty('--delay',delay+'ms')
       target.classList.add('arriving')
