@@ -1,6 +1,9 @@
 /* Góis · tokens comuns às páginas de percurso, arquivo e leitura */
 @font-face{font-family:"Barlow Condensed";src:url("/fonts/BarlowCondensed.woff2") format("woff2"),url("/fonts/BarlowCondensed.ttf") format("truetype");font-weight:800;font-display:swap}
 @font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans.woff2") format("woff2"),url("/fonts/PlusJakartaSans.ttf") format("truetype");font-weight:200 800;font-display:swap}
+/* Descarregar as fontes completas apenas se o texto exigir outros caracteres. */
+@font-face{font-family:"Barlow Condensed";src:url("/fonts/BarlowCondensed-latin.woff2") format("woff2");font-weight:800;font-display:swap;unicode-range:U+0020-007E,U+A0,U+AA-AB,U+B0,U+B7,U+BA-BB,U+C0-FF,U+2010-2026,U+2039-203A,U+20AC,U+2197,U+2212}
+@font-face{font-family:"Plus Jakarta Sans";src:url("/fonts/PlusJakartaSans-latin.woff2") format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0020-007E,U+A0,U+AA-AB,U+B0,U+B7,U+BA-BB,U+C0-FF,U+2010-2026,U+2039-203A,U+20AC,U+2197,U+2212}
 :root{
   /* Logótipo, superfícies e contraste */
   --lime:#a3e635;--green:var(--lime);--blue:#3CA9E1;--sky:#6ED0F7;

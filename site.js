@@ -55,10 +55,12 @@ function navigation() {
     if (!header.contains(e.target)) openMenu(false)
     if (mobile.matches) requestAnimationFrame(showFocus)
   })
-  let width=innerWidth
+  let width
   window.addEventListener('resize',()=>{
-    if (mobile.matches && (width!==innerWidth || header.classList.contains('open'))) requestAnimationFrame(showFocus)
-    width=innerWidth
+    if(document.activeElement===document.body)return
+    const next=innerWidth
+    if (mobile.matches && (width!==next || header.classList.contains('open'))) requestAnimationFrame(showFocus)
+    width=next
   })
   const actions=$('.actions')
   const order=()=>{
@@ -109,24 +111,19 @@ function homeFilms() {
     link.href=steps[i].dataset.clipUrl
     $('.scene-count').style.setProperty('--progress',((i+1)*100/steps.length)+'%')
   }
-  select(0)
   banner.ontimeupdate=()=>{
     const i=steps.findLastIndex(step=>Number(step.dataset.clipSeek)<=banner.currentTime)
     if(i>=0 && index!==i) select(i)
   }
-  function move(delta) {
-    if(motion.matches || !banner.src || banner.readyState<1)return
-    select((index+delta+steps.length)%steps.length)
-    banner.currentTime=Number(steps[index].dataset.clipSeek)
-  }
-  for(const button of all('[data-step]'))button.onclick=()=>move(Number(button.dataset.step))
-  photoKeys($('.cinema'),move,'button[data-step]')
   for(const video of [banner,...all('[data-film]')]) {
     const hero=video===banner
     const button=hero?$('[data-video-toggle]'):$('[aria-controls="'+video.id+'"]')
     const controls=hero?$('.cinema'):button
-    let visible=hero || typeof IntersectionObserver!=='function'
+    // O cartaz já está no HTML. Deixar o navegador dispor a página antes
+    // de pedir o filme e evitar a transferência ao entrar por uma âncora.
+    let visible=typeof IntersectionObserver!=='function'
     let stopped=false
+    let waiting=hero
     const sync=()=>{
       button.setAttribute('aria-label',video.paused?'Reproduzir vídeo':'Pausar vídeo')
       if(hero){
@@ -146,6 +143,7 @@ function homeFilms() {
         return
       }
       if(!visible || document.hidden || stopped || video.hidden) return video.pause()
+      if(waiting)return
       const src=hero?(mobile.matches?video.dataset.srcMobile:video.dataset.srcDesktop):video.dataset.film
       if(video.getAttribute('src')!==src){
         if(hero)video.poster=posters[mobile.matches?0:1].srcset
@@ -169,7 +167,35 @@ function homeFilms() {
         stopped=true
       }
     }
-    button.onclick=()=>{stopped=!video.paused;update()}
+    button.onclick=()=>{
+      stopped=!video.paused
+      waiting=false
+      update()
+    }
+    if(hero){
+      // O cartaz tem prioridade. Um gesto pode antecipar o arranque automático.
+      const start=()=>{
+        if(!waiting)return
+        waiting=false
+        update()
+      }
+      const afterLoad=()=>{
+        if(window.requestIdleCallback)window.requestIdleCallback(start,{timeout:500})
+        else requestAnimationFrame(start)
+      }
+      if(document.readyState==='complete')afterLoad()
+      else window.addEventListener('load',afterLoad,{once:true})
+      const move=delta=>{
+        if(motion.matches || video.hidden)return
+        start()
+        if(!video.src)return
+        select((index+delta+steps.length)%steps.length)
+        // Antes dos metadados, currentTime define o ponto de arranque.
+        video.currentTime=Number(steps[index].dataset.clipSeek)
+      }
+      for(const step of all('[data-step]'))step.onclick=()=>move(Number(step.dataset.step))
+      photoKeys(controls,move,'button[data-step]')
+    }
     if(typeof IntersectionObserver==='function'){
       new IntersectionObserver(([entry])=>{
         visible=entry.isIntersecting
@@ -271,7 +297,8 @@ function filters() {
     delete document.documentElement.dataset.filter
     document.documentElement.classList.add('filtered')
     buttons.forEach(b => {
-      if (b.dataset.filter!=='limpar') b.setAttribute('aria-pressed',String(filter===b.dataset.filter))
+      const pressed=String(filter===b.dataset.filter)
+      if (b.dataset.filter!=='limpar' && b.getAttribute('aria-pressed')!==pressed) b.setAttribute('aria-pressed',pressed)
     })
     if(more){
       $('#resultados').classList.toggle('bento',filter==='todas')
@@ -283,7 +310,7 @@ function filters() {
     let count=0
     cards.forEach((card,i) => {
       const price=Number(card.dataset.preco||0)
-      card.hidden = filter === 'todas' ? Boolean(more && i>=6)
+      const excluded = filter === 'todas' ? Boolean(more && i>=6)
         : filter==='caminhadas' ? !card.dataset.hiking
         : filter==='caminhadas-estrela' ? card.dataset.hiking!==filter
         : card.dataset.topic===filter ? false
@@ -297,17 +324,20 @@ function filters() {
         : filter==='motor'?!['4x4','buggy'].includes(card.dataset.category)
         : filter==='terra'?!['terra','4x4','buggy'].includes(card.dataset.category)
         : card.dataset.category !== filter
-      setFilterQuery(card,['de'],origin)
-      if (!card.hidden) count++
+      // Na lista abreviada, updatePreview trata os restantes de uma só vez.
+      if (!(expand && filter==='todas' && i>=limit) && card.hidden!==excluded) card.hidden=excluded
+      if (origin || card.search) setFilterQuery(card,['de'],origin)
+      if (!excluded) count++
     })
     if (extra && filter!==currentFilter) extra.open=Boolean(extra.querySelector('[aria-pressed=true]'))
+    const initial=currentFilter===undefined
     currentFilter=filter
     if (expand) updatePreview()
     const label=catalogFilters.get(filter)?.label ?? (more?'Destaques':'Todas')
     const message=`${label} · ${count} ${count===1?'atividade':'atividades'}`
     if (result.textContent!==message) result.textContent=message
     // Mostrar a seleção de uma ligação direta sem deslocar a página até à faixa.
-    if (strip && (filter!=='todas' || strip.scrollLeft) && strip.scrollWidth>strip.clientWidth) {
+    if (strip && (filter!=='todas' || (!initial && strip.scrollLeft)) && strip.scrollWidth>strip.clientWidth) {
       const active=buttons.find(b=>b.dataset.filter===filter).getBoundingClientRect()
       const bounds=strip.getBoundingClientRect()
       if (active.left<bounds.left+8) strip.scrollLeft+=active.left-bounds.left-8
@@ -411,8 +441,11 @@ function chooser(){
   const categories=$('.chooser [data-categories]'), status=$('.chooser-result [role=status]')
   if(!form||!data||!result||!categories||!status)return
   let items
-  try{items=JSON.parse(data.textContent)}catch{return}
-  if(!Array.isArray(items)||items.length<2||items.some(a=>!a?.path||!a.name||!a.photo))return
+  try{
+    const [fields,...rows]=JSON.parse(data.textContent)
+    items=rows.map(row=>Object.fromEntries(fields.map((key,i)=>[key,row[i]])))
+  }catch{return}
+  if(items.length<2||items.some(a=>!a?.path||!a.name||!a.photo))return
 
   // O ritmo serve para ordenar sugestões. Só a ficha indica o grau de dificuldade.
   function pace(a){
@@ -468,7 +501,7 @@ function chooser(){
     const duration=a.duration?'Duração · '+a.duration:''
     const age=a.ageNote?'Idade mínima de '+a.ageNote+'.':''
     const details=[alternative && companhia==='familia'?'':age,a.details].filter(Boolean).join(' ')
-    // As sugestões podem ocupar a linha inteira. Reutilizar as variantes do cartão da Home.
+    // Reutilizar as variantes da grelha.
     const sources=$(`.featured #nome-${a.key}`)?.closest('a.activity-card')?.querySelector('img')?.srcset
     const responsive=sources ? ` srcset="${text(sources)}" sizes="${sizes}"` : ''
     return `<article class="activity-card">
@@ -492,7 +525,7 @@ function chooser(){
     const values=Object.fromEntries(new FormData(form))
     const suggestions=suggest(values)
     removeCards()
-    // Sem sizes=auto, contar as colunas que cabem na grelha (210 px por cartão e 16 px de intervalo).
+    // Alternativa a sizes=auto (colunas de 210 px, intervalo de 16 px).
     const wide=suggestions.length===3?'(min-width: 743px) min(30vw, 510px), ':''
     const sizes='auto, (max-width: 500px) 90vw, '+wide+'min(45vw, 772px)'
     result.insertAdjacentHTML('beforeend',suggestions.map(item=>card(item,values.companhia,sizes)).join(''))
@@ -606,7 +639,7 @@ function reveals(){
         el.style.removeProperty('--delay')
       }
     },1100)
-  },{threshold:0,rootMargin:innerWidth<720?'0px 0px -76px 0px':'0px'})
+  },{threshold:0,rootMargin:matchMedia('(min-width:720px)').matches?'0px':'0px 0px -76px 0px'})
   const targets='h2:not(.sr),.activity-card,.story,.local-card,.photo-grid .tile,.amount'
   const photos='.group-feature>img,.feature-image img,.programme-photo img,.practical figure img'
   for(const el of all('main :is('+targets+','+photos+')')){
