@@ -98,6 +98,7 @@ function homeFilms() {
   if (!banner) return
   const motion=matchMedia('(prefers-reduced-motion: reduce)')
   const mobile=matchMedia('(max-width:740px)')
+  const posters=all('.hero-photo source[media]')
   const steps=all('[data-clip-seek]')
   let index=0
   function select(i) {
@@ -146,7 +147,10 @@ function homeFilms() {
       }
       if(!visible || document.hidden || stopped || video.hidden) return video.pause()
       const src=hero?(mobile.matches?video.dataset.srcMobile:video.dataset.srcDesktop):video.dataset.film
-      if(video.getAttribute('src')!==src)video.src=src
+      if(video.getAttribute('src')!==src){
+        if(hero)video.poster=posters[mobile.matches?0:1].srcset
+        video.src=src
+      }
       video.play().catch(sync)
     }
     video.onplay=video.onpause=sync
@@ -154,7 +158,7 @@ function homeFilms() {
       controls.hidden=true
       if(hero) {
         video.hidden=true
-        $('.hero-photo source[media]')?.remove()
+        for(const poster of posters)poster.remove()
       }
       else {
         const poster=document.createElement('img')
