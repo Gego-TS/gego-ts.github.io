@@ -1193,6 +1193,7 @@ function retainAudience() {
     if(!general || sheet.pathname==='/empresas/') sheet.search='?publico='+audience
     if(panel) sheet.setAttribute('aria-label',sheet.textContent.trim()+' · Voltar à ficha')
   }
+  const context=general?'':' '+subject.replace(/^Pedido /,'O pedido é ')+'.'
   if(!general) {
     const support=['/contactos/','/como-reservar/','/perguntas-frequentes/','/condicoes/','/seguro/']
     const guides=['/precos-grupos-jovens/','/packs-em-gois/','/refeicoes/','/ateliers/','/alugueres/',
@@ -1210,16 +1211,18 @@ function retainAudience() {
     }
     if(document.body.dataset.activity) {
       for(const a of all('a[href^="https://wa.me/351961787772?text="]'))
-        a.search+=encodeURIComponent(' '+subject+'.')
+        a.search+=encodeURIComponent(context)
     }
   }
   if(!sheet && general) return
   if(!['/contactos/','/como-reservar/'].includes(location.pathname)) return
-  const text=subject+(sheet?' · '+sheet.textContent.trim():'')
-  const message='?text='+encodeURIComponent('Olá! '+text+'.')
-  for(const a of all('.practical-top .trail a, .call-dock a')) {
+  const topic=sheet?.textContent.trim() || $('h1').textContent.trim()
+  const text=subject+' · '+topic
+  const message=(sheet?'Olá, quero saber mais sobre «'+topic+'».'
+    :'Olá! Vi a página «'+topic+'» e gostava de pedir informações.')+context
+  for(const a of all('.practical-top .trail a, .call-dock a, footer a[href^="mailto:"]')) {
     if(a.protocol==='mailto:') a.search='?subject='+encodeURIComponent(text)
-    if(a.href==='https://wa.me/351961787772') a.search=message
+    if(a.hostname==='wa.me') a.search='?text='+encodeURIComponent(message)
   }
 }
 function bookingKeys() {
