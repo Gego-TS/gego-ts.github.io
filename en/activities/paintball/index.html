@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b09">
+
+<link rel="icon" type="image/png" href="/simbolo.png">
+<script>
+  {
+    const root=document.documentElement
+    root.classList.add('js-pending')
+    
+    // DOMContentLoaded espera pelo defer, mesmo numa ligação lenta.
+    window.addEventListener('DOMContentLoaded',()=>{
+      if(!root.classList.contains('js-pending'))return
+      const shortcut=document.querySelector('.menu-link:focus')
+      root.classList.remove('js-pending')
+      if(shortcut)document.querySelector('#menu a').focus()
+      
+      
+    },{once:true})
+    
+  }
+  {
+    const root=document.documentElement
+    const events=new AbortController()
+    const show=event=>{
+      if(event.type==='load' ? root.classList.contains('js') : !event.target.closest?.('.hero-media'))return
+      if(event.type==='wheel' && !event.deltaX && !event.shiftKey)return
+      root.classList.remove('cover-only')
+      events.abort()
+    }
+    for(const type of ['pointerdown','wheel','keydown','click','scroll'])
+      document.addEventListener(type,show,{capture:true,passive:true,signal:events.signal})
+    window.addEventListener('load',show,{signal:events.signal})
+    root.classList.add('cover-only')
+  }
+</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}.cover-only .hero-track figure+figure img{display:none}</style>
+<link rel="preload" href="/fonts/BarlowCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site-activity.css">
+<script src="/site.js" defer></script>
+<title>Paintball in Aldeia Abandonada, Góis | TS Aventura</title>
+<meta name="description" content="Play paintball among the old stone houses of Aldeia Abandonada in Góis. Check prices for your team, extra paintballs and where to meet.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.transserranoaventura.com/en/activities/paintball/">
+<link rel="alternate" hreflang="pt-PT" href="https://www.transserranoaventura.com/atividades/paintball/">
+<link rel="alternate" hreflang="en" href="https://www.transserranoaventura.com/en/activities/paintball/">
+<link rel="alternate" hreflang="x-default" href="https://www.transserranoaventura.com/atividades/paintball/">
+<meta property="og:url" content="https://www.transserranoaventura.com/en/activities/paintball/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Paintball in Aldeia Abandonada, Góis | TS Aventura">
+<meta property="og:description" content="Play paintball among the old stone houses of Aldeia Abandonada in Góis. Check prices for your team, extra paintballs and where to meet.">
+<meta property="og:site_name" content="TS Aventura">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paintball in Aldeia Abandonada, Góis | TS Aventura">
+<meta name="twitter:description" content="Play paintball among the old stone houses of Aldeia Abandonada in Góis. Check prices for your team, extra paintballs and where to meet.">
+<meta property="og:image" content="https://www.transserranoaventura.com/fotos/paintball-muro-pedra.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1440">
+<meta property="og:image:alt" content="Masked paintball player beside a stone wall in Relvas · Illustrative photo">
+<meta name="twitter:image" content="https://www.transserranoaventura.com/fotos/paintball-muro-pedra.webp">
+<meta name="twitter:image:alt" content="Masked paintball player beside a stone wall in Relvas · Illustrative photo">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.transserranoaventura.com/en/activities/paintball/#pagina","url":"https://www.transserranoaventura.com/en/activities/paintball/","name":"Paintball in Aldeia Abandonada, Góis | TS Aventura","description":"Play paintball among the old stone houses of Aldeia Abandonada in Góis. Check prices for your team, extra paintballs and where to meet.","inLanguage":"en","isPartOf":{"@id":"https://www.transserranoaventura.com/en/#site"},"publisher":{"@id":"https://www.transserranoaventura.com/#aventura"},"breadcrumb":{"@id":"https://www.transserranoaventura.com/en/activities/paintball/#percurso"},"mainEntity":{"@id":"https://www.transserranoaventura.com/en/activities/paintball/#conteudo"},"hasPart":{"@id":"https://www.transserranoaventura.com/en/activities/paintball/#faq"}},{"@id":"https://www.transserranoaventura.com/en/activities/paintball/#percurso","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://www.transserranoaventura.com/en/"},{"@type":"ListItem","name":"Activities","position":2,"item":"https://www.transserranoaventura.com/en/activities/"},{"@type":"ListItem","name":"Paintball at Aldeia Abandonada in Góis","position":3,"item":"https://www.transserranoaventura.com/en/activities/paintball/"}]},{"@id":"https://www.transserranoaventura.com/en/activities/paintball/#conteudo","url":"https://www.transserranoaventura.com/en/activities/paintball/","description":"Play paintball among the old stone houses of Aldeia Abandonada in Góis. Check prices for your team, extra paintballs and where to meet.","image":"https://www.transserranoaventura.com/fotos/paintball-muro-pedra.webp","mainEntityOfPage":{"@id":"https://www.transserranoaventura.com/en/activities/paintball/#pagina"},"@type":"TouristTrip","name":"Paintball at Aldeia Abandonada in Góis","provider":{"@type":"Organization","@id":"https://www.transserranoaventura.com/#aventura","name":"Trans Serrano Aventura"},"areaServed":{"@type":"Place","name":"Cabreia, Serra da Lousã"},"offers":{"@type":"Offer","url":"https://www.transserranoaventura.com/en/activities/paintball/","price":21.5,"priceCurrency":"EUR","description":"From €21.50 per person, 23% VAT included.","offeredBy":{"@id":"https://www.transserranoaventura.com/#aventura"},"priceSpecification":{"@type":"UnitPriceSpecification","minPrice":21.5,"priceCurrency":"EUR","unitText":"person","valueAddedTaxIncluded":true}}},{"@id":"https://www.transserranoaventura.com/en/activities/paintball/#faq","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How much does each player pay?","acceptedAnswer":{"@type":"Answer","text":"The minimum charge for a session in Góis is €275. Tell us how many people are playing so we can work out the price per person."}},{"@type":"Question","name":"Does the same price apply in Coimbra?","acceptedAnswer":{"@type":"Answer","text":"In Coimbra, prices start at €24 per person for a group of 40 players. Ask for a quote if you’d like to play elsewhere."}},{"@type":"Question","name":"Where do we meet?","acceptedAnswer":{"@type":"Answer","text":"Check the meeting point in Góis with us and arrange how you’ll get to the field."}},{"@type":"Question","name":"Can I bring young people?","acceptedAnswer":{"@type":"Answer","text":"Tell us their ages before you book. Check the rules for minors and ask what supervision they’ll need."}}]}]}</script>
+</head>
+<body class="page-activity" data-activity="paintball" data-clarity="">
+<a class="skip" href="#conteudo">Skip to content</a>
+  <header id="topo" class="main-header" tabindex="-1" style="outline-offset:-4px"><div class="wrap head-inner">
+    <a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a>
+    <nav id="menu" aria-label="Main navigation" tabindex="-1"><a href="/en/activities/">Activities</a><a href="/en/schools/">Schools</a><a href="/en/groups/">Groups</a><a href="/en/companies/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a>
+      <span class="languages" role="group" aria-label="Language"><a lang="pt-PT" hreflang="pt-PT" href="/atividades/paintball/" aria-label="PT · Português">PT</a><span aria-hidden="true">|</span><span lang="en" aria-current="true">EN</span></span><div class="mobile-links"><a class="btn reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/en/gift-vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a></div>
+    </nav>
+    <div class="actions">
+      <a class="btn book" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="menu-link circle" href="#menu" aria-label="Go to menu"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></a>
+      <button class="toggle circle" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div></header>
+<main id="conteudo" tabindex="-1"><article class="activity-sheet">
+    <a class="skip" href="#percurso">Skip to activity details</a>
+    <div class="hero-media" role="region" aria-label="Paintball at Aldeia Abandonada" aria-roledescription="carousel" tabindex="0">
+    <div class="hero-track" tabindex="0" role="region" aria-label="Photo gallery"><figure style="--frame-pos:68% 53%" class="current"><picture><source type="image/avif" srcset="/fotos/paintball-muro-pedra-s.avif 480w, /fotos/paintball-muro-pedra-m.avif 800w, /fotos/paintball-muro-pedra-l.avif 1120w, /fotos/paintball-muro-pedra.avif 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw"><img src="/fotos/paintball-muro-pedra.webp" srcset="/fotos/paintball-muro-pedra-tile.webp 200w, /fotos/paintball-muro-pedra-s.webp 480w, /fotos/paintball-muro-pedra-m.webp 800w, /fotos/paintball-muro-pedra-l.webp 1120w, /fotos/paintball-muro-pedra.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1440" alt="Masked paintball player beside a stone wall in Relvas · Illustrative photo" data-photo="paintball-muro-pedra" fetchpriority="high" loading="eager" decoding="async"></picture></figure><figure style="--frame-pos:45% 59%"><img src="/fotos/paintball-ruinas-mata.webp" srcset="/fotos/paintball-ruinas-mata-s.webp 480w, /fotos/paintball-ruinas-mata-m.webp 800w, /fotos/paintball-ruinas-mata-l.webp 1120w, /fotos/paintball-ruinas-mata.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1440" alt="Paintball team by the ruins in the woods at Relvas · Illustrative photo" data-photo="paintball-ruinas-mata" fetchpriority="low" loading="lazy" decoding="async"></figure><figure style="--frame-pos:45% 70%"><img src="/fotos/paintball-fita.webp" srcset="/fotos/paintball-fita-s.webp 480w, /fotos/paintball-fita-m.webp 800w, /fotos/paintball-fita-l.webp 1120w, /fotos/paintball-fita.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1440" alt="Four paintball players crouching beside the marking tape in Relvas · Illustrative photo" data-photo="paintball-fita" fetchpriority="low" loading="lazy" decoding="async"></figure></div>
+    <div class="hero-tools wrap">
+      <a href="/fotos/paintball-muro-pedra.webp" data-open-gallery><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span data-js-only>View 6 photos</span><span class="hero-enlarge">Enlarge cover photo</span></a>
+      <button class="hero-pause paused" aria-label="Play slideshow" data-js-only></button>
+    </div>
+    <span class="sr" aria-live="polite" aria-atomic="true"></span>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-title">
+          <h1>Paintball at Aldeia Abandonada in Góis</h1>
+          <div class="hero-price" data-review-price="true"><strong>From €21.50</strong> per person in a group of 40</div>
+          <p class="hero-group-price" data-review-price="true">For 10 people, you pay €27.50 each. The minimum charge is €275 per session.</p>
+        </div>
+        <div class="hero-buttons">
+          <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+          <a class="btn outline" href="/en/contact/?atividade=paintball">Contact</a>
+          <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+        </div>
+        <div class="hero-controls" data-js-only>
+          <button class="circle" aria-label="Previous photo"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <div class="hero-dots"><button class="hero-dot" aria-label="Go to photo 1" aria-current="true"></button><button class="hero-dot" aria-label="Go to photo 2"></button><button class="hero-dot" aria-label="Go to photo 3"></button></div>
+          <button class="circle" aria-label="Next photo"><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="detail-cover">
+      <div class="wrap detail-summary">
+        <div class="quick-facts">
+    <div class="jump">
+      <p class="label" id="resumo-ficha">At a glance</p>
+      <a href="#faq">Frequently asked questions <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+    <dl aria-labelledby="resumo-ficha"><div><dt>Duration</dt><dd>3 h</dd></div><div><dt>Location</dt><dd>Cabreia, Serra da Lousã</dd></div></dl>
+  </div>
+        <p class="intro">Get your team together for a game of paintball among the houses of Aldeia Abandonada in Góis. Allow 3 hours. Prices start at €21.50 per person for a group of 40.</p>
+        
+        <nav class="trail" aria-label="Breadcrumbs"><p><small>
+    <a class="more" href="/en/">Home</a> <span aria-hidden="true">› </span><a class="more" href="/en/activities/">Activities</a> <span aria-hidden="true">› </span><span aria-current="page">Paintball at Aldeia Abandonada in Góis</span>
+  </small></p></nav>
+        <div id="regresso-filtro" hidden><div class="detail-copy"><div class="trail"><a class="back" href="/en/activities/#atividades"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Filter activities</a>
+          <span class="label"><svg class="icon i-group" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20v-1a6 6 0 0 1 12 0v1M11.5 7.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM15 4a3.5 3.5 0 0 1 0 7m2 2a6 6 0 0 1 5 6v1"/></svg>Groups</span></div></div></div>
+      </div>
+    </div>
+    <div class="wrap detail-grid pad local-activity">
+      <aside id="planear" tabindex="-1" class="book-panel" aria-label="Plan your activity" data-review-price="true">
+      <strong>From €21.50</strong>
+      <p><span class="repeated-price">From €21.50 per person, </span>23% VAT included.</p>
+      <table class="rates">
+        <caption>Prices by group size</caption>
+        <thead><tr><th scope="col">Participants</th><th scope="col">Price per person</th></tr></thead>
+        <tbody><tr><th scope="row">10</th><td>€27.50</td></tr><tr><th scope="row">20</th><td>€23.50</td></tr><tr><th scope="row">30</th><td>€22.50</td></tr><tr><th scope="row">40</th><td>€21.50</td></tr></tbody>
+      </table>
+      <p><b>Minimum charge per session · €275.</b> One free place for every 25 paying players. Play for 3 hours in the morning or afternoon. Extra paintballs cost €5 for 100 or €70 for 2,000.</p>
+      <a class="map-meeting" href="#como-chegar"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg> Meet at the Trans Serrano base in Góis if arranged when booking · See distances and map</a>
+      <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Call +351 961 787 772</a>
+      <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+      <dl><div><dt>Duration</dt><dd>3 h</dd></div><div><dt>Meeting area</dt><dd>Aldeia Abandonada, Góis</dd></div></dl>
+      <a class="fine" href="/condicoes/">Booking terms</a>
+    </aside>
+      <div class="prose">
+        <h2 id="percurso" tabindex="-1" style="scroll-margin-top:var(--gutter)">What to expect</h2><p>At Aldeia Abandonada in Góis, you play in the streets between old schist houses. Sometimes you hear the other team before you see them round the corner.</p><p>Split your group into teams. On a company day out, try pairing colleagues who rarely work together. Afterwards, compare what each of you heard and what you thought was happening.</p><section class="gallery" aria-label="More photos">
+    <p>Paintball among stone ruins. Agree on a playing field with us.</p>
+    <div class="photo-grid"><a href="/fotos/paintball-equipa.webp" class="tile" data-gallery="1" aria-label="Enlarge photo · Paintball team by the ruins in the woods at Relvas · Illustrative photo"><img src="/fotos/paintball-equipa-m.webp" srcset="/fotos/paintball-equipa-tile.webp 200w, /fotos/paintball-equipa-xs.webp 360w, /fotos/paintball-equipa-s.webp 480w, /fotos/paintball-equipa-m.webp 800w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.694444), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.694444), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="1600" height="1200" alt="Paintball team by the ruins in the woods at Relvas · Illustrative photo" data-photo="paintball-equipa" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/paintball-xisto.webp" class="tile" data-gallery="5" aria-label="Enlarge photo · A player’s mask peeking out from behind a stone wall"><img src="/fotos/paintball-xisto-m.webp" srcset="/fotos/paintball-xisto-tile.webp 200w, /fotos/paintball-xisto-xs.webp 360w, /fotos/paintball-xisto-s.webp 480w, /fotos/paintball-xisto-m.webp 800w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.694444), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.694444), (max-width:950px) calc((min(89.2vw, 586px) - 14px) * 0.500000), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 14px) * 0.500000)" width="1600" height="1200" alt="A player’s mask peeking out from behind a stone wall" data-photo="paintball-xisto" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a></div>
+    <template data-gallery-more><img src="/fotos/paintball-equipa-caminho.webp" srcset="/fotos/paintball-equipa-caminho-tile.webp 200w, /fotos/paintball-equipa-caminho-s.webp 480w, /fotos/paintball-equipa-caminho-m.webp 800w, /fotos/paintball-equipa-caminho-l.webp 1120w, /fotos/paintball-equipa-caminho.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Seven paintball players in camouflage on a woodland path in Relvas · Illustrative photo" data-photo="paintball-equipa-caminho" loading="lazy" decoding="async"><img src="/fotos/paintball-aldeia.webp" srcset="/fotos/paintball-aldeia-tile.webp 200w, /fotos/paintball-aldeia-xs.webp 360w, /fotos/paintball-aldeia-s.webp 480w, /fotos/paintball-aldeia-mid.webp 640w, /fotos/paintball-aldeia-m.webp 800w, /fotos/paintball-aldeia.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Masked player among the schist ruins on the paintball field" data-photo="paintball-aldeia" loading="lazy" decoding="async"><img src="/fotos/paintball-xisto.webp" srcset="/fotos/paintball-xisto-tile.webp 200w, /fotos/paintball-xisto-xs.webp 360w, /fotos/paintball-xisto-s.webp 480w, /fotos/paintball-xisto-m.webp 800w, /fotos/paintball-xisto.webp 1600w" sizes="100vw" width="1600" height="1200" alt="A player’s mask peeking out from behind a stone wall" data-photo="paintball-xisto" loading="lazy" decoding="async"></template>
+    <dialog aria-label="Paintball at Aldeia Abandonada · Photos" class="lightbox">
+      <button class="circle" aria-label="Close gallery" data-close><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <figure><span data-photo-placeholder hidden></span><figcaption aria-live="polite"></figcaption></figure>
+      <div class="gal-actions"><button class="circle" aria-label="Previous photo" data-prev><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+      
+      <button class="circle" aria-label="Next photo" data-next><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+  </section><div class="reading-band"><h2>What’s included and what you’ll need</h2><p>Ask how many paintballs you start with, what equipment you get and whether supervision and insurance are included.</p></div><h2>What to bring</h2><p>Ask what shoes to wear on the village streets and whether to bring a change of clothes for afterwards.</p><div class="reading-band"><h2>Is this trip right for you?</h2><p>If you need level ground, check access to the village streets first. We’ve been working in these hills since 1999.</p></div><h2>Prices and booking</h2><p>Find your group size in the booking panel. If it’s missing, ask us for the total.</p><a class="story-link" href="#planear">See prices per person <svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a><p>Call or write to us with your date, the number of players and their ages. Ask about the deposit and cancellation terms.</p><p>If bad weather is forecast, check with us before you set off.</p>
+        
+        <a class="story-link" href="/precos-grupos-jovens/#precos">Youth group rates (PT) <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        <a class="story-link" href="/paintball-coimbra-gois/">Paintball in Coimbra and Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="story-link" href="/o-que-fazer-em-gois/">Things to do in Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        <a class="story-link" href="/en/activities/?tipo=paintball">Compare paintball options</a>
+        
+        
+        
+        
+        
+        <small>Updated on <time datetime="2026-12-15">15 December 2026</time></small>
+        
+        
+        <div class="reading-band"><section class="faq" tabindex="-1" aria-label="Frequently asked questions" style="scroll-margin-top:var(--gutter)" id="faq"><h2>Frequently asked questions</h2>
+    <h3>How much does each player pay?</h3><p>The minimum charge for a session in Góis is €275. Tell us how many people are playing so we can work out the price per person.</p><h3>Does the same price apply in Coimbra?</h3><p>In Coimbra, prices start at €24 per person for a group of 40 players. Ask for a quote if you’d like to play elsewhere.</p><h3>Where do we meet?</h3><p>Check the meeting point in Góis with us and arrange how you’ll get to the field.</p><h3>Can I bring young people?</h3><p>Tell us their ages before you book. Check the rules for minors and ask what supervision they’ll need.</p>
+  </section></div>
+        <p class="faq-actions"><a href="/en/activities/?tipo=grupos">Group activities</a> <a href="/en/contact/">Talk to our team in Góis</a></p>
+        <h2 id="como-chegar" tabindex="-1" style="scroll-margin-top:var(--gutter)">Getting here from Coimbra, Lousã and Miranda do Corvo</h2>
+    <p>When you book, check whether you should come to our base or go straight to the field at Aldeia Abandonada. The table and map show how to reach our base. Ask us how far the field is from Coimbra.</p><table class="rates local-directions">
+      <caption>Trans Serrano base, Góis · approximate distances and journey times from each town centre</caption>
+      <thead><tr><th scope="col">From</th><th scope="col">Distance</th><th scope="col">Time</th></tr></thead>
+      <tbody><tr><th scope="row">Coimbra</th><td>44 km</td><td>45 min</td></tr><tr><th scope="row">Lousã</th><td>20 km</td><td>20 min</td></tr><tr><th scope="row">Miranda do Corvo</th><td>29 km</td><td>30 min</td></tr></tbody>
+    </table>
+    <p><small>Driving distances to the Trans Serrano base in Góis, calculated using OpenStreetMap/OSRM without traffic.</small></p><section class="activity-location" aria-labelledby="ponto-titulo"><h2 id="ponto-titulo">Meeting point</h2><p>Trans Serrano base in Góis if arranged when booking · 40.155464, -8.1134659</p><div class="map-placeholder small-map" data-map data-map-center="-8.1134659,40.155464" role="group" data-js-only aria-label="3D map of the meeting point · Trans Serrano base in Góis if arranged when booking"><div class="map-canvas"></div><p class="map-note" hidden>The map is unavailable.</p><script type="application/json" class="map-data">{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.1134659,40.155464]},"properties":{"name":"Trans Serrano base in Góis if arranged when booking","label":"Meeting point · Trans Serrano base in Góis if arranged when booking","path":"/en/activities/paintball/","google":"https://maps.google.com/?q=40.155464,-8.1134659"}}]}</script></div><a class="btn outline" href="https://maps.google.com/?q=40.155464,-8.1134659">Open in Google Maps<span class="sr"> · Meeting point · Trans Serrano base in Góis if arranged when booking</span></a></section>
+        <div class="booking-end" role="region" aria-label="Plan your trip · Paintball at Aldeia Abandonada">
+    <span class="dock-price">From €21.50</span>
+    <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a>
+  </div>
+      </div>
+    </div></article>
+    <section class="wrap pad related"><div class="section-top"><h2>Other activities</h2><a class="more" href="/en/activities/">Show all <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="grid cards compact"><a class="activity-card" data-category="grupos" data-duracao="7.5" data-tempos="dia" data-preco="25" data-familia="false" href="/atividades/caca-ao-tesouro/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/tesouro-ponte-s.avif 480w, /fotos/tesouro-ponte-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx)"><img src="/fotos/tesouro-ponte-m.webp" srcset="/fotos/tesouro-ponte-tile.webp 200w, /fotos/tesouro-ponte-xs.webp 360w, /fotos/tesouro-ponte-s.webp 480w, /fotos/tesouro-ponte-mid.webp 640w, /fotos/tesouro-ponte-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1600" height="1200" alt="Suspended crossing over the river by the stone bridge in Góis" data-photo="tesouro-ponte" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-tesouro"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 7 h 30 min</span>
+    <div class="tile-text">
+      <span class="place" id="local-tesouro"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-tesouro">Treasure hunt</h3>
+      <p>Follow clues through Parque do Cerejal and along the banks of the Ceira.</p>
+      <div class="card-foot" id="preco-tesouro"><span class="amount" data-review-price="true">From €25 <small>per person in a group of 50</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><article class="activity-card" data-category="grupos" data-duracao="0" data-tempos="" data-preco="" data-familia="false">
+    <div class="tile"><img src="/fotos/empresas-equipa-m.webp" srcset="/fotos/empresas-equipa-tile.webp 200w, /fotos/empresas-equipa-xs.webp 360w, /fotos/empresas-equipa-s.webp 480w, /fotos/empresas-equipa-mid.webp 640w, /fotos/empresas-equipa-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1600" height="1200" alt="Colleagues gathered for an outdoor team challenge" data-photo="empresas-equipa" loading="lazy" decoding="async"></div>
+    
+    <div class="tile-text">
+      <span class="place" id="local-empresas"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis and Serra da Lousã</span>
+      <h3 id="nome-empresas"><a class="card-name" href="/en/companies/">Team building for companies</a></h3>
+      <p>Share the navigation with colleagues on an orienteering course or take a jeep up to the villages.</p>
+      <div class="card-foot" id="preco-empresas"><span class="quote">Price on request</span><a class="ask-price" href="https://wa.me/351961787772?text=Hello!%20Could%20you%20send%20me%20a%20price%20for%20Team%20building%20for%20companies%3F">Ask for a price<span class="sr"> · Team building for companies</span></a></div>
+    </div>
+  </article><a class="activity-card" data-category="grupos" data-topic="paintball" data-duracao="3" data-tempos="ate3h" data-preco="24" data-familia="true" href="/atividades/paintball-coimbra/">
+    <div class="tile"><img src="/fotos/paintballcoimbra-perfil-m.webp" srcset="/fotos/paintballcoimbra-perfil-tile.webp 200w, /fotos/paintballcoimbra-perfil-s.webp 480w, /fotos/paintballcoimbra-perfil-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Masked player among bushes at the Coimbra paintball field" data-photo="paintballcoimbra-perfil" loading="lazy" decoding="async"></div>
+    <span class="card-facts" id="dados-paintballCoimbra"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 h · Ages 10+</span>
+    <div class="tile-text">
+      <span class="place" id="local-paintballCoimbra"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Coimbra</span>
+      <h3 id="nome-paintballCoimbra">Paintball in Coimbra</h3>
+      <p>Bring two teams for a morning or afternoon of games in Coimbra.</p>
+      <div class="card-foot" id="preco-paintballCoimbra"><span class="amount" data-review-price="true">From €24 <small>per person in a group of 40</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="agua" data-duracao="5" data-tempos="meiodia" data-preco="40" data-familia="true" data-route="canyoning" href="/en/activities/canyoning-ribeira-da-pena/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/pena-passagem-agua-s.avif 480w, /fotos/pena-passagem-agua-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx), (max-width:639px) and (resolution &gt; calc(200px / 92vw * 1dppx))"><img src="/fotos/pena-passagem-agua-m.webp" srcset="/fotos/pena-passagem-agua-tile.webp 200w, /fotos/pena-passagem-agua-s.webp 480w, /fotos/pena-passagem-agua-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1556" alt="Two helmeted participants descending between rocks in the flowing water of the Ribeira da Pena" data-photo="pena-passagem-agua" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-pena"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> About 4–5 h · Ages 12+</span>
+    <div class="tile-text">
+      <span class="place" id="local-pena"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-pena">Canyoning in the Ribeira da Pena</h3>
+      <p>Swim from pool to pool to the sound of waterfalls and slide down the smooth rocks of the Pena.</p>
+      <div class="card-foot" id="preco-pena"><span class="amount" data-review-price="true">From €40 <small>per person in a group of 20</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a></div></section></main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a><p>Trans Serrano Aventura<br>Rua D. Luís da Silveira, 2 (Bairro S. Paulo),<br>3330-304 Góis</p><a href="mailto:geral@transserrano.com?subject=Paintball%20at%20Aldeia%20Abandonada&amp;body=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.">geral@transserrano.com</a></div>
+    <nav aria-label="Explore"><a href="/en/activities/">Activities</a><a href="/en/schools/">Schools</a><a href="/en/groups/">Groups</a><a href="/en/companies/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a><a href="/expedicoes/">Expeditions and cultural tours</a></nav>
+    <nav aria-label="Trip information"><a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a><a href="/en/gift-vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a href="/fichas-preparacao/">Activity guides</a><a href="/preparar-a-atividade/">Preparation and insurance</a><a href="/en/contact/#encontro">Meeting point</a></nav>
+    <div><p class="label">Talk to TS Aventura</p><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a><p>Calls to a Portuguese mobile number · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></p></div>
+  </div>
+  <div class="foot-grid local-footer">
+    <details><summary class="label">Plan your trip <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Plan your trip"><a href="/en/groups/">Groups</a><a href="/en/schools/">Schools</a><a href="/preparar-atividade-aquatica/">What to bring to the river</a><a href="/o-que-fazer-na-lousa/">Things to do around Lousã</a><a href="/atividades-com-criancas-gois/">Góis with children</a><a href="/escalada-espeleologia-gois/">Climbing in Góis and caving in Penela</a></nav>
+  </details>
+    <details><summary class="label">Nearby <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Nearby"><a href="/onde-ficar/">Where to stay</a><a href="/canyoning-gois/">Canyoning in Góis</a><a href="/off-road-perto-de-coimbra/">Jeep and buggy tours near Coimbra</a><a href="/caminhada-aquatica-gois/">River walking in Góis and Arganil</a><a href="/canoagem-perto-de-coimbra/">Canoeing near Coimbra</a><a href="/aldeias-do-xisto-lousa-gois/">Schist Villages in Lousã and Góis</a><a href="/serra-do-acor-arganil/">Serra do Açor and the rivers of Arganil</a><a href="/serra-da-estrela/">Serra da Estrela on foot, by jeep or by van</a><a href="/serra-do-sico/">Serra do Sicó by jeep or van</a><a href="/team-building-perto-de-coimbra/">Team building in Góis near Coimbra</a><a href="/btt-e-bicicletas-gois/">Mountain biking and bike hire in Góis</a></nav>
+  </details>
+    <nav aria-label="Trans Serrano network"><p class="label">Trans Serrano network</p>
+      <a href="/trans-serrano-viagens/">Trans Serrano Viagens</a>
+      <a href="https://transserranoviagens.pt/" rel="noopener">Organised trips with Trans Serrano Viagens</a>
+      <a href="https://www.facebook.com/TransSerranoAventura" rel="noopener">Facebook</a><a href="https://www.instagram.com/trans_serrano/" rel="noopener">Instagram</a><a href="https://www.youtube.com/@transserrano" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+  <div class="foot-row"><a href="/condicoes/">Terms</a><a href="/seguro/">Insurance</a><a href="/privacidade/">Privacy</a><a href="/cookies/">Cookies</a><a href="/acessibilidade/">Accessibility</a><a href="/condicoes/#reclamacoes">Complaints and dispute resolution</a><button data-cookies>Manage cookies</button>
+    <a class="circle" href="#topo" aria-label="Back to top"><svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</div></footer>
+<nav class="mobile-booking call-dock" aria-label="Shortcuts">
+    <a href="/en/activities/"><svg class="icon i-grid" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg> Activities</a>
+    <a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D."><svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg> WhatsApp</a>
+    <a class="btn dock-reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CPaintball%20at%20Aldeia%20Abandonada%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+<dialog id="cookies" class="cookie-panel" aria-label="Cookie preferences" aria-describedby="cookies-info cookies-state" style="overflow-wrap:anywhere" hidden>
+    <button class="close-consent circle" aria-label="Close preferences"><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <strong style="padding-right:40px">Privacy and cookies</strong>
+    <p id="cookies-info">Analytics are off. You can save your preference for when they become available. <a href="/cookies/">Cookie policy</a></p>
+    <p id="cookies-state" role="status" aria-atomic="true"></p>
+    <div><button class="btn outline" data-choice="no">Decline</button>
+    <button class="btn outline" data-choice="yes">Accept analytics</button></div>
+  </dialog>
+</body></html>

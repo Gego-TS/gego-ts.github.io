@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b09">
+
+<link rel="icon" type="image/png" href="/simbolo.png">
+<script>
+  {
+    const root=document.documentElement
+    root.classList.add('js-pending')
+    
+    // DOMContentLoaded espera pelo defer, mesmo numa ligação lenta.
+    window.addEventListener('DOMContentLoaded',()=>{
+      if(!root.classList.contains('js-pending'))return
+      const shortcut=document.querySelector('.menu-link:focus')
+      root.classList.remove('js-pending')
+      if(shortcut)document.querySelector('#menu a').focus()
+      
+      
+    },{once:true})
+    
+  }
+  {
+    const root=document.documentElement
+    const events=new AbortController()
+    const show=event=>{
+      if(event.type==='load' ? root.classList.contains('js') : !event.target.closest?.('.hero-media'))return
+      if(event.type==='wheel' && !event.deltaX && !event.shiftKey)return
+      root.classList.remove('cover-only')
+      events.abort()
+    }
+    for(const type of ['pointerdown','wheel','keydown','click','scroll'])
+      document.addEventListener(type,show,{capture:true,passive:true,signal:events.signal})
+    window.addEventListener('load',show,{signal:events.signal})
+    root.classList.add('cover-only')
+  }
+</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}.cover-only .hero-track figure+figure img{display:none}</style>
+<link rel="preload" href="/fonts/BarlowCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site-activity.css">
+<script src="/site.js" defer></script>
+<title>Buggy tours in the Serra da Lousã | TS Aventura</title>
+<meta name="description" content="Drive a buggy from Góis along the dirt tracks of the Serra da Lousã. Compare four tours, prices for 2 or 4 seats and options for larger groups.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/">
+<link rel="alternate" hreflang="pt-PT" href="https://www.transserranoaventura.com/atividades/buggy-serra-da-lousa/">
+<link rel="alternate" hreflang="en" href="https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/">
+<link rel="alternate" hreflang="x-default" href="https://www.transserranoaventura.com/atividades/buggy-serra-da-lousa/">
+<meta property="og:url" content="https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Buggy tours in the Serra da Lousã | TS Aventura">
+<meta property="og:description" content="Drive a buggy from Góis along the dirt tracks of the Serra da Lousã. Compare four tours, prices for 2 or 4 seats and options for larger groups.">
+<meta property="og:site_name" content="TS Aventura">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buggy tours in the Serra da Lousã | TS Aventura">
+<meta name="twitter:description" content="Drive a buggy from Góis along the dirt tracks of the Serra da Lousã. Compare four tours, prices for 2 or 4 seats and options for larger groups.">
+<meta property="og:image" content="https://www.transserranoaventura.com/fotos/buggy-letras-lousa.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1440">
+<meta property="og:image:alt" content="Two buggies parked by the Lousã sign above the valley">
+<meta name="twitter:image" content="https://www.transserranoaventura.com/fotos/buggy-letras-lousa.webp">
+<meta name="twitter:image:alt" content="Two buggies parked by the Lousã sign above the valley">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#pagina","url":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/","name":"Buggy tours in the Serra da Lousã | TS Aventura","description":"Drive a buggy from Góis along the dirt tracks of the Serra da Lousã. Compare four tours, prices for 2 or 4 seats and options for larger groups.","inLanguage":"en","isPartOf":{"@id":"https://www.transserranoaventura.com/en/#site"},"publisher":{"@id":"https://www.transserranoaventura.com/#aventura"},"breadcrumb":{"@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#percurso"},"mainEntity":{"@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#conteudo"},"hasPart":{"@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#faq"}},{"@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#percurso","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://www.transserranoaventura.com/en/"},{"@type":"ListItem","name":"Activities","position":2,"item":"https://www.transserranoaventura.com/en/activities/"},{"@type":"ListItem","name":"Buggy tours in the Serra da Lousã","position":3,"item":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/"}]},{"@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#conteudo","url":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/","description":"Drive a buggy from Góis along the dirt tracks of the Serra da Lousã. Compare four tours, prices for 2 or 4 seats and options for larger groups.","image":"https://www.transserranoaventura.com/fotos/buggy-letras-lousa.webp","mainEntityOfPage":{"@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#pagina"},"@type":"TouristTrip","name":"Buggy tours in the Serra da Lousã","provider":{"@type":"Organization","@id":"https://www.transserranoaventura.com/#aventura","name":"Trans Serrano Aventura"},"offers":{"@type":"AggregateOffer","url":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/","lowPrice":85,"highPrice":720,"offerCount":8,"priceCurrency":"EUR","offeredBy":{"@id":"https://www.transserranoaventura.com/#aventura"},"description":"From €85 for a two-seater buggy on the Standard tour. All tours include 23% VAT.","priceSpecification":{"@type":"PriceSpecification","valueAddedTaxIncluded":true}}},{"@id":"https://www.transserranoaventura.com/en/activities/buggy-serra-da-lousa/#faq","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How long is the tour and how much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Choose 60, 120, 150 or 360 minutes. Prices start at €85 per buggy including VAT."}},{"@type":"Question","name":"If lunch runs over, will I get less time in the buggy?","acceptedAnswer":{"@type":"Answer","text":"The Expedition tour lasts about 6 hours, including an hour for lunch at Manjar na Aldeia. Take your time over the meal. If lunch runs over and your group would like to stay out longer, we can extend the tour so you still get the full ride. Arrange this with your guide."}},{"@type":"Question","name":"Where does the tour start?","acceptedAnswer":{"@type":"Answer","text":"Meet your guide at the Trans Serrano base in Góis 15 minutes before departure."}},{"@type":"Question","name":"Can I bring a 6-year-old?","acceptedAnswer":{"@type":"Answer","text":"Yes. Children aged 6 and over can ride as passengers."}},{"@type":"Question","name":"How does Extra 4×4 work?","acceptedAnswer":{"@type":"Answer","text":"The buggies seat up to 10 people in total. For groups of up to 18, add an 8-seater jeep. Halfway through the tour you swap vehicles with others in your group."}},{"@type":"Question","name":"What if it rains?","acceptedAnswer":{"@type":"Answer","text":"If rain makes driving unsafe, we may change the route or cancel the tour."}}]}]}</script>
+</head>
+<body class="page-activity" data-activity="buggy" data-clarity="">
+<a class="skip" href="#conteudo">Skip to content</a>
+  <header id="topo" class="main-header" tabindex="-1" style="outline-offset:-4px"><div class="wrap head-inner">
+    <a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a>
+    <nav id="menu" aria-label="Main navigation" tabindex="-1"><a href="/en/activities/">Activities</a><a href="/en/schools/">Schools</a><a href="/en/groups/">Groups</a><a href="/en/companies/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a>
+      <span class="languages" role="group" aria-label="Language"><a lang="pt-PT" hreflang="pt-PT" href="/atividades/buggy-serra-da-lousa/" aria-label="PT · Português">PT</a><span aria-hidden="true">|</span><span lang="en" aria-current="true">EN</span></span><div class="mobile-links"><a class="btn reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/en/gift-vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a></div>
+    </nav>
+    <div class="actions">
+      <a class="btn book" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="menu-link circle" href="#menu" aria-label="Go to menu"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></a>
+      <button class="toggle circle" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div></header>
+<main id="conteudo" tabindex="-1"><article class="activity-sheet">
+    <a class="skip" href="#percurso">Skip to activity details</a>
+    <div class="hero-media" role="region" aria-label="Serra da Lousã buggy tour" aria-roledescription="carousel" tabindex="0">
+    <div class="hero-track" tabindex="0" role="region" aria-label="Photo gallery"><figure style="--frame-pos:90% 70%" class="current"><picture><source type="image/avif" srcset="/fotos/buggy-letras-lousa-s.avif 480w, /fotos/buggy-letras-lousa-m.avif 800w, /fotos/buggy-letras-lousa-l.avif 1120w, /fotos/buggy-letras-lousa.avif 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw"><img src="/fotos/buggy-letras-lousa.webp" srcset="/fotos/buggy-letras-lousa-tile.webp 200w, /fotos/buggy-letras-lousa-s.webp 480w, /fotos/buggy-letras-lousa-m.webp 800w, /fotos/buggy-letras-lousa-l.webp 1120w, /fotos/buggy-letras-lousa.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1440" alt="Two buggies parked by the Lousã sign above the valley" data-photo="buggy-letras-lousa" fetchpriority="high" loading="eager" decoding="async"></picture></figure><figure style="--frame-pos:50% 38%"><picture><source type="image/avif" srcset="/fotos/buggy-trilho-s.avif 480w, /fotos/buggy-trilho-m.avif 800w, /fotos/buggy-trilho-l.avif 1120w, /fotos/buggy-trilho.avif 1124w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.348)), (max-width: 1500px) min(100vw, 1120px), 100vw" media="(min-width: 201px) and (min-resolution: 1dppx), (min-width: 267px) and (min-resolution: 0.75dppx), (min-width: 401px) and (min-resolution: 0.5dppx), (min-width: 801px) and (min-resolution: 0.25dppx)"><img src="/fotos/buggy-trilho.webp" srcset="/fotos/buggy-trilho-tile.webp 200w, /fotos/buggy-trilho-xs.webp 360w, /fotos/buggy-trilho-s.webp 480w, /fotos/buggy-trilho-mid.webp 640w, /fotos/buggy-trilho-m.webp 800w, /fotos/buggy-trilho-l.webp 1120w, /fotos/buggy-trilho.webp 1124w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.348)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1124" height="834" alt="Two helmeted riders in a buggy splashing through water in a pine forest in the Serra da Lousã" data-photo="buggy-trilho" fetchpriority="low" loading="lazy" decoding="async"></picture></figure></div>
+    <div class="hero-tools wrap">
+      <a href="/fotos/buggy-letras-lousa.webp" data-open-gallery><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span data-js-only>View 5 photos</span><span class="hero-enlarge">Enlarge cover photo</span></a>
+      <button class="hero-pause paused" aria-label="Play slideshow" data-js-only></button>
+    </div>
+    <span class="sr" aria-live="polite" aria-atomic="true"></span>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-title">
+          <h1>Buggy tours in the Serra da Lousã</h1>
+          <div class="hero-price" data-review-price="true"><strong>From €85</strong> per buggy · VAT included</div>
+          <p class="hero-group-price" data-review-price="true">Standard · €85 for 2 people (2 seats) or €120 for 3 (4 seats)</p>
+        </div>
+        <div class="hero-buttons">
+          <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+          <a class="btn outline" href="/en/contact/?atividade=buggy">Contact</a>
+          <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+        </div>
+        <div class="hero-controls" data-js-only>
+          <button class="circle" aria-label="Previous photo"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <div class="hero-dots"><button class="hero-dot" aria-label="Go to photo 1" aria-current="true"></button><button class="hero-dot" aria-label="Go to photo 2"></button></div>
+          <button class="circle" aria-label="Next photo"><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="detail-cover">
+      <div class="wrap detail-summary">
+        <div class="quick-facts">
+    <div class="jump">
+      <p class="label" id="resumo-ficha">At a glance</p>
+      <a href="#faq">Frequently asked questions <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+    <dl aria-labelledby="resumo-ficha"><div><dt>Duration</dt><dd>60, 120, 150 or 360 min</dd></div><div><dt>Minimum age</dt><dd>6 years for passengers</dd></div><div><dt>Location</dt><dd>Góis</dd></div></dl>
+  </div>
+        <p class="intro">Set off from Góis, near Coimbra, to explore the Serra da Lousã in 60, 120, 150 or 360 minutes. Prices start at €85 per buggy including VAT.</p>
+        
+        <nav class="trail" aria-label="Breadcrumbs"><p><small>
+    <a class="more" href="/en/">Home</a> <span aria-hidden="true">› </span><a class="more" href="/en/activities/">Activities</a> <span aria-hidden="true">› </span><span aria-current="page">Buggy tours in the Serra da Lousã</span>
+  </small></p></nav>
+        <div id="regresso-filtro" hidden><div class="detail-copy"><div class="trail"><a class="back" href="/en/activities/#atividades"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Filter activities</a>
+          <span class="label"><svg class="icon i-land" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 19 10 4l8.5 15h-17ZM7 10l3 2 3-2m.7 0 2.4-3 6.4 12h-4"/></svg>Buggy</span></div></div></div>
+      </div>
+    </div>
+    <div class="wrap detail-grid pad">
+      <aside id="planear" tabindex="-1" class="book-panel" aria-label="Plan your activity" data-review-price="true">
+      <strong>From €85 per buggy · VAT included</strong>
+      <p><span class="repeated-price">From </span>€85 for a two-seater buggy on the Standard tour. All tours include 23% VAT.</p>
+      <a class="map-meeting" href="https://maps.google.com/?q=40.155464,-8.1134659"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg> Meet at the Trans Serrano base in Góis · Open in Google Maps</a>
+      <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Call +351 961 787 772</a>
+      <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+      <dl><div><dt>Duration</dt><dd>60, 120, 150 or 360 min</dd></div><div><dt>Meeting point</dt><dd>Trans Serrano base, Rua D. Luís da Silveira, 2 (Bairro S. Paulo), 3330-304 Góis</dd></div><div><dt>Arrival</dt><dd>15 minutes before the time agreed when you book</dd></div><div><dt>Capacity</dt><dd>2 or 4 seats per buggy. Up to 10 participants, or 18 with Extra 4×4</dd></div><div><dt>Minimum age</dt><dd>6 years for passengers</dd></div><div><dt>Included</dt><dd>Local guide and personal accident insurance</dd></div></dl>
+      <a class="fine" href="/condicoes/">Booking terms</a>
+    </aside>
+      <div class="prose">
+        <h2 id="percurso" tabindex="-1" style="scroll-margin-top:var(--gutter)">What to expect</h2><p>Arrive at our base in Góis 15 minutes before the agreed time for a briefing. Your guide explains the rules and each driver fills in and signs a liability form.</p><p>Standard · 60 min · about 20 km · 2 seats €85 · 4 seats €120. One route takes you through Aigra Nova to Pena and the swing at Aigra Velha. The other follows the Góis rally stage and stops for the views at Alto do Vieiro.</p><p>Premium · 120 min · about 33 km · 2 seats €125 · 4 seats €180. One route takes you through the Aigras to Trevim. The other links Tarrastal and Candosa with the old bridge at Cabreira. On both Premium and Standard, your guide chooses the route on the day.</p><p>Ultra · 150 min · about 40 km · 2 seats €155 · 4 seats €210. Drive almost the entire Góis stage of the World Rally Championship. Follow the track through Sobral to the Mimosa viewpoint.</p><p>Expedition · 360 min (full day) · over 80 km · 2 seats €500 · 4 seats €720. There’s no fixed route. You and your guide choose where to go on the day, depending on the weather. You could visit Candal or Talasnal. The price includes a traditional lunch at Manjar na Aldeia in Aigra Nova.</p><p>Our partner Louzanbuggy supplies the buggies. Browse the <a href="https://louzanbuggy.pt" rel="noopener">buggy tours in the Serra da Lousã</a> before choosing your route.</p><section class="gallery" aria-label="More photos">
+    <p>Buggy tour along the tracks of the Serra da Lousã.</p>
+    <div class="photo-grid"><a href="/fotos/buggy-frente.webp" class="tile" data-gallery="2" aria-label="Enlarge photo · Front view of a buggy among tree trunks, seen from behind another wheel"><img src="/fotos/buggy-frente-m.webp" srcset="/fotos/buggy-frente-tile.webp 200w, /fotos/buggy-frente-xs.webp 360w, /fotos/buggy-frente-s.webp 480w, /fotos/buggy-frente-mid.webp 640w, /fotos/buggy-frente-m.webp 704w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 1.175214 + 12.0342px), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 1.175214 + 12.0342px), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.696423), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.696423)" width="704" height="468" alt="Front view of a buggy among tree trunks, seen from behind another wheel" data-photo="buggy-frente" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/buggy-lama.webp" class="tile" data-gallery="3" aria-label="Enlarge photo · Buggy splashing through mud on a forest trail"><img src="/fotos/buggy-lama-m.webp" srcset="/fotos/buggy-lama-tile.webp 200w, /fotos/buggy-lama-xs.webp 360w, /fotos/buggy-lama-s.webp 480w, /fotos/buggy-lama-m.webp 562w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.586982), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.586982), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.695682), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.695682)" width="562" height="374" alt="Buggy splashing through mud on a forest trail" data-photo="buggy-lama" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/buggy-fila.webp" class="tile" data-gallery="4" aria-label="Enlarge photo · Buggies lined up beside a road among pine trees"><img src="/fotos/buggy-fila-m.webp" srcset="/fotos/buggy-fila-tile.webp 200w, /fotos/buggy-fila-xs.webp 360w, /fotos/buggy-fila-m.webp 422w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.500000), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.500000), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.347634), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.347634)" width="422" height="562" alt="Buggies lined up beside a road among pine trees" data-photo="buggy-fila" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a></div>
+    <template data-gallery-more><img src="/fotos/buggy-frente.webp" srcset="/fotos/buggy-frente-tile.webp 200w, /fotos/buggy-frente-xs.webp 360w, /fotos/buggy-frente-s.webp 480w, /fotos/buggy-frente-mid.webp 640w, /fotos/buggy-frente.webp 704w" sizes="100vw" width="704" height="468" alt="Front view of a buggy among tree trunks, seen from behind another wheel" data-photo="buggy-frente" loading="lazy" decoding="async"><img src="/fotos/buggy-lama.webp" srcset="/fotos/buggy-lama-tile.webp 200w, /fotos/buggy-lama-xs.webp 360w, /fotos/buggy-lama-s.webp 480w, /fotos/buggy-lama.webp 562w" sizes="100vw" width="562" height="374" alt="Buggy splashing through mud on a forest trail" data-photo="buggy-lama" loading="lazy" decoding="async"><img src="/fotos/buggy-fila.webp" srcset="/fotos/buggy-fila-tile.webp 200w, /fotos/buggy-fila-xs.webp 360w, /fotos/buggy-fila.webp 422w" sizes="100vw" width="422" height="562" alt="Buggies lined up beside a road among pine trees" data-photo="buggy-fila" loading="lazy" decoding="async"></template>
+    <dialog aria-label="Serra da Lousã buggy tour photos" class="lightbox">
+      <button class="circle" aria-label="Close gallery" data-close><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <figure><span data-photo-placeholder hidden></span><figcaption aria-live="polite"></figcaption></figure>
+      <div class="gal-actions"><button class="circle" aria-label="Previous photo" data-prev><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+      
+      <button class="circle" aria-label="Next photo" data-next><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+  </section><div class="reading-band"><h2>What’s included and what you’ll need</h2><p>Your off-road 4×4 tour includes a local guide and personal accident insurance. On Standard, Premium and Ultra tours you can request a restaurant lunch, catering or a snack.</p></div><h2>What to bring</h2><p>Wear comfortable clothes and practical shoes and bring water. Depending on the season, pack a warm layer and a change of clothes.</p><div class="reading-band"><h2>Is this trip right for you?</h2><p>First time behind the wheel of a buggy? Start with Standard. Before you book, ask about the minimum age for drivers and which documents you’ll need.</p></div><h2>Prices and booking</h2><p>To book, email geral@transserrano.com or WhatsApp +351 961 787 772. Agree a time when you book and give us the lead contact’s full name, phone number and email address.</p><p>To confirm your booking, pay in full and send us proof of payment.</p><p>If you don’t turn up or cancel without notice in the 24 hours before the tour, Trans Serrano may keep or charge 50% of the price.</p><p>For safety, we may change the route or cancel the trip depending on the weather or how participants are feeling.</p>
+        
+        
+        <a class="story-link" href="/refeicoes/">Lunch and meals <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="story-link" href="/off-road-perto-de-coimbra/">Jeep and buggy tours near Coimbra <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        
+        
+        
+        
+        
+        
+        <small>Updated on <time datetime="2026-12-14">14 December 2026</time></small>
+        
+        <div class="activity-extra faq">
+          <details id="sobre-a-serra">
+            <summary>What our buggy tour was like up to 2026 <svg class="icon i-plus" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary>
+            <p>This is how we ran our buggy tour up to 2026. Today you can choose from the four tours above (Standard, Premium, Ultra and Expedition). All four explore the Serra da Lousã. Depending on the route, you may pass through the schist villages of Pena, Aigra Nova and Aigra Velha, or visit Trevim, Candal and Talasnal.</p><p>We followed winding dirt tracks along the hillsides. At the Chiqueiro viewpoint we stopped to trace the outline of the hills. Up on Trevim, we could hear the wind.</p><p>In Casal Novo, we could see the thin and thick slabs of schist in the walls up close. You could see how the houses fitted the slope of the mountain.</p>
+          </details>
+        </div>
+        <div class="reading-band"><section class="faq" tabindex="-1" aria-label="Frequently asked questions" style="scroll-margin-top:var(--gutter)" id="faq"><h2>Frequently asked questions</h2>
+    <h3>How long is the tour and how much does it cost?</h3><p>Choose 60, 120, 150 or 360 minutes. Prices start at €85 per buggy including VAT.</p><h3>If lunch runs over, will I get less time in the buggy?</h3><p>The Expedition tour lasts about 6 hours, including an hour for lunch at Manjar na Aldeia. Take your time over the meal. If lunch runs over and your group would like to stay out longer, we can extend the tour so you still get the full ride. Arrange this with your guide.</p><h3>Where does the tour start?</h3><p>Meet your guide at the Trans Serrano base in Góis 15 minutes before departure.</p><h3>Can I bring a 6-year-old?</h3><p>Yes. Children aged 6 and over can ride as passengers.</p><h3>How does Extra 4×4 work?</h3><p>The buggies seat up to 10 people in total. For groups of up to 18, add an 8-seater jeep. Halfway through the tour you swap vehicles with others in your group.</p><h3>What if it rains?</h3><p>If rain makes driving unsafe, we may change the route or cancel the tour.</p>
+  </section></div>
+        <p class="faq-actions"><a href="/en/activities/?tipo=grupos">Group activities</a> <a href="/en/contact/">Talk to our team in Góis</a></p>
+        <h2 id="como-chegar" tabindex="-1" style="scroll-margin-top:var(--gutter)">Getting here from Coimbra, Lousã and Miranda do Corvo</h2>
+    <table class="rates local-directions">
+      <caption>Trans Serrano base, Góis · approximate distances and journey times from each town centre</caption>
+      <thead><tr><th scope="col">From</th><th scope="col">Distance</th><th scope="col">Time</th></tr></thead>
+      <tbody><tr><th scope="row">Coimbra</th><td>44 km</td><td>45 min</td></tr><tr><th scope="row">Lousã</th><td>20 km</td><td>20 min</td></tr><tr><th scope="row">Miranda do Corvo</th><td>29 km</td><td>30 min</td></tr></tbody>
+    </table>
+    <p><small>Driving distances to the Trans Serrano base in Góis, calculated using OpenStreetMap/OSRM without traffic.</small></p><section class="activity-location" aria-labelledby="ponto-titulo"><h2 id="ponto-titulo">Meeting point</h2><p>Trans Serrano base, Góis · 40.155464, -8.1134659</p><div class="map-placeholder small-map" data-map data-map-center="-8.1134659,40.155464" role="group" data-js-only aria-label="3D map of the meeting point · Trans Serrano base, Góis"><div class="map-canvas"></div><p class="map-note" hidden>The map is unavailable.</p><script type="application/json" class="map-data">{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.1134659,40.155464]},"properties":{"name":"Trans Serrano base, Góis","label":"Meeting point · Trans Serrano base, Góis","path":"/en/activities/buggy-serra-da-lousa/","google":"https://maps.google.com/?q=40.155464,-8.1134659"}}]}</script></div><a class="btn outline" href="https://maps.google.com/?q=40.155464,-8.1134659">Open in Google Maps<span class="sr"> · Meeting point · Trans Serrano base, Góis</span></a></section>
+        <div class="booking-end" role="region" aria-label="Plan your trip · Serra da Lousã buggy tour">
+    <span class="dock-price">From €85/buggy</span>
+    <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a>
+  </div>
+      </div>
+    </div></article>
+    <section class="wrap pad related"><div class="section-top"><h2>Other activities</h2><a class="more" href="/en/activities/">Show all <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="grid cards compact"><a class="activity-card" data-category="4x4" data-duracao="6" data-tempos="ate3h meiodia dia" data-preco="210" data-familia="false" href="/en/activities/jipe-serra-da-lousa/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/jipe-grupo-tejadilho-s.avif 480w, /fotos/jipe-grupo-tejadilho-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/jipe-grupo-tejadilho-m.webp" srcset="/fotos/jipe-grupo-tejadilho-tile.webp 200w, /fotos/jipe-grupo-tejadilho-s.webp 480w, /fotos/jipe-grupo-tejadilho-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="People in striped shirts beside a jeep and on its roof high in the Serra da Lousã" data-photo="jipe-grupo-tejadilho" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-jipe"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 or 6 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-jipe"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Serra da Lousã</span>
+      <h3 id="nome-jipe">Serra da Lousã 4×4 jeep tour</h3>
+      <p>Explore the Serra da Lousã by jeep for 3 or 6 hours.</p>
+      <div class="card-foot" id="preco-jipe"><span class="amount" data-review-price="true">From €210 <small>per jeep</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="vantours" data-duracao="6" data-tempos="ate3h meiodia dia" data-preco="195" data-familia="false" href="/atividades/vantour-aldeias-do-xisto-da-lousa/">
+    <div class="tile"><img src="/fotos/vanlousa-miradouro-aldeia-m.webp" srcset="/fotos/vanlousa-miradouro-aldeia-tile.webp 200w, /fotos/vanlousa-miradouro-aldeia-s.webp 480w, /fotos/vanlousa-miradouro-aldeia-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Two visitors looking down on a village in the Serra da Lousã" data-photo="vanlousa-miradouro-aldeia" loading="lazy" decoding="async"></div>
+    <span class="card-facts" id="dados-vanLousa"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 or 6 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-vanLousa"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Serra da Lousã</span>
+      <h3 id="nome-vanLousa">Lousã Schist Villages van tour</h3>
+      <p>Visit two villages in half a day or take a full day to see three or four villages and the Neveiros Reais.</p>
+      <div class="card-foot" id="preco-vanLousa"><span class="amount" data-review-price="true">From €195 <small>per vehicle</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="4x4" data-duracao="6" data-tempos="ate3h meiodia dia" data-preco="235" data-familia="false" href="/atividades/passeio-4x4-serra-do-acor/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/jipeacor-subida-terra-s.avif 480w, /fotos/jipeacor-subida-terra-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx)"><img src="/fotos/jipeacor-subida-terra-m.webp" srcset="/fotos/jipeacor-subida-terra-tile.webp 200w, /fotos/jipeacor-subida-terra-s.webp 480w, /fotos/jipeacor-subida-terra-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1080" alt="Silver jeep climbing a rocky dirt track in the Serra do Açor" data-photo="jipeacor-subida-terra" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-jipeAcor"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 or 6 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-jipeAcor"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Serra do Açor</span>
+      <h3 id="nome-jipeAcor">Piódão and Serra do Açor jeep tour</h3>
+      <p>From forest to ridge, choose where to stop with your guide on the way to Piódão.</p>
+      <div class="card-foot" id="preco-jipeAcor"><span class="amount" data-review-price="true">From €235 <small>per jeep</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="4x4" data-duracao="6" data-tempos="ate3h meiodia dia" data-preco="290" data-familia="false" href="/atividades/passeio-4x4-serra-da-estrela/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/jipeestrela-vista-povoacao-s.avif 480w, /fotos/jipeestrela-vista-povoacao-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx)"><img src="/fotos/jipeestrela-vista-povoacao-m.webp" srcset="/fotos/jipeestrela-vista-povoacao-tile.webp 200w, /fotos/jipeestrela-vista-povoacao-s.webp 480w, /fotos/jipeestrela-vista-povoacao-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="884" alt="Two people sitting above a village on the valley floor on the Serra da Estrela route" data-photo="jipeestrela-vista-povoacao" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-jipeEstrela"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> 3 or 6 h</span>
+    <div class="tile-text">
+      <span class="place" id="local-jipeEstrela"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Serra da Estrela</span>
+      <h3 id="nome-jipeEstrela">Serra da Estrela jeep tour</h3>
+      <p>Look down over the Zêzere Valley before descending to Covão d’Ametade with your guide.</p>
+      <div class="card-foot" id="preco-jipeEstrela"><span class="amount" data-review-price="true">From €290 <small>per jeep</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a></div></section></main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a><p>Trans Serrano Aventura<br>Rua D. Luís da Silveira, 2 (Bairro S. Paulo),<br>3330-304 Góis</p><a href="mailto:geral@transserrano.com?subject=Serra%20da%20Lous%C3%A3%20buggy%20tour&amp;body=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.">geral@transserrano.com</a></div>
+    <nav aria-label="Explore"><a href="/en/activities/">Activities</a><a href="/en/schools/">Schools</a><a href="/en/groups/">Groups</a><a href="/en/companies/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a><a href="/expedicoes/">Expeditions and cultural tours</a></nav>
+    <nav aria-label="Trip information"><a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a><a href="/en/gift-vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a href="/fichas-preparacao/">Activity guides</a><a href="/preparar-a-atividade/">Preparation and insurance</a><a href="/en/contact/#encontro">Meeting point</a></nav>
+    <div><p class="label">Talk to TS Aventura</p><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a><p>Calls to a Portuguese mobile number · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></p></div>
+  </div>
+  <div class="foot-grid local-footer">
+    <details><summary class="label">Plan your trip <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Plan your trip"><a href="/en/groups/">Groups</a><a href="/en/schools/">Schools</a><a href="/preparar-atividade-aquatica/">What to bring to the river</a><a href="/o-que-fazer-em-gois/">Things to do in Góis</a><a href="/o-que-fazer-na-lousa/">Things to do around Lousã</a><a href="/atividades-com-criancas-gois/">Góis with children</a><a href="/escalada-espeleologia-gois/">Climbing in Góis and caving in Penela</a></nav>
+  </details>
+    <details><summary class="label">Nearby <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Nearby"><a href="/onde-ficar/">Where to stay</a><a href="/canyoning-gois/">Canyoning in Góis</a><a href="/off-road-perto-de-coimbra/">Jeep and buggy tours near Coimbra</a><a href="/caminhada-aquatica-gois/">River walking in Góis and Arganil</a><a href="/canoagem-perto-de-coimbra/">Canoeing near Coimbra</a><a href="/aldeias-do-xisto-lousa-gois/">Schist Villages in Lousã and Góis</a><a href="/paintball-coimbra-gois/">Paintball in Coimbra and Góis</a><a href="/serra-do-acor-arganil/">Serra do Açor and the rivers of Arganil</a><a href="/serra-da-estrela/">Serra da Estrela on foot, by jeep or by van</a><a href="/serra-do-sico/">Serra do Sicó by jeep or van</a><a href="/team-building-perto-de-coimbra/">Team building in Góis near Coimbra</a><a href="/btt-e-bicicletas-gois/">Mountain biking and bike hire in Góis</a></nav>
+  </details>
+    <nav aria-label="Trans Serrano network"><p class="label">Trans Serrano network</p>
+      <a href="/trans-serrano-viagens/">Trans Serrano Viagens</a>
+      <a href="https://transserranoviagens.pt/" rel="noopener">Organised trips with Trans Serrano Viagens</a>
+      <a href="https://www.facebook.com/TransSerranoAventura" rel="noopener">Facebook</a><a href="https://www.instagram.com/trans_serrano/" rel="noopener">Instagram</a><a href="https://www.youtube.com/@transserrano" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+  <div class="foot-row"><a href="/condicoes/">Terms</a><a href="/seguro/">Insurance</a><a href="/privacidade/">Privacy</a><a href="/cookies/">Cookies</a><a href="/acessibilidade/">Accessibility</a><a href="/condicoes/#reclamacoes">Complaints and dispute resolution</a><button data-cookies>Manage cookies</button>
+    <a class="circle" href="#topo" aria-label="Back to top"><svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</div></footer>
+<nav class="mobile-booking call-dock" aria-label="Shortcuts">
+    <a href="/en/activities/"><svg class="icon i-grid" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg> Activities</a>
+    <a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D."><svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg> WhatsApp</a>
+    <a class="btn dock-reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CSerra%20da%20Lous%C3%A3%20buggy%20tour%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+<dialog id="cookies" class="cookie-panel" aria-label="Cookie preferences" aria-describedby="cookies-info cookies-state" style="overflow-wrap:anywhere" hidden>
+    <button class="close-consent circle" aria-label="Close preferences"><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <strong style="padding-right:40px">Privacy and cookies</strong>
+    <p id="cookies-info">Analytics are off. You can save your preference for when they become available. <a href="/cookies/">Cookie policy</a></p>
+    <p id="cookies-state" role="status" aria-atomic="true"></p>
+    <div><button class="btn outline" data-choice="no">Decline</button>
+    <button class="btn outline" data-choice="yes">Accept analytics</button></div>
+  </dialog>
+</body></html>

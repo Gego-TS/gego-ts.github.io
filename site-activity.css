@@ -911,11 +911,11 @@ html:not(.js) .head-inner{border-radius:20px}
 .actions .btn{padding-inline:9px}
 
 }
-@media(max-width:390px){.actions .book[aria-label^="Pedir preço"]{padding-inline:9px}
+@media(max-width:390px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:9px}
 
 }
-@media(max-width:379px){.actions .book[aria-label^="Pedir preço"]{padding-inline:7px}
-.actions .book[aria-label^="Pedir preço"] .icon{display:none}
+@media(max-width:379px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:7px}
+.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]) .icon{display:none}
 
 }.call-dock,.booking-end{display:none}
 
@@ -933,7 +933,7 @@ html:not(.js) .head-inner{border-radius:20px}
 .call-dock a:nth-child(2){margin-inline:auto}
 .call-dock .icon{width:20px;height:20px}
 .call-dock .btn{min-height:44px;padding-inline:min(18px,4vw);gap:7px;font-size:.8125rem}
-.call-dock .dock-reserve[aria-label^="Pedir preço"]{white-space:nowrap;padding-inline:min(14px,3vw)}
+.call-dock .dock-reserve:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){white-space:nowrap;padding-inline:min(14px,3vw)}
 .call-dock.over-table:not(:focus-within),body:has(.main-header.open,dialog[open],.maplibregl-pseudo-fullscreen) .call-dock{visibility:hidden}
 .booking-end{display:grid;gap:10px;text-align:center;padding:20px 0}
 .dock-price{font-weight:750;color:var(--lime)}
@@ -956,6 +956,8 @@ a:not(.skip){min-width:var(--target)}
 @media(max-width:360px){}
 @media(prefers-reduced-motion:reduce){}.page-home .collection h2,#filmes h2,.group-feature h2{font-size:clamp(44px,5.1vw,86px);line-height:.98}
 .cards{gap:22px}
+.card-name::after{content:"";position:absolute;inset:0}
+.ask-price{position:relative;display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;color:var(--lime);text-decoration:underline;text-underline-offset:4px}
 .cards .activity-card{border:var(--stroke);border-radius:20px;overflow:hidden}
 .cards .activity-card::before{content:none}
 .cards .tile{border-radius:0;aspect-ratio:1.55}

@@ -1171,9 +1171,9 @@ function requestAudience(params=new URLSearchParams(location.search)) {
     if(local.length) return audiences.has(local[0])?local[0]:'geral'
     return [...audiences].find(([,option])=>option.legacy===legacy[0])?.[0]??'geral'
   }
-  if(location.pathname==='/grupos/') return 'grupo'
-  if(location.pathname==='/escolas/') return 'escola'
-  if(['/empresas/','/team-building-perto-de-coimbra/'].includes(location.pathname)) return 'empresa'
+  if(['/grupos/','/en/groups/'].includes(location.pathname)) return 'grupo'
+  if(['/escolas/','/en/schools/'].includes(location.pathname)) return 'escola'
+  if(['/empresas/','/en/companies/','/team-building-perto-de-coimbra/'].includes(location.pathname)) return 'empresa'
   if(location.pathname==='/atividades-com-criancas-gois/') return 'familia'
   const from=params.getAll('de')
   if(document.body.dataset.activity && from.length===1) {
@@ -1207,7 +1207,7 @@ function retainAudience() {
   }
   if(sheet) {
     // O nome e o caminho vêm do modelo da ficha, nunca do texto da consulta.
-    if(!general || sheet.pathname==='/empresas/') sheet.search='?publico='+audience
+    if(!general || ['/empresas/','/en/companies/'].includes(sheet.pathname)) sheet.search='?publico='+audience
     if(panel) sheet.setAttribute('aria-label',sheet.textContent.trim()+(en?' · Back to activity':' · Voltar à ficha'))
   }
   const context=general?'':en?' '+subject+'.':' '+subject.replace(/^Pedido /,'O pedido é ')+'.'
@@ -1216,7 +1216,7 @@ function retainAudience() {
     const guides=['/precos-grupos-jovens/','/packs-em-gois/','/refeicoes/','/ateliers/','/alugueres/',
       '/fichas-preparacao/','/preparar-a-atividade/','/preparar-atividade-aquatica/']
     // O público inferido do filtro deixa de se aplicar quando mudas de filtro.
-    const fromFilter=document.body.dataset.activity && location.pathname!=='/empresas/' &&
+    const fromFilter=document.body.dataset.activity && !['/empresas/','/en/companies/'].includes(location.pathname) &&
       !params.has('publico') && !params.has('audience')
     // Ao definir a.search, retainActivity pode ter convertido endereços relativos em absolutos.
     for(const a of all('a[href]:not([href^="#"], .sheet-list details > a, .request-audience a)')) {

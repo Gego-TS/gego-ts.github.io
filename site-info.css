@@ -821,11 +821,11 @@ html:not(.js) .head-inner{border-radius:20px}
 .actions .btn{padding-inline:9px}
 
 }
-@media(max-width:390px){.actions .book[aria-label^="Pedir preço"]{padding-inline:9px}
+@media(max-width:390px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:9px}
 
 }
-@media(max-width:379px){.actions .book[aria-label^="Pedir preço"]{padding-inline:7px}
-.actions .book[aria-label^="Pedir preço"] .icon{display:none}
+@media(max-width:379px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:7px}
+.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]) .icon{display:none}
 
 }.call-dock,.booking-end{display:none}
 
@@ -843,7 +843,7 @@ html:not(.js) .head-inner{border-radius:20px}
 .call-dock a:nth-child(2){margin-inline:auto}
 .call-dock .icon{width:20px;height:20px}
 .call-dock .btn{min-height:44px;padding-inline:min(18px,4vw);gap:7px;font-size:.8125rem}
-.call-dock .dock-reserve[aria-label^="Pedir preço"]{white-space:nowrap;padding-inline:min(14px,3vw)}
+.call-dock .dock-reserve:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){white-space:nowrap;padding-inline:min(14px,3vw)}
 .call-dock.over-table:not(:focus-within),body:has(.main-header.open,dialog[open],.maplibregl-pseudo-fullscreen) .call-dock{visibility:hidden}
 
 }

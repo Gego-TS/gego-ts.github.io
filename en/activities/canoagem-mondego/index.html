@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b09">
+
+<link rel="icon" type="image/png" href="/simbolo.png">
+<script>
+  {
+    const root=document.documentElement
+    root.classList.add('js-pending')
+    
+    // DOMContentLoaded espera pelo defer, mesmo numa ligação lenta.
+    window.addEventListener('DOMContentLoaded',()=>{
+      if(!root.classList.contains('js-pending'))return
+      const shortcut=document.querySelector('.menu-link:focus')
+      root.classList.remove('js-pending')
+      if(shortcut)document.querySelector('#menu a').focus()
+      
+      
+    },{once:true})
+    
+  }
+  {
+    const root=document.documentElement
+    const events=new AbortController()
+    const show=event=>{
+      if(event.type==='load' ? root.classList.contains('js') : !event.target.closest?.('.hero-media'))return
+      if(event.type==='wheel' && !event.deltaX && !event.shiftKey)return
+      root.classList.remove('cover-only')
+      events.abort()
+    }
+    for(const type of ['pointerdown','wheel','keydown','click','scroll'])
+      document.addEventListener(type,show,{capture:true,passive:true,signal:events.signal})
+    window.addEventListener('load',show,{signal:events.signal})
+    root.classList.add('cover-only')
+  }
+</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}.cover-only .hero-track figure+figure img{display:none}</style>
+<link rel="preload" href="/fonts/BarlowCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site-activity.css">
+<script src="/site.js" defer></script>
+<title>Canoeing on the Mondego near Coimbra | TS Aventura</title>
+<meta name="description" content="Paddle 12 km from Carvoeira to Palheiros on a beginner-friendly stretch of the Mondego. See group rates and where to meet your guide in Coimbra.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.transserranoaventura.com/en/activities/canoagem-mondego/">
+<link rel="alternate" hreflang="pt-PT" href="https://www.transserranoaventura.com/atividades/canoagem-mondego/">
+<link rel="alternate" hreflang="en" href="https://www.transserranoaventura.com/en/activities/canoagem-mondego/">
+<link rel="alternate" hreflang="x-default" href="https://www.transserranoaventura.com/atividades/canoagem-mondego/">
+<meta property="og:url" content="https://www.transserranoaventura.com/en/activities/canoagem-mondego/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Canoeing on the Mondego near Coimbra | TS Aventura">
+<meta property="og:description" content="Paddle 12 km from Carvoeira to Palheiros on a beginner-friendly stretch of the Mondego. See group rates and where to meet your guide in Coimbra.">
+<meta property="og:site_name" content="TS Aventura">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Canoeing on the Mondego near Coimbra | TS Aventura">
+<meta name="twitter:description" content="Paddle 12 km from Carvoeira to Palheiros on a beginner-friendly stretch of the Mondego. See group rates and where to meet your guide in Coimbra.">
+<meta property="og:image" content="https://www.transserranoaventura.com/fotos/mondego-canoa-amarela.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1440">
+<meta property="og:image:alt" content="Two paddlers in red buoyancy aids in a yellow canoe on the Mondego">
+<meta name="twitter:image" content="https://www.transserranoaventura.com/fotos/mondego-canoa-amarela.webp">
+<meta name="twitter:image:alt" content="Two paddlers in red buoyancy aids in a yellow canoe on the Mondego">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#pagina","url":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/","name":"Canoeing on the Mondego near Coimbra | TS Aventura","description":"Paddle 12 km from Carvoeira to Palheiros on a beginner-friendly stretch of the Mondego. See group rates and where to meet your guide in Coimbra.","inLanguage":"en","isPartOf":{"@id":"https://www.transserranoaventura.com/en/#site"},"publisher":{"@id":"https://www.transserranoaventura.com/#aventura"},"breadcrumb":{"@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#percurso"},"mainEntity":{"@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#conteudo"},"hasPart":{"@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#faq"}},{"@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#percurso","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://www.transserranoaventura.com/en/"},{"@type":"ListItem","name":"Activities","position":2,"item":"https://www.transserranoaventura.com/en/activities/"},{"@type":"ListItem","name":"Canoeing on the Mondego from Penacova to Coimbra","position":3,"item":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/"}]},{"@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#conteudo","url":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/","description":"Paddle 12 km from Carvoeira to Palheiros on a beginner-friendly stretch of the Mondego. See group rates and where to meet your guide in Coimbra.","image":"https://www.transserranoaventura.com/fotos/mondego-canoa-amarela.webp","mainEntityOfPage":{"@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#pagina"},"@type":"TouristTrip","name":"Canoeing on the Mondego from Penacova to Coimbra","provider":{"@type":"Organization","@id":"https://www.transserranoaventura.com/#aventura","name":"Trans Serrano Aventura"},"areaServed":{"@type":"Place","name":"Penacova and Coimbra"},"offers":{"@type":"Offer","url":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/","price":21.5,"priceCurrency":"EUR","description":"From €21.50 per person, 23% VAT included.","offeredBy":{"@id":"https://www.transserranoaventura.com/#aventura"},"priceSpecification":{"@type":"UnitPriceSpecification","minPrice":21.5,"priceCurrency":"EUR","unitText":"person","valueAddedTaxIncluded":true}}},{"@id":"https://www.transserranoaventura.com/en/activities/canoagem-mondego/#faq","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Should I go straight to Carvoeira?","acceptedAnswer":{"@type":"Answer","text":"No. We meet at Palheiros river beach, where the trip ends, and take you to the weir."}},{"@type":"Question","name":"Do I need to know how to swim?","acceptedAnswer":{"@type":"Answer","text":"Check with us before you book. Let us know if anyone feels uneasy in deep water."}},{"@type":"Question","name":"Can I have lunch at the end?","acceptedAnswer":{"@type":"Answer","text":"Yes. Ask us about lunch options separately. Price on request."}},{"@type":"Question","name":"What if the Mondego is running high?","acceptedAnswer":{"@type":"Answer","text":"If the current is too strong, we may have to cancel on the day."}}]}]}</script>
+</head>
+<body class="page-activity" data-activity="mondego" data-clarity="">
+<a class="skip" href="#conteudo">Skip to content</a>
+  <header id="topo" class="main-header" tabindex="-1" style="outline-offset:-4px"><div class="wrap head-inner">
+    <a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a>
+    <nav id="menu" aria-label="Main navigation" tabindex="-1"><a href="/en/activities/">Activities</a><a href="/en/schools/">Schools</a><a href="/en/groups/">Groups</a><a href="/en/companies/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a>
+      <span class="languages" role="group" aria-label="Language"><a lang="pt-PT" hreflang="pt-PT" href="/atividades/canoagem-mondego/" aria-label="PT · Português">PT</a><span aria-hidden="true">|</span><span lang="en" aria-current="true">EN</span></span><div class="mobile-links"><a class="btn reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/en/gift-vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a></div>
+    </nav>
+    <div class="actions">
+      <a class="btn book" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="menu-link circle" href="#menu" aria-label="Go to menu"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></a>
+      <button class="toggle circle" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div></header>
+<main id="conteudo" tabindex="-1"><article class="activity-sheet">
+    <a class="skip" href="#percurso">Skip to activity details</a>
+    <div class="hero-media" role="region" aria-label="Canoeing on the Mondego" aria-roledescription="carousel" tabindex="0">
+    <div class="hero-track" tabindex="0" role="region" aria-label="Photo gallery"><figure style="--frame-pos:50% 55%" class="current"><picture><source type="image/avif" srcset="/fotos/mondego-canoa-amarela-s.avif 480w, /fotos/mondego-canoa-amarela-m.avif 800w, /fotos/mondego-canoa-amarela-l.avif 1120w, /fotos/mondego-canoa-amarela.avif 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw"><img src="/fotos/mondego-canoa-amarela.webp" srcset="/fotos/mondego-canoa-amarela-tile.webp 200w, /fotos/mondego-canoa-amarela-s.webp 480w, /fotos/mondego-canoa-amarela-m.webp 800w, /fotos/mondego-canoa-amarela-l.webp 1120w, /fotos/mondego-canoa-amarela.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1440" alt="Two paddlers in red buoyancy aids in a yellow canoe on the Mondego" data-photo="mondego-canoa-amarela" fetchpriority="high" loading="eager" decoding="async"></picture></figure><figure style="--frame-pos:45% 41%"><picture><source type="image/avif" srcset="/fotos/mondego-rapido-s.avif 480w, /fotos/mondego-rapido-m.avif 800w, /fotos/mondego-rapido-l.avif 1120w, /fotos/mondego-rapido.avif 1600w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" media="(min-width: 201px) and (min-resolution: 1dppx), (min-width: 267px) and (min-resolution: 0.75dppx), (min-width: 401px) and (min-resolution: 0.5dppx), (min-width: 801px) and (min-resolution: 0.25dppx)"><img src="/fotos/mondego-rapido.webp" srcset="/fotos/mondego-rapido-tile.webp 200w, /fotos/mondego-rapido-xs.webp 360w, /fotos/mondego-rapido-s.webp 480w, /fotos/mondego-rapido-mid.webp 640w, /fotos/mondego-rapido-m.webp 800w, /fotos/mondego-rapido.webp 1600w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1600" height="1200" alt="Two paddlers taking a canoe down a rapid on the Mondego" data-photo="mondego-rapido" fetchpriority="low" loading="lazy" decoding="async"></picture></figure><figure style="--frame-pos:45% 61%"><img src="/fotos/mondego-dupla-rapido.webp" srcset="/fotos/mondego-dupla-rapido-s.webp 480w, /fotos/mondego-dupla-rapido-m.webp 800w, /fotos/mondego-dupla-rapido-l.webp 1120w, /fotos/mondego-dupla-rapido.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1440" alt="Two paddlers taking a yellow canoe through a rapid on the Mondego" data-photo="mondego-dupla-rapido" fetchpriority="low" loading="lazy" decoding="async"></figure><figure style="--frame-pos:60% 96%"><img src="/fotos/mondego-reflexo.webp" srcset="/fotos/mondego-reflexo-tile.webp 200w, /fotos/mondego-reflexo-xs.webp 360w, /fotos/mondego-reflexo-s.webp 480w, /fotos/mondego-reflexo-mid.webp 640w, /fotos/mondego-reflexo-m.webp 800w, /fotos/mondego-reflexo.webp 1600w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1600" height="1200" alt="Riverbanks reflected in the water beside a group of canoes on the Mondego" data-photo="mondego-reflexo" fetchpriority="low" loading="lazy" decoding="async"></figure></div>
+    <div class="hero-tools wrap">
+      <a href="/fotos/mondego-canoa-amarela.webp" data-open-gallery><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span data-js-only>View 8 photos and video</span><span class="hero-enlarge">Enlarge cover photo</span></a>
+      <button class="hero-pause paused" aria-label="Play slideshow" data-js-only></button>
+    </div>
+    <span class="sr" aria-live="polite" aria-atomic="true"></span>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-title">
+          <h1>Canoeing on the Mondego from Penacova to Coimbra</h1>
+          <div class="hero-price" data-review-price="true"><strong>From €21.50</strong> per person in a group of 50</div>
+          <p class="hero-group-price" data-review-price="true">For 10 people, you pay €30 each. The minimum charge is €300 per trip.</p>
+        </div>
+        <div class="hero-buttons">
+          <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+          <a class="btn outline" href="/en/contact/?atividade=mondego">Contact</a>
+          <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+        </div>
+        <div class="hero-controls" data-js-only>
+          <button class="circle" aria-label="Previous photo"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <div class="hero-dots"><button class="hero-dot" aria-label="Go to photo 1" aria-current="true"></button><button class="hero-dot" aria-label="Go to photo 2"></button><button class="hero-dot" aria-label="Go to photo 3"></button><button class="hero-dot" aria-label="Go to photo 4"></button></div>
+          <button class="circle" aria-label="Next photo"><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="detail-cover">
+      <div class="wrap detail-summary">
+        <div class="quick-facts">
+    <div class="jump">
+      <p class="label" id="resumo-ficha">At a glance</p>
+      <a href="#faq">Frequently asked questions <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+    <dl aria-labelledby="resumo-ficha"><div><dt>Duration</dt><dd>About 4 h</dd></div><div><dt>Level</dt><dd>Beginner</dd></div><div><dt>Location</dt><dd>Penacova and Coimbra</dd></div></dl>
+  </div>
+        <p class="intro">Never paddled before? Try canoeing down the Mondego from Penacova to Coimbra. Allow about 4 hours. Prices start at €21.50 per person for a group of 50.</p>
+        
+        <nav class="trail" aria-label="Breadcrumbs"><p><small>
+    <a class="more" href="/en/">Home</a> <span aria-hidden="true">› </span><a class="more" href="/en/activities/">Activities</a> <span aria-hidden="true">› </span><span aria-current="page">Canoeing on the Mondego from Penacova to Coimbra</span>
+  </small></p></nav>
+        <div id="regresso-filtro" hidden><div class="detail-copy"><div class="trail"><a class="back" href="/en/activities/#atividades"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Filter activities</a>
+          <span class="label"><svg class="icon i-water" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6q2.5 2.3 5 0t5 0 5 0 5 0M2 12q2.5 2.3 5 0t5 0 5 0 5 0M2 18q2.5 2.3 5 0t5 0 5 0 5 0"/></svg>Water</span></div></div></div>
+      </div>
+    </div>
+    <div class="wrap detail-grid pad local-activity">
+      <aside id="planear" tabindex="-1" class="book-panel" aria-label="Plan your activity" data-review-price="true">
+      <strong>From €21.50</strong>
+      <p><span class="repeated-price">From €21.50 per person, </span>23% VAT included.</p>
+      <table class="rates">
+        <caption>Prices by group size</caption>
+        <thead><tr><th scope="col">Participants</th><th scope="col">Price per person</th></tr></thead>
+        <tbody><tr><th scope="row">10</th><td>€30</td></tr><tr><th scope="row">20</th><td>€25</td></tr><tr><th scope="row">30</th><td>€22.50</td></tr><tr><th scope="row">50</th><td>€21.50</td></tr></tbody>
+      </table>
+      <p><b>Minimum charge per trip · €300.</b> Allow about 4 hours.</p>
+      <a class="map-meeting" href="#como-chegar"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg> Meet at Palheiros river beach, Coimbra · See distances and map</a>
+      <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Call +351 961 787 772</a>
+      <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+      <dl><div><dt>Duration</dt><dd>About 4 h</dd></div><div><dt>Meeting area</dt><dd>09:30 at Palheiros river beach, Coimbra</dd></div><div><dt>Level</dt><dd>Beginner</dd></div><div><dt>Included</dt><dd>Equipment and transport to the launch point</dd></div></dl>
+      <a class="fine" href="/condicoes/">Booking terms</a>
+    </aside>
+      <div class="prose">
+        <h2 id="percurso" tabindex="-1" style="scroll-margin-top:var(--gutter)">What to expect</h2><p>You set off by canoe near the Carvoeira weir on the Mondego and finish at Palheiros river beach.</p><p>We guided our first commercial canoe trip on this stretch between Penacova and Coimbra. We still recommend these 12 km if you’re learning to paddle.</p><p>Leave your car at Palheiros and walk across the bridge to the right bank. Turn right and head up to the main road, where your instructor will be waiting.</p><p>Downstream of Carvoeira, look for birds in the branches overhanging the river. In summer you can feel the bow rise and fall through the small rapids. Around 13:00 we pull in to the bank for a bite to eat.</p><section class="gallery" aria-label="Photo and video gallery">
+    <p>Daytime canoe trip on the Mondego from Penacova to Coimbra.</p>
+    <div class="photo-grid"><a href="/fotos/mondego-rio.webp" class="tile" data-gallery="6" aria-label="Enlarge photo · Two people paddling on the Mondego with a bridge in the distance"><img src="/fotos/mondego-rio-m.webp" srcset="/fotos/mondego-rio-tile.webp 200w, /fotos/mondego-rio-xs.webp 360w, /fotos/mondego-rio-s.webp 480w, /fotos/mondego-rio-m.webp 800w, /fotos/mondego-rio-l.webp 1120w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 1.042535 + 10.6756px), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 1.042535 + 10.6756px), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.617799), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.617799)" width="1600" height="1199" alt="Two people paddling on the Mondego with a bridge in the distance" data-photo="mondego-rio" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/mondego-reflexo.webp" class="tile" data-gallery="3" aria-label="Enlarge photo · Riverbanks reflected in the water beside a group of canoes on the Mondego"><img src="/fotos/mondego-reflexo-m.webp" srcset="/fotos/mondego-reflexo-tile.webp 200w, /fotos/mondego-reflexo-xs.webp 360w, /fotos/mondego-reflexo-s.webp 480w, /fotos/mondego-reflexo-mid.webp 640w, /fotos/mondego-reflexo-m.webp 800w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.520833), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.520833), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.617284), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.617284)" width="1600" height="1200" alt="Riverbanks reflected in the water beside a group of canoes on the Mondego" data-photo="mondego-reflexo" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/mondego-ponte.webp" class="tile" data-gallery="7" aria-label="Enlarge photo · Looking towards the bridge from a canoe on the Mondego"><img src="/fotos/mondego-ponte-m.webp" srcset="/fotos/mondego-ponte-tile.webp 200w, /fotos/mondego-ponte-xs.webp 360w, /fotos/mondego-ponte-s.webp 480w, /fotos/mondego-ponte-m.webp 800w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.520833), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.520833), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.617284), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.617284)" width="1600" height="1200" alt="Looking towards the bridge from a canoe on the Mondego" data-photo="mondego-ponte" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a></div>
+    <template data-gallery-more><img src="/fotos/mondego-bracos-erguidos.webp" srcset="/fotos/mondego-bracos-erguidos-s.webp 480w, /fotos/mondego-bracos-erguidos-m.webp 800w, /fotos/mondego-bracos-erguidos-l.webp 1120w, /fotos/mondego-bracos-erguidos.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Two paddlers raising their arms in a canoe between the green slopes of the Mondego valley" data-photo="mondego-bracos-erguidos" loading="lazy" decoding="async"><img src="/fotos/mondego-pagaias.webp" srcset="/fotos/mondego-pagaias-s.webp 480w, /fotos/mondego-pagaias-m.webp 800w, /fotos/mondego-pagaias-l.webp 1120w, /fotos/mondego-pagaias.webp 1920w" sizes="100vw" width="1920" height="1440" alt="Paddlers gathered midstream on the Mondego with yellow paddles raised" data-photo="mondego-pagaias" loading="lazy" decoding="async"><img src="/fotos/mondego-rio.webp" srcset="/fotos/mondego-rio-tile.webp 200w, /fotos/mondego-rio-xs.webp 360w, /fotos/mondego-rio-s.webp 480w, /fotos/mondego-rio-m.webp 800w, /fotos/mondego-rio-l.webp 1120w, /fotos/mondego-rio.webp 1600w" sizes="100vw" width="1600" height="1199" alt="Two people paddling on the Mondego with a bridge in the distance" data-photo="mondego-rio" loading="lazy" decoding="async"><img src="/fotos/mondego-ponte.webp" srcset="/fotos/mondego-ponte-tile.webp 200w, /fotos/mondego-ponte-xs.webp 360w, /fotos/mondego-ponte-s.webp 480w, /fotos/mondego-ponte-m.webp 800w, /fotos/mondego-ponte.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Looking towards the bridge from a canoe on the Mondego" data-photo="mondego-ponte" loading="lazy" decoding="async"></template>
+    <dialog aria-label="Mondego canoe trip photos and video" class="lightbox">
+      <button class="circle" aria-label="Close gallery" data-close><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <figure><span data-photo-placeholder hidden></span><video controls playsinline preload="none" aria-label="Tandem canoes between the wooded slopes of the Mondego valley" hidden>
+        <source data-src="/video/canoagem-mondego-hero.webm" type="video/webm">
+        <source data-src="/video/canoagem-mondego-hero.mp4" type="video/mp4">
+      </video><figcaption aria-live="polite"></figcaption></figure>
+      <div class="gal-actions"><button class="circle" aria-label="Previous photo" data-prev><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+      <button data-clip>View video</button>
+      <button class="circle" aria-label="Next photo" data-next><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+  </section><div class="reading-band"><h2>What’s included and what you’ll need</h2><p>We take you to the launch point and carry your snacks in our vehicle. Your booking covers canoeing equipment, a guide and insurance. The photos are free.</p></div><h2>What to bring</h2><p>Bring your own water and a light lunch. In hot weather, bring a hat, sunscreen and trainers or closed-toe sandals. In cold weather, pack a rash vest and swimwear too. Ask us whether we provide wetsuits. Keep a towel and dry clothes for the finish.</p><a class="story-link" href="/preparar-atividade-aquatica/#mondego">See what to pack for the daytime Mondego canoe trip <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><div class="reading-band"><h2>Is this trip right for you?</h2><p>You don’t need experience, but you’ll be paddling for several kilometres. Talk to us before booking if you’re worried about keeping that up. In autumn and winter, we advise against this trip for anyone under 16.</p></div><h2>Prices and booking</h2><p>Children under 5 or riding in the middle without paddling pay €7.50 each. See the booking panel for rates for the rest of your group.</p><a class="story-link" href="#planear">See prices per person <svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a><p>Call or WhatsApp +351 961 787 772 with your date and group size. You get one free place for every 25 paying participants on the same booking.</p><p>Give us the lead contact’s full name, phone number and email. Companies and other organisations pay 50% at least 5 days in advance and email proof of payment. If you’re booking privately, ask whether a deposit is needed.</p><p>If you don’t turn up or drop out in the last 24 hours without prior notice, we may charge or keep 50% of the price.</p><p>We may change or cancel the trip for safety reasons, including bad weather. If water levels are low, check the route with us.</p>
+        
+        <p>When you <a href="/expedicoes/#pedido">ask for a tailor-made multi-day expedition</a>, mention canoeing on the Mondego as an example. Check the itinerary with us before booking your travel.</p><a class="story-link" href="/precos-grupos-jovens/#precos">Youth group rates (PT) <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="story-link" href="/refeicoes/">Lunch and meals <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="story-link" href="/canoagem-perto-de-coimbra/">Guide to canoeing on the Mondego, Ceira and Alva <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="story-link" href="/o-que-fazer-em-gois/">More ideas for a day by the Ceira in Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="story-link" href="/historias/trans-serrano-desde-1999/">Our first canoes on the Ceira and the Mondego <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        
+        
+        
+        <a class="story-link" href="/atividades/canoagem-rio-mondego-noturna/">Moonlight canoeing on the Mondego <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="story-link" href="/en/activities/?tipo=canoagem">Compare canoe trips <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        <small>Updated on <time datetime="2026-12-15">15 December 2026</time></small>
+        
+        
+        <div class="reading-band"><section class="faq" tabindex="-1" aria-label="Frequently asked questions" style="scroll-margin-top:var(--gutter)" id="faq"><h2>Frequently asked questions</h2>
+    <h3>Should I go straight to Carvoeira?</h3><p>No. We meet at Palheiros river beach, where the trip ends, and take you to the weir.</p><h3>Do I need to know how to swim?</h3><p>Check with us before you book. Let us know if anyone feels uneasy in deep water.</p><h3>Can I have lunch at the end?</h3><p>Yes. Ask us about lunch options separately. Price on request.</p><h3>What if the Mondego is running high?</h3><p>If the current is too strong, we may have to cancel on the day.</p>
+  </section></div>
+        <p class="faq-actions"><a href="/en/activities/?tipo=grupos">Group activities</a> <a href="/en/contact/">Talk to our team in Góis</a></p>
+        <h2 id="como-chegar" tabindex="-1" style="scroll-margin-top:var(--gutter)">Getting here from Coimbra, Lousã and Miranda do Corvo</h2>
+    <p>Park at Palheiros river beach. Walk across the bridge, turn right and head up to the main road to meet your instructor.</p><table class="rates local-directions">
+      <caption>Palheiros river beach · approximate distances and journey times from each town centre</caption>
+      <thead><tr><th scope="col">From</th><th scope="col">Distance</th><th scope="col">Time</th></tr></thead>
+      <tbody><tr><th scope="row">Coimbra</th><td>9 km</td><td>15 min</td></tr><tr><th scope="row">Lousã</th><td>28 km</td><td>30 min</td></tr><tr><th scope="row">Miranda do Corvo</th><td>26 km</td><td>25 min</td></tr></tbody>
+    </table>
+    <p><small>Driving distances to Palheiros river beach, calculated using OpenStreetMap/OSRM without traffic.</small></p><section class="activity-location" aria-labelledby="ponto-titulo"><h2 id="ponto-titulo">Meeting point</h2><p>Palheiros river beach, Coimbra · 40.202661, -8.367394</p><div class="map-placeholder small-map" data-map data-map-center="-8.367394,40.202661" role="group" data-js-only aria-label="3D map of the meeting point · Palheiros river beach, Coimbra"><div class="map-canvas"></div><p class="map-note" hidden>The map is unavailable.</p><script type="application/json" class="map-data">{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.367394,40.202661]},"properties":{"name":"Palheiros river beach, Coimbra","label":"Meeting point · Palheiros river beach, Coimbra","path":"/en/activities/canoagem-mondego/","google":"https://maps.google.com/?q=40.202661,-8.367394"}}]}</script></div><a class="btn outline" href="https://maps.google.com/?q=40.202661,-8.367394">Open in Google Maps<span class="sr"> · Meeting point · Palheiros river beach, Coimbra</span></a></section>
+        <div class="booking-end" role="region" aria-label="Plan your trip · Canoeing on the Mondego">
+    <span class="dock-price">From €21.50</span>
+    <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a>
+  </div>
+      </div>
+    </div></article>
+    <section class="wrap pad related"><div class="section-top"><h2>Other activities</h2><a class="more" href="/en/activities/">Show all <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="grid cards compact"><article class="activity-card" data-category="agua" data-duracao="0" data-tempos="" data-preco="" data-familia="false" data-route="canoagem">
+    <div class="tile"><img src="/fotos/canoaceira-caiaque-laranja-m.webp" srcset="/fotos/canoaceira-caiaque-laranja-tile.webp 200w, /fotos/canoaceira-caiaque-laranja-s.webp 480w, /fotos/canoaceira-caiaque-laranja-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Paddler in a white helmet taking an orange kayak down a rapid on the Ceira" data-photo="canoaceira-caiaque-laranja" loading="lazy" decoding="async"></div>
+    
+    <div class="tile-text">
+      <span class="place" id="local-canoaceira"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-canoaceira"><a class="card-name" href="/atividades/canoagem-ceira/">Canoeing on the Ceira</a></h3>
+      <p>Paddle from Góis to Vila Nova do Ceira. You’ll need experience on moving water to tackle the weirs.</p>
+      <div class="card-foot" id="preco-canoaceira"><span class="quote">Price on request</span><a class="ask-price" href="https://wa.me/351961787772?text=Hello!%20Could%20you%20send%20me%20a%20price%20for%20Canoeing%20on%20the%20Ceira%3F">Ask for a price<span class="sr"> · Canoeing on the Ceira</span></a></div>
+    </div>
+  </article><a class="activity-card" data-category="agua" data-topic="caminhada-aquatica" data-duracao="4" data-tempos="meiodia" data-preco="22.5" data-familia="true" href="/en/activities/caminhada-aquatica-ceira/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/ceira-grupo-queda-s.avif 480w, /fotos/ceira-grupo-queda-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/ceira-grupo-queda-m.webp" srcset="/fotos/ceira-grupo-queda-tile.webp 200w, /fotos/ceira-grupo-queda-s.webp 480w, /fotos/ceira-grupo-queda-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Six people in yellow helmets in the water near a waterfall on the Ceira in Góis" data-photo="ceira-grupo-queda" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-ceira"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> About 4 h · Ages 8+</span>
+    <div class="tile-text">
+      <span class="place" id="local-ceira"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-ceira">River walking on the Ceira</h3>
+      <p>Walk down the Ceira, swim across pools and look out for the waterfall.</p>
+      <div class="card-foot" id="preco-ceira"><span class="amount" data-review-price="true">From €22.50 <small>per person in a group of 40</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><article class="activity-card" data-category="grupos" data-duracao="0" data-tempos="" data-preco="" data-familia="false">
+    <div class="tile"><img src="/fotos/empresas-equipa-m.webp" srcset="/fotos/empresas-equipa-tile.webp 200w, /fotos/empresas-equipa-xs.webp 360w, /fotos/empresas-equipa-s.webp 480w, /fotos/empresas-equipa-mid.webp 640w, /fotos/empresas-equipa-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1600" height="1200" alt="Colleagues gathered for an outdoor team challenge" data-photo="empresas-equipa" loading="lazy" decoding="async"></div>
+    
+    <div class="tile-text">
+      <span class="place" id="local-empresas"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis and Serra da Lousã</span>
+      <h3 id="nome-empresas"><a class="card-name" href="/en/companies/">Team building for companies</a></h3>
+      <p>Share the navigation with colleagues on an orienteering course or take a jeep up to the villages.</p>
+      <div class="card-foot" id="preco-empresas"><span class="quote">Price on request</span><a class="ask-price" href="https://wa.me/351961787772?text=Hello!%20Could%20you%20send%20me%20a%20price%20for%20Team%20building%20for%20companies%3F">Ask for a price<span class="sr"> · Team building for companies</span></a></div>
+    </div>
+  </article><a class="activity-card" data-category="agua" data-duracao="5" data-tempos="meiodia" data-preco="40" data-familia="true" data-route="canyoning" href="/en/activities/canyoning-ribeira-da-pena/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/pena-passagem-agua-s.avif 480w, /fotos/pena-passagem-agua-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width: 290px) and (min-resolution: 0.75dppx), (min-width: 218px) and (min-resolution: 1dppx), (min-width: 174px) and (min-resolution: 1.25dppx), (min-width: 145px) and (min-resolution: 1.5dppx), (min-width: 109px) and (min-resolution: 2dppx), (min-width: 73px) and (min-resolution: 3dppx), (max-width:639px) and (resolution &gt; calc(200px / 92vw * 1dppx))"><img src="/fotos/pena-passagem-agua-m.webp" srcset="/fotos/pena-passagem-agua-tile.webp 200w, /fotos/pena-passagem-agua-s.webp 480w, /fotos/pena-passagem-agua-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1556" alt="Two helmeted participants descending between rocks in the flowing water of the Ribeira da Pena" data-photo="pena-passagem-agua" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-pena"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> About 4–5 h · Ages 12+</span>
+    <div class="tile-text">
+      <span class="place" id="local-pena"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-pena">Canyoning in the Ribeira da Pena</h3>
+      <p>Swim from pool to pool to the sound of waterfalls and slide down the smooth rocks of the Pena.</p>
+      <div class="card-foot" id="preco-pena"><span class="amount" data-review-price="true">From €40 <small>per person in a group of 20</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a></div></section></main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a><p>Trans Serrano Aventura<br>Rua D. Luís da Silveira, 2 (Bairro S. Paulo),<br>3330-304 Góis</p><a href="mailto:geral@transserrano.com?subject=Canoeing%20on%20the%20Mondego&amp;body=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.">geral@transserrano.com</a></div>
+    <nav aria-label="Explore"><a href="/en/activities/">Activities</a><a href="/en/schools/">Schools</a><a href="/en/groups/">Groups</a><a href="/en/companies/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a><a href="/expedicoes/">Expeditions and cultural tours</a></nav>
+    <nav aria-label="Trip information"><a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a><a href="/en/gift-vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a href="/fichas-preparacao/">Activity guides</a><a href="/preparar-a-atividade/">Preparation and insurance</a><a href="/en/contact/#encontro">Meeting point</a></nav>
+    <div><p class="label">Talk to TS Aventura</p><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a><p>Calls to a Portuguese mobile number · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></p></div>
+  </div>
+  <div class="foot-grid local-footer">
+    <details><summary class="label">Plan your trip <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Plan your trip"><a href="/en/groups/">Groups</a><a href="/en/schools/">Schools</a><a href="/preparar-atividade-aquatica/">What to bring to the river</a><a href="/o-que-fazer-na-lousa/">Things to do around Lousã</a><a href="/atividades-com-criancas-gois/">Góis with children</a><a href="/escalada-espeleologia-gois/">Climbing in Góis and caving in Penela</a></nav>
+  </details>
+    <details><summary class="label">Nearby <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Nearby"><a href="/onde-ficar/">Where to stay</a><a href="/canyoning-gois/">Canyoning in Góis</a><a href="/off-road-perto-de-coimbra/">Jeep and buggy tours near Coimbra</a><a href="/caminhada-aquatica-gois/">River walking in Góis and Arganil</a><a href="/aldeias-do-xisto-lousa-gois/">Schist Villages in Lousã and Góis</a><a href="/paintball-coimbra-gois/">Paintball in Coimbra and Góis</a><a href="/serra-do-acor-arganil/">Serra do Açor and the rivers of Arganil</a><a href="/serra-da-estrela/">Serra da Estrela on foot, by jeep or by van</a><a href="/serra-do-sico/">Serra do Sicó by jeep or van</a><a href="/team-building-perto-de-coimbra/">Team building in Góis near Coimbra</a><a href="/btt-e-bicicletas-gois/">Mountain biking and bike hire in Góis</a></nav>
+  </details>
+    <nav aria-label="Trans Serrano network"><p class="label">Trans Serrano network</p>
+      <a href="/trans-serrano-viagens/">Trans Serrano Viagens</a>
+      <a href="https://transserranoviagens.pt/" rel="noopener">Organised trips with Trans Serrano Viagens</a>
+      <a href="https://www.facebook.com/TransSerranoAventura" rel="noopener">Facebook</a><a href="https://www.instagram.com/trans_serrano/" rel="noopener">Instagram</a><a href="https://www.youtube.com/@transserrano" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+  <div class="foot-row"><a href="/condicoes/">Terms</a><a href="/seguro/">Insurance</a><a href="/privacidade/">Privacy</a><a href="/cookies/">Cookies</a><a href="/acessibilidade/">Accessibility</a><a href="/condicoes/#reclamacoes">Complaints and dispute resolution</a><button data-cookies>Manage cookies</button>
+    <a class="circle" href="#topo" aria-label="Back to top"><svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</div></footer>
+<nav class="mobile-booking call-dock" aria-label="Shortcuts">
+    <a href="/en/activities/"><svg class="icon i-grid" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg> Activities</a>
+    <a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D."><svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg> WhatsApp</a>
+    <a class="btn dock-reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanoeing%20on%20the%20Mondego%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+<dialog id="cookies" class="cookie-panel" aria-label="Cookie preferences" aria-describedby="cookies-info cookies-state" style="overflow-wrap:anywhere" hidden>
+    <button class="close-consent circle" aria-label="Close preferences"><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <strong style="padding-right:40px">Privacy and cookies</strong>
+    <p id="cookies-info">Analytics are off. You can save your preference for when they become available. <a href="/cookies/">Cookie policy</a></p>
+    <p id="cookies-state" role="status" aria-atomic="true"></p>
+    <div><button class="btn outline" data-choice="no">Decline</button>
+    <button class="btn outline" data-choice="yes">Accept analytics</button></div>
+  </dialog>
+</body></html>

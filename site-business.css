@@ -719,6 +719,9 @@ h1,h2,h3,.rates caption,.rates thead,.otl .otl-hint{break-after:avoid}
 .mark img{width:auto;height:100%;margin-left:-2px;clip-path:inset(0 66% 0 0)}
 .main-header nav{gap:clamp(12px,1.8vw,40px)}
 .main-header nav a{font-size:14px;white-space:nowrap}
+.languages{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;white-space:nowrap}
+.languages [aria-current]{color:var(--lime)}
+.main-header .languages a{font-size:inherit;min-width:24px;justify-content:center;border:0}
 
 @media(min-width:951px) and (max-width:1080px){.main-header nav:has(.languages){gap:8px}
 
@@ -766,11 +769,11 @@ html:not(.js) .head-inner{border-radius:20px}
 .actions .btn{padding-inline:9px}
 
 }
-@media(max-width:390px){.actions .book[aria-label^="Pedir preço"]{padding-inline:9px}
+@media(max-width:390px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:9px}
 
 }
-@media(max-width:379px){.actions .book[aria-label^="Pedir preço"]{padding-inline:7px}
-.actions .book[aria-label^="Pedir preço"] .icon{display:none}
+@media(max-width:379px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:7px}
+.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]) .icon{display:none}
 
 }.call-dock,.booking-end{display:none}
 
@@ -788,7 +791,7 @@ html:not(.js) .head-inner{border-radius:20px}
 .call-dock a:nth-child(2){margin-inline:auto}
 .call-dock .icon{width:20px;height:20px}
 .call-dock .btn{min-height:44px;padding-inline:min(18px,4vw);gap:7px;font-size:.8125rem}
-.call-dock .dock-reserve[aria-label^="Pedir preço"]{white-space:nowrap;padding-inline:min(14px,3vw)}
+.call-dock .dock-reserve:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){white-space:nowrap;padding-inline:min(14px,3vw)}
 .call-dock.over-table:not(:focus-within),body:has(.main-header.open,dialog[open],.maplibregl-pseudo-fullscreen) .call-dock{visibility:hidden}
 .booking-end{display:grid;gap:10px;text-align:center;padding:20px 0}
 .dock-price{font-weight:750;color:var(--lime)}
