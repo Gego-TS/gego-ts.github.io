@@ -827,6 +827,13 @@ html:not(.js) .head-inner{border-radius:20px}
 @media(max-width:379px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:7px}
 .actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]) .icon{display:none}
 
+}
+
+@media(max-width:400px){
+}
+@media(min-width:951px) and (max-width:1010px){
+}
+@media(min-width:1161px) and (max-width:1250px){
 }.call-dock,.booking-end{display:none}
 
 @media screen and (max-width:719px){html{--dock-width:calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right));

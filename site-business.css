@@ -775,6 +775,17 @@ html:not(.js) .head-inner{border-radius:20px}
 @media(max-width:379px){.actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]){padding-inline:7px}
 .actions .book:is([aria-label^="Pedir preço"],[aria-label^="Ask for a price"]) .icon{display:none}
 
+}
+
+@media(max-width:400px){.page-business:lang(en) .brand{font-size:20px;gap:2px}
+
+}
+@media(min-width:951px) and (max-width:1010px){.page-business:lang(en) .actions .book{font-size:13px;padding-inline:9px}
+.page-business:lang(en) .actions .book .icon{display:none}
+
+}
+@media(min-width:1161px) and (max-width:1250px){.page-business:lang(en) .main-header nav{gap:10px}
+
 }.call-dock,.booking-end{display:none}
 
 @media screen and (max-width:719px){html{--dock-width:calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right));

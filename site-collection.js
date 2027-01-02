@@ -2,6 +2,7 @@
 const en=document.documentElement?.lang==='en'
 const contactPath=en?'/en/contact/':'/contactos/'
 const catalogPath=en?'/en/activities/':'/atividades/'
+const ptActivity=path=>en && /^\/atividades\/[a-z0-9-]+\/(?:[?#]|$)/.test(path)
 const $ = (selector, root = document) => root.querySelector(selector)
 const all = (selector, root = document) => [...root.querySelectorAll(selector)]
 function navigation() {
@@ -110,8 +111,17 @@ function homeFilms() {
     index=i
     $('.scene-count [aria-hidden]').textContent='0'+(i+1)+' / 0'+steps.length
     const link=$('.clip-link')
-    link.textContent=steps[i].dataset.clipLabel
-    link.href=steps[i].dataset.clipUrl
+    const {clipLabel,clipUrl}=steps[i].dataset
+    const pt=ptActivity(clipUrl)
+    link.textContent=clipLabel+(pt?' (PT)':'')
+    link.href=clipUrl
+    if(en) {
+      if(pt) link.lang=link.hreflang='pt-PT'
+      else {
+        link.removeAttribute('lang')
+        link.removeAttribute('hreflang')
+      }
+    }
     $('.scene-count').style.setProperty('--progress',((i+1)*100/steps.length)+'%')
   }
   banner.ontimeupdate=()=>{
@@ -495,13 +505,14 @@ function chooser(){
     const sources=$(`.featured #nome-${a.key}`)?.closest('.activity-card')?.querySelector('img')?.srcset
     const responsive=sources ? ` srcset="${text(sources)}" sizes="${sizes}"` : ''
     const ask=en && !a.priceLabel ? $('#preco-'+a.key+' .ask-price') : null
+    const pt=ptActivity(a.path)
     return `<article class="activity-card">
       <img src="${text(a.photo)}" width="${a.width}" height="${a.height}" alt="" loading="lazy"${responsive}>
       <h3>${text(a.name)}</h3>${reason?`<p><strong>${reason}</strong></p>`:''}
       <p>${text(price)}</p>
       ${duration?`<p>${text(duration)}</p>`:''}
       ${details?`<p>${text(details)}</p>`:''}
-      <a href="${text(a.path)}">${en?'View activity':'Ver atividade'}<span class="sr"> · ${text(a.name)}</span></a>
+      <a href="${text(a.path)}"${pt?' hreflang="pt-PT" lang="pt-PT"':''}>${en?'View activity':'Ver atividade'}${pt?' (PT)':''}<span class="sr"> · ${text(a.name)}</span></a>
       ${ask?ask.outerHTML:''}</article>`
   }
   // Manter o estado no DOM e anunciar uma vez a contagem e os nomes.
@@ -732,7 +743,7 @@ function retainAudience() {
       !params.has('publico') && !params.has('audience')
     // Ao definir a.search, retainActivity pode ter convertido endereços relativos em absolutos.
     for(const a of all('a[href]:not([href^="#"], .sheet-list details > a, .request-audience a)')) {
-      if(a.hreflang || a.origin!==location.origin || (fromFilter && a.pathname===catalogPath)) continue
+      if((a.hreflang && a.closest('.languages')) || a.origin!==location.origin || (fromFilter && a.pathname===catalogPath)) continue
       if(!support.includes(a.pathname) && !guides.includes(a.pathname) &&
          !a.pathname.startsWith('/atividades/') && !a.pathname.startsWith(catalogPath) && !a.matches('.sheet-list li > a')) continue
       if(!new URLSearchParams(a.search).has('publico'))
