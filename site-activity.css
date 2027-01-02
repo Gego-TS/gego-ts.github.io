@@ -138,13 +138,13 @@ html[data-filter=alugueres] .collection .activity-card:not([data-category=alugue
 html[data-filter=packs] .collection .activity-card:not([data-category=packs]),
 html[data-filter=vantours] .collection .activity-card:not([data-category=vantours]),
 html[data-filter=grupos] .collection .activity-card:not([data-category=grupos]),
-html[data-filter=canyoning] .collection .activity-card:not([href^="/atividades/canyoning-"]){display:none}
+html[data-filter=canyoning] .collection .activity-card:not([href^="/atividades/canyoning-"],[data-route=canyoning]){display:none}
 html[data-filter=caminhadas] .collection .activity-card:not([data-hiking]),
 html[data-filter=caminhadas-estrela] .collection .activity-card:not([data-hiking=caminhadas-estrela]),
 html[data-filter=caminhada-aquatica] .collection .activity-card:not([data-topic=caminhada-aquatica]),
 html[data-filter=paintball] .collection .activity-card:not([data-topic=paintball]),
 html[data-filter=multiatividades] .collection .activity-card:not([data-topic=multiatividades]),
-html[data-filter=canoagem] .collection .activity-card:not([href^="/atividades/canoagem-"]){display:none}
+html[data-filter=canoagem] .collection .activity-card:not([href^="/atividades/canoagem-"],[data-route=canoagem]){display:none}
 html[data-filter=ate3h] .collection .activity-card:not([data-tempos~=ate3h]),
 html[data-filter=meiodia] .collection .activity-card:not([data-tempos~=meiodia]),
 html[data-filter=dia] .collection .activity-card:not([data-tempos~=dia]),
@@ -397,6 +397,12 @@ a:hover>.tile .circle,a.tile:hover .circle{background:var(--lime);color:var(--fo
 @media(max-width:950px){
 }.prose figure{margin-block:38px}
 .prose figcaption{font-size:16px;line-height:1.45;color:var(--muted);margin-top:10px}
+.location{align-self:center;padding:clamp(22px,3.2vw,54px);border-radius:var(--r);background:var(--surface-2);color:var(--on-surface)}
+.location h2{font-size:clamp(26px,2.5vw,38px);margin-bottom:22px}
+.location p{margin:12px 0;font-size:21px}
+.location p:last-child{color:var(--on-dark);font-size:17px;margin:0}
+.location .outline{font-size:16px;min-height:46px;padding-inline:16px;color:var(--lime)}
+.location .outline:hover{background:var(--lime);color:var(--forest)}
 footer{font-size:16px;box-shadow:inset 0 1px var(--line)}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.2fr;gap:32px;padding:64px 0}
 .foot-grid p:not(.label){color:var(--on-dark);margin-top:8px;font-size:15px}
@@ -467,6 +473,7 @@ body:has(.maplibregl-pseudo-fullscreen) .main-header{visibility:hidden}
 .detail-copy{align-self:stretch}
 .detail-cover h1{font-size:clamp(36px,9vw,54px);margin:4px 0 0;text-wrap:pretty}
 .detail-cover .intro{font-size:17px;line-height:1.45}
+.practical header,.location{width:100%}
 
 }
 @media(max-width:740px){:root{--r:15px}
@@ -854,7 +861,13 @@ h1,h2,h3,.rates caption,.rates thead,.otl .otl-hint{break-after:avoid}
 .mark img{width:auto;height:100%;margin-left:-2px;clip-path:inset(0 66% 0 0)}
 .main-header nav{gap:clamp(12px,1.8vw,40px)}
 .main-header nav a{font-size:14px;white-space:nowrap}
-.actions .btn{min-height:48px;gap:10px;white-space:nowrap}
+.languages{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;white-space:nowrap}
+.languages [aria-current]{color:var(--lime)}
+.main-header .languages a{font-size:inherit;min-width:24px;justify-content:center;border:0}
+
+@media(min-width:951px) and (max-width:1080px){.main-header nav:has(.languages){gap:8px}
+
+}.actions .btn{min-height:48px;gap:10px;white-space:nowrap}
 
 @media(min-width:951px){.js .main-header :is(.toggle:focus,.mobile-links:focus-within){display:block;position:absolute;clip-path:inset(50%)}
 

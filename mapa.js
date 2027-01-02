@@ -1,3 +1,4 @@
+const en=document.documentElement?.lang==='en'
 const $ = (selector, root = document) => root.querySelector(selector)
 const all = (selector, root = document) => [...root.querySelectorAll(selector)]
 
@@ -88,9 +89,9 @@ function centerMapCard(card,behavior){
   if(nearest)card.scrollIntoView({inline:'center',block:'nearest',behavior,container:'nearest'})
   else row.scrollBy({left:card.getBoundingClientRect().left+card.offsetWidth/2-row.getBoundingClientRect().left-row.clientWidth/2,behavior})
 }
-const mapCredits=`<small class="map-credits"><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Relevo: <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen/Terrarium (AWS Open Data)</a> · <a href="https://maplibre.org/">MapLibre</a></small>`
+const mapCredits=`<small class="map-credits"><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ${en?'Terrain':'Relevo'}: <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen/Terrarium (AWS Open Data)</a> · <a href="https://maplibre.org/">MapLibre</a></small>`
 const ZOOM_CARTAO = 11.5
-const locale={
+const locale=en?{}:{
   'Map.Title':'Mapa de atividades',
   'Marker.Title':'Ponto no mapa',
   'NavigationControl.ZoomIn':'Ampliar o mapa',
@@ -126,7 +127,7 @@ function pointContent({name,google}){
   link.target='_blank'
   link.rel='noopener'
   link.textContent='Google Maps'
-  link.setAttribute('aria-label',`Google Maps · ${name} (abre numa nova janela)`)
+  link.setAttribute('aria-label',`Google Maps · ${name} (${en?'opens in a new window':'abre numa nova janela'})`)
   actions.append(link)
   return {title,actions,link}
 }
@@ -288,7 +289,7 @@ export async function initMaps(sections,fail,signal) {
         const close=document.createElement('button')
         close.type='button'
         close.className='map-sheet-close'
-        close.setAttribute('aria-label','Fechar')
+        close.setAttribute('aria-label',en?'Close':'Fechar')
         close.textContent='×'
         close.addEventListener('click',closeCard)
         sheet.replaceChildren(close,details,actions)
@@ -413,7 +414,7 @@ export async function initMaps(sections,fail,signal) {
           if(selection)centerMapCard(selection.item.listButton.parentElement,'instant')
           else row.scrollLeft=0
           const count=visible().length
-          status.textContent=count===1?'1 ponto':count+' pontos'
+          status.textContent=en?(count===1?'1 location':count+' locations'):count===1?'1 ponto':count+' pontos'
         },signal?{signal}:undefined)
         mapDirectory(section,signal)
         filters.hidden=row.hidden=false
@@ -458,14 +459,14 @@ export async function initMaps(sections,fail,signal) {
         for(const group of groups){
           const [first]=group,{root}=first
           const names=group.map(m=>m.el.getAttribute('aria-label')).join(', ')
-          const label=group.length===1?names:group.length+' pontos no mapa · '+names
+          const label=group.length===1?names:group.length+(en?' map locations · ':' pontos no mapa · ')+names
           if(group.length===1){root.append(first.el);continue}
           if(!group.includes(expanded)){
             const button=document.createElement('button')
             button.type='button'
             button.className='map-marker map-group'
             button.textContent=String(group.length)
-            button.setAttribute('aria-label','Mostrar '+label)
+            button.setAttribute('aria-label',(en?'Show ':'Mostrar ')+label)
             for(const item of group)item.group=button
             button.addEventListener('click',()=>{
               dismiss()
@@ -484,7 +485,7 @@ export async function initMaps(sections,fail,signal) {
             continue
           }
           root.classList.add('is-expanded')
-          root.setAttribute('aria-label','Pontos próximos')
+          root.setAttribute('aria-label',en?'Nearby locations':'Pontos próximos')
           const radius=Math.max(46,Math.ceil(24/Math.sin(Math.PI/group.length)))
           group.forEach((item,index)=>{
             item.origin=first

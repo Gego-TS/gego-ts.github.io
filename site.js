@@ -1,4 +1,7 @@
 'use strict'
+const en=document.documentElement?.lang==='en'
+const contactPath=en?'/en/contact/':'/contactos/'
+const catalogPath=en?'/en/activities/':'/atividades/'
 const $ = (selector, root = document) => root.querySelector(selector)
 const all = (selector, root = document) => [...root.querySelectorAll(selector)]
 function navigation() {
@@ -7,7 +10,7 @@ function navigation() {
   const menu = $('#menu')
   function openMenu(open) {
     button.setAttribute('aria-expanded', String(open))
-    button.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu')
+    button.setAttribute('aria-label', en ? (open?'Close menu':'Open menu') : open ? 'Fechar menu' : 'Abrir menu')
     header.classList.toggle('open', open)
   }
   button.addEventListener('click', event => {
@@ -125,7 +128,7 @@ function homeFilms() {
     let stopped=false
     let waiting=hero
     const sync=()=>{
-      button.setAttribute('aria-label',video.paused?'Reproduzir vídeo':'Pausar vídeo')
+      button.setAttribute('aria-label',en?(video.paused?'Play video':'Pause video'):video.paused?'Reproduzir vídeo':'Pausar vídeo')
       if(hero){
         $('.icon-play',button).hidden=!video.paused
         $('.icon-pause',button).hidden=video.paused
@@ -234,6 +237,14 @@ function swipe(element, callback) {
     if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 2) callback(dx < 0 ? 1 : -1)
   }, {passive:true})
 }
+const filterNames=en?{
+  agua:'Water',motor:'Off-road',terra:'Land',grupos:'Groups',vantours:'Van tours',
+  alugueres:'Hire',packs:'Packages',refeicoes:'Meals',ateliers:'Workshops',
+  'caminhada-aquatica':'River walking',multiatividades:'Multi-activity',canoagem:'Canoeing',
+  caminhadas:'Hiking','caminhadas-estrela':'Serra da Estrela hikes',
+  ate3h:'Up to 3 h',meiodia:'Half day',dia:'Full day',ate25:'Up to €25',
+  '25a50':'Over €25 to €50',mais50:'Over €50',familias:'For families'
+}:{}
 const catalogFilters = new Map()
 for (const [param,labels] of Object.entries({
   tipo:{
@@ -247,7 +258,7 @@ for (const [param,labels] of Object.entries({
     '25a50':'Mais de 25 € até 50 €',mais50:'Mais de 50 €',familias:'Para famílias'
   }
 })) {
-  for (const [id,label] of Object.entries(labels)) catalogFilters.set(id,{param,label})
+  for (const [id,label] of Object.entries(labels)) catalogFilters.set(id,{param,label:filterNames[id]??label})
 }
 // Mantém a codificação original dos outros parâmetros. Serializar tudo de novo
 // pode trocar %20 por + e criar uma entrada de histórico só por premir «Limpar».
@@ -265,6 +276,8 @@ function filters() {
   const buttons = all('button[data-filter]')
   if (!buttons.length) return
   const cards = all('.collection [data-category]')
+  // Sem preço, a ficha e o pedido por WhatsApp são ligações independentes.
+  const cardLink=card=>card.href?card:$('.card-name',card)
   const more = $('#ver-mais')
   const quick=all('[data-quick]')
   for(const button of quick) button.onclick=()=>{
@@ -310,12 +323,13 @@ function filters() {
     let count=0
     cards.forEach((card,i) => {
       const price=Number(card.dataset.preco||0)
+      const link=cardLink(card)
       const excluded = filter === 'todas' ? Boolean(more && i>=6)
         : filter==='caminhadas' ? !card.dataset.hiking
         : filter==='caminhadas-estrela' ? card.dataset.hiking!==filter
         : card.dataset.topic===filter ? false
-        : filter === 'canoagem' ? !card.pathname.startsWith('/atividades/canoagem-')
-        : filter === 'canyoning' ? !card.pathname.startsWith('/atividades/canyoning-')
+        : filter === 'canoagem' ? card.dataset.route!==filter && !link.pathname.startsWith('/atividades/canoagem-')
+        : filter === 'canyoning' ? card.dataset.route!==filter && !link.pathname.startsWith('/atividades/canyoning-')
         : ['ate3h','meiodia','dia'].includes(filter)?!card.dataset.tempos?.split(' ').includes(filter)
         : filter==='ate25'?!(price>0&&price<=25)
         : filter==='25a50'?!(price>25&&price<=50)
@@ -326,15 +340,15 @@ function filters() {
         : card.dataset.category !== filter
       // Na lista abreviada, updatePreview trata os restantes de uma só vez.
       if (!(expand && filter==='todas' && i>=limit) && card.hidden!==excluded) card.hidden=excluded
-      if (origin || card.search) setFilterQuery(card,['de'],origin)
+      if (origin || link.search) setFilterQuery(link,['de'],origin)
       if (!excluded) count++
     })
     if (extra && filter!==currentFilter) extra.open=Boolean(extra.querySelector('[aria-pressed=true]'))
     const initial=currentFilter===undefined
     currentFilter=filter
     if (expand) updatePreview()
-    const label=catalogFilters.get(filter)?.label ?? (more?'Destaques':'Todas')
-    const message=`${label} · ${count} ${count===1?'atividade':'atividades'}`
+    const label=catalogFilters.get(filter)?.label ?? (en?(more?'Highlights':'All'):more?'Destaques':'Todas')
+    const message=`${label} · ${count} ${en?(count===1?'activity':'activities'):count===1?'atividade':'atividades'}`
     if (result.textContent!==message) result.textContent=message
     // Mostrar a seleção de uma ligação direta sem deslocar a página até à faixa.
     if (strip && (filter!=='todas' || (!initial && strip.scrollLeft)) && strip.scrollWidth>strip.clientWidth) {
@@ -371,7 +385,7 @@ function filters() {
     function layoutFilters() {
       const active=document.activeElement
       // Ao rodar o ecrã, não esconder o cartão que o utilizador está a ler.
-      if (mobile.matches && cards.indexOf(active)>=limit && buttons[0].getAttribute('aria-pressed')==='true')
+      if (mobile.matches && cards.indexOf(en?active?.closest('.activity-card'):active)>=limit && buttons[0].getAttribute('aria-pressed')==='true')
         rememberExpanded()
       // Só a primeira disposição lê a seleção. Rodar mantém a escolha em «Mais filtros».
       if (currentFilter===undefined) selection()
@@ -382,14 +396,14 @@ function filters() {
       else top.after(links)
       // Mover os atalhos no DOM retira-lhes o foco.
       if (focusedLink) active.focus({preventScroll:true})
-      else if (!mobile.matches && active===expand) cards[limit].focus()
+      else if (!mobile.matches && active===expand) cardLink(cards[limit]).focus()
     }
     mobile.addEventListener('change',layoutFilters)
     layoutFilters()
     expand.addEventListener('click',()=>{
       rememberExpanded()
       updatePreview()
-      cards[limit].focus()
+      cardLink(cards[limit]).focus()
     })
   } else selection()
   window.addEventListener('popstate',()=>{
@@ -400,7 +414,7 @@ function filters() {
     selection()
     let target=active
     if (extra && !extra.open && extra.contains(active)) target=$('.filter-extra summary')
-    else if (active?.hidden && (active===expand || cards.includes(active)))
+    else if ((active?.hidden && (active===expand || cards.includes(active))) || (en && active?.closest('.activity-card[hidden]')))
       target=buttons.find(b=>b.getAttribute('aria-pressed')==='true')
     if (target!==active) target.focus({preventScroll:true})
 
@@ -484,7 +498,7 @@ function chooser(){
     }
     if(family)matches.sort((a,b)=>minimum(a)-minimum(b))
     if(meio==='agua'){
-      const hours=a=>Number(a.duration?.match(/^(?:Cerca de )?(\d+)(?: a \d+)? h$/i)?.[1]??Infinity)
+      const hours=a=>Number(a.duration?.match(/^(?:Cerca de |About )?(\d+)(?:(?: a |–)\d+)? h$/i)?.[1]??Infinity)
       if(team)alternatives.sort((a,b)=>hours(a)-hours(b))
       if(companhia==='casal')matches.sort((a,b)=>hours(a)-hours(b))
     }
@@ -496,21 +510,24 @@ function chooser(){
 
   const text=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
   function card({a,alternative},companhia,sizes){
-    const price=a.pricePending?'Pede o preço':a.priceLabel??'Preço sob consulta'
-    const reason=alternative?(companhia==='familia'?'Alternativa · pergunta pela idade mínima':'Alternativa · confirma as condições para o teu grupo'):''
-    const duration=a.duration?'Duração · '+a.duration:''
-    const age=a.ageNote?'Idade mínima de '+a.ageNote+'.':''
+    const price=en?(a.priceLabel??'Price on request'):a.pricePending?'Pede o preço':a.priceLabel??'Preço sob consulta'
+    const reason=alternative?en?(companhia==='familia'?'Alternative · ask about the minimum age':'Alternative · check the requirements for your group')
+      :(companhia==='familia'?'Alternativa · pergunta pela idade mínima':'Alternativa · confirma as condições para o teu grupo'):''
+    const duration=a.duration?(en?'Duration · ':'Duração · ')+a.duration:''
+    const age=a.ageNote?(en?'Minimum age · ':'Idade mínima de ')+a.ageNote+'.':''
     const details=[alternative && companhia==='familia'?'':age,a.details].filter(Boolean).join(' ')
     // Reutilizar as variantes da grelha.
-    const sources=$(`.featured #nome-${a.key}`)?.closest('a.activity-card')?.querySelector('img')?.srcset
+    const sources=$(`.featured #nome-${a.key}`)?.closest('.activity-card')?.querySelector('img')?.srcset
     const responsive=sources ? ` srcset="${text(sources)}" sizes="${sizes}"` : ''
+    const ask=en && !a.priceLabel ? $('#preco-'+a.key+' .ask-price') : null
     return `<article class="activity-card">
       <img src="${text(a.photo)}" width="${a.width}" height="${a.height}" alt="" loading="lazy"${responsive}>
       <h3>${text(a.name)}</h3>${reason?`<p><strong>${reason}</strong></p>`:''}
       <p>${text(price)}</p>
       ${duration?`<p>${text(duration)}</p>`:''}
       ${details?`<p>${text(details)}</p>`:''}
-      <a href="${text(a.path)}">Ver atividade<span class="sr"> · ${text(a.name)}</span></a></article>`
+      <a href="${text(a.path)}">${en?'View activity':'Ver atividade'}<span class="sr"> · ${text(a.name)}</span></a>
+      ${ask?ask.outerHTML:''}</article>`
   }
   // Manter o estado no DOM e anunciar uma vez a contagem e os nomes.
   function removeCards(){
@@ -529,7 +546,7 @@ function chooser(){
     const wide=suggestions.length===3?'(min-width: 743px) min(30vw, 510px), ':''
     const sizes='auto, (max-width: 500px) 90vw, '+wide+'min(45vw, 772px)'
     result.insertAdjacentHTML('beforeend',suggestions.map(item=>card(item,values.companhia,sizes)).join(''))
-    status.textContent=`${suggestions.length} sugestões. ${suggestions.map(({a})=>a.name).join('. ')}`
+    status.textContent=`${suggestions.length} ${en?'suggestions':'sugestões'}. ${suggestions.map(({a})=>a.name).join('. ')}`
   })
   form.addEventListener('change',clear)
   form.addEventListener('reset',clear)
@@ -682,9 +699,9 @@ function returnLink() {
   const filter=new URLSearchParams(location.search).getAll('de').find(id=>catalogFilters.has(id))
   const option=catalogFilters.get(filter)
   if (!option) return
-  back.href='/atividades/?'+option.param+'='+filter
+  back.href=catalogPath+'?'+option.param+'='+filter
   back.lastChild.textContent=' '+option.label
-  back.setAttribute('aria-label',option.label+' — voltar ao catálogo de atividades')
+  back.setAttribute('aria-label',option.label+(en?' — back to activities':' — voltar ao catálogo de atividades'))
   const category=$('.trail .label')
   if (option.label===category.textContent.trim()) category.hidden=true
   const context=$('#regresso-filtro')
@@ -759,7 +776,7 @@ function heroMedia() {
     const run=visible && loaded && !document.hidden && !stopped && !hover && !motion.matches
     pause.hidden=!canObserve || motion.matches
     pause.classList.toggle('paused',stopped)
-    pause.setAttribute('aria-label',stopped?'Reproduzir apresentação':'Pausar apresentação')
+    pause.setAttribute('aria-label',en?(stopped?'Play slideshow':'Pause slideshow'):stopped?'Reproduzir apresentação':'Pausar apresentação')
     hero.classList.toggle('running',run)
     if (run) timer=setTimeout(()=>{
       announceFrom=undefined
@@ -793,7 +810,7 @@ function heroMedia() {
     interrupted=waitingForScroll=false
     pending=undefined
     if (announceFrom!==undefined && announceFrom!==current) {
-      $('.sr',hero).textContent=`Foto ${current+1} de ${frames.length}. ${$('img',frames[current]).alt}`
+      $('.sr',hero).textContent=`${en?'Photo':'Foto'} ${current+1} ${en?'of':'de'} ${frames.length}. ${$('img',frames[current]).alt}`
     }
     announceFrom=undefined
   }
@@ -948,7 +965,7 @@ function photos() {
     if (!video || video.hidden) return
     video.pause()
     video.hidden=true
-    toggle.textContent='Ver vídeo'
+    toggle.textContent=(en?'View video':'Ver vídeo')
   }
   let clipFailed=false
   function startClip() {
@@ -963,14 +980,14 @@ function photos() {
     placeholder.hidden=true
     replacePhoto(placeholder)
     attempt.hidden=false
-    toggle.textContent='Ver foto'
+    toggle.textContent=(en?'View photo':'Ver foto')
     caption.removeAttribute('aria-busy')
     setCaption(attempt.getAttribute('aria-label'))
     const unavailable=()=>{
       if (!dialog.open || video!==attempt || attempt.hidden || clipFailed) return
       clipFailed=true
-      setCaption('Não foi possível reproduzir o vídeo. Tenta novamente.')
-      toggle.textContent='Repetir'
+      setCaption(en?'Video playback failed. Please try again.':'Não foi possível reproduzir o vídeo. Tenta novamente.')
+      toggle.textContent=(en?'Retry':'Repetir')
     }
     attempt.onerror=unavailable
     // Com elementos source, play() pode ficar pendente se ambas as fontes falharem.
@@ -1006,7 +1023,7 @@ function photos() {
       // Mesmo ao voltar ao mesmo índice, só a imagem atual pode atualizar a legenda.
       if (!dialog.open || img.hidden || $('img',dialog)!==img) return
       img.style.visibility=loaded?'':'hidden'
-      setCaption(counter+(loaded?description:'Fotografia indisponível. '+description))
+      setCaption(counter+(loaded?description:(en?'Photo unavailable. ':'Fotografia indisponível. ')+description))
       caption.removeAttribute('aria-busy')
     }
     img.onload=()=>finish(true)
@@ -1047,7 +1064,7 @@ function photos() {
     }
     img.src=thumb.getAttribute('src')
     replacePhoto(node)
-    setCaption(counter+'A carregar…')
+    setCaption(counter+(en?'Loading…':'A carregar…'))
   }
   links.forEach(link=>link.addEventListener('click',event=>{
     if (event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
@@ -1129,23 +1146,23 @@ function retainActivity() {
   if(!key) return
   const bookable=choices?.split(' ').includes(key)
   if(!activity && !bookable && !requests?.split(' ').includes(key)) return
-  const steps=['/perguntas-frequentes/','/contactos/','/condicoes/','/seguro/']
+  const steps=['/perguntas-frequentes/',contactPath,'/condicoes/','/seguro/']
   // Nas fichas, o build já define o destino da reserva.
   if(bookable) steps.push('/como-reservar/')
   const param='atividade='+encodeURIComponent(key)
   for(const a of all('a[href^="/"]')) {
-    if(a.origin!==location.origin || !steps.includes(a.pathname)) continue
+    if(a.hreflang || a.origin!==location.origin || !steps.includes(a.pathname)) continue
     if(a.search && new URLSearchParams(a.search).has('atividade')) continue
     a.search=a.search?a.search+'&'+param:'?'+param
   }
 }
 // Só os cinco públicos do diretório. A origem da campanha não identifica o público.
 const audiences=new Map([
-  ['geral',{legacy:'general',title:'Pedido geral'}],
-  ['grupo',{legacy:'groups',title:'Pedido para o grupo'}],
-  ['escola',{legacy:'schools',title:'Pedido para a escola'}],
-  ['empresa',{legacy:'companies',title:'Pedido para a empresa'}],
-  ['familia',{legacy:'families',title:'Pedido para a família'}]
+  ['geral',{legacy:'general',title:en?'General enquiry':'Pedido geral'}],
+  ['grupo',{legacy:'groups',title:en?'Group enquiry':'Pedido para o grupo'}],
+  ['escola',{legacy:'schools',title:en?'School enquiry':'Pedido para a escola'}],
+  ['empresa',{legacy:'companies',title:en?'Company enquiry':'Pedido para a empresa'}],
+  ['familia',{legacy:'families',title:en?'Family enquiry':'Pedido para a família'}]
 ])
 function requestAudience(params=new URLSearchParams(location.search)) {
   const local=params.getAll('publico'), legacy=params.getAll('audience')
@@ -1179,7 +1196,7 @@ function retainAudience() {
       const query=new URLSearchParams()
       if(sheet) query.set('atividade',sheet.dataset.request)
       if(id!=='geral') query.set('publico',id)
-      a.href='/contactos/'+(query.size?'?'+query:'')+'#pedido'
+      a.href=contactPath+(query.size?'?'+query:'')+'#pedido'
       if(id===audience) {
         a.setAttribute('aria-current','page')
         $('summary',panel).firstChild.textContent=subject+' '
@@ -1191,11 +1208,11 @@ function retainAudience() {
   if(sheet) {
     // O nome e o caminho vêm do modelo da ficha, nunca do texto da consulta.
     if(!general || sheet.pathname==='/empresas/') sheet.search='?publico='+audience
-    if(panel) sheet.setAttribute('aria-label',sheet.textContent.trim()+' · Voltar à ficha')
+    if(panel) sheet.setAttribute('aria-label',sheet.textContent.trim()+(en?' · Back to activity':' · Voltar à ficha'))
   }
-  const context=general?'':' '+subject.replace(/^Pedido /,'O pedido é ')+'.'
+  const context=general?'':en?' '+subject+'.':' '+subject.replace(/^Pedido /,'O pedido é ')+'.'
   if(!general) {
-    const support=['/contactos/','/como-reservar/','/perguntas-frequentes/','/condicoes/','/seguro/']
+    const support=[contactPath,'/como-reservar/','/perguntas-frequentes/','/condicoes/','/seguro/']
     const guides=['/precos-grupos-jovens/','/packs-em-gois/','/refeicoes/','/ateliers/','/alugueres/',
       '/fichas-preparacao/','/preparar-a-atividade/','/preparar-atividade-aquatica/']
     // O público inferido do filtro deixa de se aplicar quando mudas de filtro.
@@ -1203,9 +1220,9 @@ function retainAudience() {
       !params.has('publico') && !params.has('audience')
     // Ao definir a.search, retainActivity pode ter convertido endereços relativos em absolutos.
     for(const a of all('a[href]:not([href^="#"], .sheet-list details > a, .request-audience a)')) {
-      if(a.origin!==location.origin || (fromFilter && a.pathname==='/atividades/')) continue
+      if(a.hreflang || a.origin!==location.origin || (fromFilter && a.pathname===catalogPath)) continue
       if(!support.includes(a.pathname) && !guides.includes(a.pathname) &&
-         !a.pathname.startsWith('/atividades/') && !a.matches('.sheet-list li > a')) continue
+         !a.pathname.startsWith('/atividades/') && !a.pathname.startsWith(catalogPath) && !a.matches('.sheet-list li > a')) continue
       if(!new URLSearchParams(a.search).has('publico'))
         a.search+=(a.search?'&':'?')+'publico='+audience
     }
@@ -1215,13 +1232,14 @@ function retainAudience() {
     }
   }
   if(!sheet && general) return
-  if(!['/contactos/','/como-reservar/'].includes(location.pathname)) return
+  if(![contactPath,'/como-reservar/'].includes(location.pathname)) return
   const topic=sheet?.textContent.trim() || $('h1').textContent.trim()
   const text=subject+' · '+topic
-  const message=(sheet?'Olá, quero saber mais sobre «'+topic+'».'
+  const message=en?'Hello! I’d like to know more about '+(sheet?'“'+topic+'”':'your activities')+'.'+context
+    :(sheet?'Olá, quero saber mais sobre «'+topic+'».'
     :'Olá! Vi a página «'+topic+'» e gostava de pedir informações.')+context
   for(const a of all('.practical-top .trail a, .call-dock a, footer a[href^="mailto:"]')) {
-    if(a.protocol==='mailto:') a.search='?subject='+encodeURIComponent(text)
+    if(a.protocol==='mailto:') a.search='?subject='+encodeURIComponent(text)+(en?'&body='+encodeURIComponent(message):'')
     if(a.hostname==='wa.me') a.search='?text='+encodeURIComponent(message)
   }
 }
@@ -1327,11 +1345,11 @@ function booking() {
     try {
       await navigator.clipboard.writeText(button.dataset.copy)
     } catch {
-      if(attempt===latest) status.textContent='Seleciona a morada acima para a copiar.'
+      if(attempt===latest) status.textContent=(en?'Select the address above to copy it.':'Seleciona a morada acima para a copiar.')
       return
     }
     if(attempt!==latest) return
-    status.textContent='Morada copiada.'
+    status.textContent=(en?'Address copied.':'Morada copiada.')
     timer=setTimeout(()=>{status.textContent=''},4000)
   })
 }
@@ -1379,6 +1397,12 @@ function privacy() {
     document.head.append(script)
   }
   function updateState(value) {
+    if(en) {
+      const choice=value==='yes'?'You accepted analytics.':value==='no'?'You declined analytics.'
+        :value===undefined?'We couldn’t read your preference.':'You haven’t chosen whether to allow analytics yet.'
+      state.textContent=choice+(temporary?' We couldn’t save your choice. Your previous preference may apply when you reload, follow a link or open another tab. Please check your settings.':'')
+      return
+    }
     const choice=value==='yes' ? 'Aceitaste a análise de navegação.'
       : value==='no' ? 'Recusaste a análise de navegação.'
       : value===undefined ? 'Não foi possível ler a tua preferência.'
@@ -1462,7 +1486,7 @@ function privacy() {
 function lazyMaps() {
   const sections=all('[data-map]')
   if(!sections.length)return
-  const loadingText='A carregar o mapa…'
+  const loadingText=(en?'Loading map…':'A carregar o mapa…')
   const connection=navigator.connection
   let started=false,attempt=0,timer,controller
   const load=()=>{
@@ -1477,7 +1501,7 @@ function lazyMaps() {
       if(signal.aborted||current!==attempt)return
       if(sections.every(section=>section.dataset.ready)){
         clearTimeout(timer)
-        status.textContent='Mapa carregado.'
+        status.textContent=(en?'Map loaded.':'Mapa carregado.')
         return
       }
       clearTimeout(timer)
@@ -1493,13 +1517,13 @@ function lazyMaps() {
           button=document.createElement('button')
           button.type='button'
           button.className='btn outline map-retry'
-          button.textContent='Tentar novamente'
+          button.textContent=(en?'Try again':'Tentar novamente')
           note.append(' ',button)
           button.addEventListener('click',load)
         }
         if(document.activeElement===status)button.focus({preventScroll:true})
       })
-      status.textContent='Não foi possível carregar o mapa.'
+      status.textContent=(en?'Unable to load the map.':'Não foi possível carregar o mapa.')
     }
     if(sections.some(section=>$('.map-note',section.parentElement).contains(document.activeElement))){
       status.tabIndex=-1
@@ -1515,7 +1539,7 @@ function lazyMaps() {
       if(!sections.every(section=>section.dataset.ready))return
       clearTimeout(timer)
       observer.disconnect()
-      status.textContent='Mapa carregado.'
+      status.textContent=(en?'Map loaded.':'Mapa carregado.')
     })
     signal.addEventListener('abort',()=>observer.disconnect(),{once:true})
     sections.forEach(section=>observer.observe(section,{attributes:true,attributeFilter:['data-ready']}))
@@ -1535,7 +1559,7 @@ function lazyMaps() {
     const button=document.createElement('button')
     button.type='button'
     button.className='btn'
-    button.textContent='Carregar mapa'
+    button.textContent=(en?'Load map':'Carregar mapa')
     const anchor=instructions||section
     anchor.before(button)
     button.addEventListener('click',()=>{

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b09">
+
+<link rel="icon" type="image/png" href="/simbolo.png">
+<script>
+  {
+    const root=document.documentElement
+    root.classList.add('js-pending')
+    
+    // DOMContentLoaded espera pelo defer, mesmo numa ligação lenta.
+    window.addEventListener('DOMContentLoaded',()=>{
+      if(!root.classList.contains('js-pending'))return
+      const shortcut=document.querySelector('.menu-link:focus')
+      root.classList.remove('js-pending')
+      if(shortcut)document.querySelector('#menu a').focus()
+      
+      
+    },{once:true})
+    
+  }
+  {
+    const root=document.documentElement
+    const events=new AbortController()
+    const show=event=>{
+      if(event.type==='load' ? root.classList.contains('js') : !event.target.closest?.('.hero-media'))return
+      if(event.type==='wheel' && !event.deltaX && !event.shiftKey)return
+      root.classList.remove('cover-only')
+      events.abort()
+    }
+    for(const type of ['pointerdown','wheel','keydown','click','scroll'])
+      document.addEventListener(type,show,{capture:true,passive:true,signal:events.signal})
+    window.addEventListener('load',show,{signal:events.signal})
+    root.classList.add('cover-only')
+  }
+</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}.cover-only .hero-track figure+figure img{display:none}</style>
+<link rel="preload" href="/fonts/BarlowCondensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site-activity.css">
+<script src="/site.js" defer></script>
+<title>Canyoning in the Ribeira da Pena, Góis | TS Aventura</title>
+<meta name="description" content="Swim through rock pools and try natural slides in the Ribeira da Pena. Allow 4 to 5 hours. Check group prices, what to bring and where to meet your guide.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/">
+<link rel="alternate" hreflang="pt-PT" href="https://www.transserranoaventura.com/atividades/canyoning-ribeira-da-pena/">
+<link rel="alternate" hreflang="en" href="https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/">
+<link rel="alternate" hreflang="x-default" href="https://www.transserranoaventura.com/atividades/canyoning-ribeira-da-pena/">
+<meta property="og:url" content="https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Canyoning in the Ribeira da Pena, Góis | TS Aventura">
+<meta property="og:description" content="Swim through rock pools and try natural slides in the Ribeira da Pena. Allow 4 to 5 hours. Check group prices, what to bring and where to meet your guide.">
+<meta property="og:site_name" content="TS Aventura">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Canyoning in the Ribeira da Pena, Góis | TS Aventura">
+<meta name="twitter:description" content="Swim through rock pools and try natural slides in the Ribeira da Pena. Allow 4 to 5 hours. Check group prices, what to bring and where to meet your guide.">
+<meta property="og:image" content="https://www.transserranoaventura.com/fotos/pena-passagem-agua.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1556">
+<meta property="og:image:alt" content="Two helmeted participants descending between rocks in the flowing water of the Ribeira da Pena">
+<meta name="twitter:image" content="https://www.transserranoaventura.com/fotos/pena-passagem-agua.webp">
+<meta name="twitter:image:alt" content="Two helmeted participants descending between rocks in the flowing water of the Ribeira da Pena">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#pagina","url":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/","name":"Canyoning in the Ribeira da Pena, Góis | TS Aventura","description":"Swim through rock pools and try natural slides in the Ribeira da Pena. Allow 4 to 5 hours. Check group prices, what to bring and where to meet your guide.","inLanguage":"en","isPartOf":{"@id":"https://www.transserranoaventura.com/en/#site"},"publisher":{"@id":"https://www.transserranoaventura.com/#aventura"},"breadcrumb":{"@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#percurso"},"mainEntity":{"@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#conteudo"},"hasPart":{"@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#faq"}},{"@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#percurso","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"Home","position":1,"item":"https://www.transserranoaventura.com/en/"},{"@type":"ListItem","name":"Activities","position":2,"item":"https://www.transserranoaventura.com/en/activities/"},{"@type":"ListItem","name":"Canyoning in the Ribeira da Pena, Góis","position":3,"item":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/"}]},{"@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#conteudo","url":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/","description":"Swim through rock pools and try natural slides in the Ribeira da Pena. Allow 4 to 5 hours. Check group prices, what to bring and where to meet your guide.","image":"https://www.transserranoaventura.com/fotos/pena-passagem-agua.webp","mainEntityOfPage":{"@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#pagina"},"@type":"TouristTrip","name":"Canyoning in the Ribeira da Pena, Góis","provider":{"@type":"Organization","@id":"https://www.transserranoaventura.com/#aventura","name":"Trans Serrano Aventura"},"areaServed":{"@type":"Place","name":"Góis"},"offers":{"@type":"Offer","url":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/","price":40,"priceCurrency":"EUR","description":"From €40 per person in a group of 20, including VAT (23%).","offeredBy":{"@id":"https://www.transserranoaventura.com/#aventura"},"priceSpecification":{"@type":"UnitPriceSpecification","minPrice":40,"priceCurrency":"EUR","unitText":"person","valueAddedTaxIncluded":true}}},{"@id":"https://www.transserranoaventura.com/en/activities/canyoning-ribeira-da-pena/#faq","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Can I skip the jumps?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every jump on the Pena is optional. You’ll still need to swim across pools."}},{"@type":"Question","name":"Can I wear neoprene shoes?","acceptedAnswer":{"@type":"Answer","text":"No. You need thick-soled trainers to move between water and rock and for the final climb."}},{"@type":"Question","name":"Where do we leave our cars?","acceptedAnswer":{"@type":"Answer","text":"Leave your car in Ribeira Cimeira. The walk back ends by the cars."}},{"@type":"Question","name":"What if it rains on the day of the abseil?","acceptedAnswer":{"@type":"Answer","text":"Your guide decides whether it’s safe to abseil. If the weather makes the trip unsafe, we may change the route or cancel."}}]}]}</script>
+</head>
+<body class="page-activity" data-activity="pena" data-clarity="">
+<a class="skip" href="#conteudo">Skip to content</a>
+  <header id="topo" class="main-header" tabindex="-1" style="outline-offset:-4px"><div class="wrap head-inner">
+    <a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a>
+    <nav id="menu" aria-label="Main navigation" tabindex="-1"><a href="/en/activities/">Activities</a><a href="/escolas/">Schools</a><a href="/grupos/">Groups</a><a href="/empresas/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a>
+      <span class="languages" role="group" aria-label="Language"><a lang="pt-PT" hreflang="pt-PT" href="/atividades/canyoning-ribeira-da-pena/" aria-label="PT · Português">PT</a><span aria-hidden="true">|</span><span lang="en" aria-current="true">EN</span></span><div class="mobile-links"><a class="btn reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a></div>
+    </nav>
+    <div class="actions">
+      <a class="btn book" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="menu-link circle" href="#menu" aria-label="Go to menu"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></a>
+      <button class="toggle circle" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg class="icon i-menu" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+  </div></header>
+<main id="conteudo" tabindex="-1"><article class="activity-sheet">
+    <a class="skip" href="#percurso">Skip to activity details</a>
+    <div class="hero-media" role="region" aria-label="Canyoning in the Ribeira da Pena" aria-roledescription="carousel" tabindex="0">
+    <div class="hero-track" tabindex="0" role="region" aria-label="Photo gallery"><figure style="--frame-pos:47% 42%" class="current"><picture><source type="image/avif" srcset="/fotos/pena-passagem-agua-s.avif 480w, /fotos/pena-passagem-agua-m.avif 800w, /fotos/pena-passagem-agua-l.avif 1120w, /fotos/pena-passagem-agua.avif 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.234)), (max-width: 1500px) min(100vw, 1120px), 100vw"><img src="/fotos/pena-passagem-agua.webp" srcset="/fotos/pena-passagem-agua-tile.webp 200w, /fotos/pena-passagem-agua-s.webp 480w, /fotos/pena-passagem-agua-m.webp 800w, /fotos/pena-passagem-agua-l.webp 1120w, /fotos/pena-passagem-agua.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.234)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1556" alt="Two helmeted participants descending between rocks in the flowing water of the Ribeira da Pena" data-photo="pena-passagem-agua" fetchpriority="high" loading="eager" decoding="async"></picture></figure><figure style="--frame-pos:59% 8%"><picture><source type="image/avif" srcset="/fotos/pena-rapel-escarpa-s.avif 480w, /fotos/pena-rapel-escarpa-m.avif 800w, /fotos/pena-rapel-escarpa-l.avif 1120w, /fotos/pena-rapel-escarpa.avif 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.175)), (max-width: 1500px) min(100vw, 1120px), 100vw"><img src="/fotos/pena-rapel-escarpa.webp" srcset="/fotos/pena-rapel-escarpa-s.webp 480w, /fotos/pena-rapel-escarpa-m.webp 800w, /fotos/pena-rapel-escarpa-l.webp 1120w, /fotos/pena-rapel-escarpa.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.175)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1634" alt="Participant holding an abseil rope at the top of a cliff above a pool in the Ribeira da Pena" data-photo="pena-rapel-escarpa" fetchpriority="low" loading="lazy" decoding="async"></picture></figure><figure style="--frame-pos:55% 64%"><img src="/fotos/pena-rocha-sobre-poco.webp" srcset="/fotos/pena-rocha-sobre-poco-s.webp 480w, /fotos/pena-rocha-sobre-poco-m.webp 800w, /fotos/pena-rocha-sobre-poco-l.webp 1120w, /fotos/pena-rocha-sobre-poco.webp 1920w" sizes="(max-width: 639px) max(100vw, calc(clamp(210px, max(27.5svh, 59vw), 380px) * 1.333)), (max-width: 1500px) min(100vw, 1120px), 100vw" width="1920" height="1440" alt="Two participants bracing their hands against the rock above a pool in the Ribeira da Pena" data-photo="pena-rocha-sobre-poco" fetchpriority="low" loading="lazy" decoding="async"></figure></div>
+    <div class="hero-tools wrap">
+      <a href="/fotos/pena-passagem-agua.webp" data-open-gallery><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg><span data-js-only>View 14 photos</span><span class="hero-enlarge">Enlarge cover photo</span></a>
+      <button class="hero-pause paused" aria-label="Play slideshow" data-js-only></button>
+    </div>
+    <span class="sr" aria-live="polite" aria-atomic="true"></span>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="hero-title">
+          <h1>Canyoning in the Ribeira da Pena, Góis</h1>
+          <div class="hero-price" data-review-price="true"><strong>From €40</strong> per person in a group of 20</div>
+          <p class="hero-group-price" data-review-price="true">4 people · €57.50 each</p>
+        </div>
+        <div class="hero-buttons">
+          <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+          <a class="btn outline" href="/en/contact/?atividade=pena">Contact</a>
+          <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+        </div>
+        <div class="hero-controls" data-js-only>
+          <button class="circle" aria-label="Previous photo"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <div class="hero-dots"><button class="hero-dot" aria-label="Go to photo 1" aria-current="true"></button><button class="hero-dot" aria-label="Go to photo 2"></button><button class="hero-dot" aria-label="Go to photo 3"></button></div>
+          <button class="circle" aria-label="Next photo"><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="detail-cover">
+      <div class="wrap detail-summary">
+        <div class="quick-facts">
+    <div class="jump">
+      <p class="label" id="resumo-ficha">At a glance</p>
+      <a href="#faq">Frequently asked questions <svg class="icon i-down" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    </div>
+    <dl aria-labelledby="resumo-ficha"><div><dt>Duration</dt><dd>About 4–5 h</dd></div><div><dt>Minimum age</dt><dd>12 years</dd></div><div><dt>Swimming</dt><dd>You must be able to swim</dd></div><div><dt>Location</dt><dd>Góis</dd></div></dl>
+  </div>
+        <p class="intro">You can go canyoning in the Ribeira da Pena in Góis from age 12. Allow about 4 to 5 hours. Groups of 20 pay from €40 per person.</p>
+        
+        <nav class="trail" aria-label="Breadcrumbs"><p><small>
+    <a class="more" href="/en/">Home</a> <span aria-hidden="true">› </span><a class="more" href="/en/activities/">Activities</a> <span aria-hidden="true">› </span><span aria-current="page">Canyoning in the Ribeira da Pena, Góis</span>
+  </small></p></nav>
+        <div id="regresso-filtro" hidden><div class="detail-copy"><div class="trail"><a class="back" href="/en/activities/#atividades"><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Filter activities</a>
+          <span class="label"><svg class="icon i-water" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6q2.5 2.3 5 0t5 0 5 0 5 0M2 12q2.5 2.3 5 0t5 0 5 0 5 0M2 18q2.5 2.3 5 0t5 0 5 0 5 0"/></svg>Water</span></div></div></div>
+      </div>
+    </div>
+    <div class="wrap detail-grid pad local-activity">
+      <aside id="planear" tabindex="-1" class="book-panel" aria-label="Plan your activity" data-review-price="true">
+      <strong>From €40</strong>
+      <p><span class="repeated-price">From </span>€40 per person in a group of 20, including VAT (23%). <a href="#precos">See group rates</a></p>
+      <a class="map-meeting" href="#como-chegar"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg> Meet in Ribeira Cimeira, Góis · Directions and map</a>
+      <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
+      <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Call +351 961 787 772</a>
+      <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+      <dl><div><dt>Duration</dt><dd>About 4–5 h</dd></div><div><dt>Meeting area</dt><dd>9.30 am in Ribeira Cimeira, Góis</dd></div><div><dt>Minimum age</dt><dd>12 years</dd></div><div><dt>Included</dt><dd>Guides, equipment and insurance</dd></div><div><dt>Season</dt><dd>Spring to autumn, and winter if weather permits</dd></div></dl>
+      <a class="fine" href="/condicoes/">Booking terms</a>
+    </aside>
+      <div class="prose">
+        <h2 id="percurso" tabindex="-1" style="scroll-margin-top:var(--gutter)">What to expect</h2><p>In the Ribeira da Pena you’re swimming one minute and scrambling over rock the next. Where the drops are steep, you’ll use your hands to steady yourself on the way down.</p><p>We scouted this stretch of water in 2004 and by 2006 we were guiding our first groups through the gorge.</p><p>Your guides will help you work out how to get between the start and finish, about 2 km apart. Depending on the weather and the group, you can start with an optional abseil of around 35 m into the valley.</p><p>As the walls close in, the sound of waterfalls follows you from pool to pool. Look out for natural slides and around 10 optional jumps, up to 15 m high. Finish with a walk of about 30 minutes back to the village.</p><section class="gallery" aria-label="Photo gallery">
+    <p>Pools and rock walls of the Ribeira da Pena in the Serra da Lousã.</p>
+    <div class="photo-grid"><a href="/fotos/pena-53.webp" class="tile" data-gallery="5" aria-label="Enlarge photo · Participant in a yellow helmet suspended from a rope above the Pena valley"><img src="/fotos/pena-53-m.webp" srcset="/fotos/pena-53-tile.webp 200w, /fotos/pena-53-xs.webp 360w, /fotos/pena-53-s.webp 480w, /fotos/pena-53-m.webp 800w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 1.041667 + 10.6667px), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 1.041667 + 10.6667px), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.617284), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.617284)" width="1024" height="768" alt="Participant in a yellow helmet suspended from a rope above the Pena valley" data-photo="pena-53" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/pena-cascata.webp" class="tile" data-gallery="6" aria-label="Enlarge photo · Descending a waterfall between the rocks of the Ribeira da Pena"><img src="/fotos/pena-cascata-m.webp" srcset="/fotos/pena-cascata-tile.webp 200w, /fotos/pena-cascata-xs.webp 360w, /fotos/pena-cascata-s.webp 480w, /fotos/pena-cascata-m.webp 800w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.500000), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.500000), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.347222), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.347222)" width="1200" height="1600" alt="Descending a waterfall between the rocks of the Ribeira da Pena" data-photo="pena-cascata" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a><a href="/fotos/pena-fraga.webp" class="tile" data-gallery="7" aria-label="Enlarge photo · Participant jumping with arms outstretched between the rocks of the Pena"><img src="/fotos/pena-fraga-m.webp" srcset="/fotos/pena-fraga-tile.webp 200w, /fotos/pena-fraga-xs.webp 360w, /fotos/pena-fraga-s.webp 480w, /fotos/pena-fraga-m.webp 800w" sizes="(max-width:379px) calc((100vw - 34px - 8px) * 0.500000), (max-width:639px) calc((min(100vw - 44px, 89.2vw) - 8px) * 0.500000), (max-width:950px) calc((min(89.2vw, 586px) - 28px) * 0.347222), calc((min(81.2vw - 340px, 81.2vw * 8 / 13, 586px) - 28px) * 0.347222)" width="1200" height="1600" alt="Participant jumping with arms outstretched between the rocks of the Pena" data-photo="pena-fraga" loading="lazy" decoding="async"><span class="circle"><svg class="icon i-expand" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></a></div>
+    <template data-gallery-more><img src="/fotos/pena-grupo-cascata.webp" srcset="/fotos/pena-grupo-cascata-tile.webp 200w, /fotos/pena-grupo-cascata-s.webp 480w, /fotos/pena-grupo-cascata-m.webp 800w, /fotos/pena-grupo-cascata-l.webp 1120w, /fotos/pena-grupo-cascata.webp 1920w" sizes="100vw" width="1920" height="1540" alt="Group in yellow helmets beside a waterfall in the Ribeira da Pena" data-photo="pena-grupo-cascata" loading="lazy" decoding="async"><img src="/fotos/pena-poco.webp" srcset="/fotos/pena-poco-tile.webp 200w, /fotos/pena-poco-xs.webp 360w, /fotos/pena-poco-s.webp 480w, /fotos/pena-poco-mid.webp 640w, /fotos/pena-poco-m.webp 800w, /fotos/pena-poco.webp 1200w" sizes="100vw" width="1200" height="1600" alt="Participant in mid-air above a green pool in the Ribeira da Pena, seen from above" data-photo="pena-poco" loading="lazy" decoding="async"><img src="/fotos/pena-53.webp" srcset="/fotos/pena-53-tile.webp 200w, /fotos/pena-53-xs.webp 360w, /fotos/pena-53-s.webp 480w, /fotos/pena-53-m.webp 800w, /fotos/pena-53.webp 1024w" sizes="100vw" width="1024" height="768" alt="Participant in a yellow helmet suspended from a rope above the Pena valley" data-photo="pena-53" loading="lazy" decoding="async"><img src="/fotos/pena-cascata.webp" srcset="/fotos/pena-cascata-tile.webp 200w, /fotos/pena-cascata-xs.webp 360w, /fotos/pena-cascata-s.webp 480w, /fotos/pena-cascata-m.webp 800w, /fotos/pena-cascata.webp 1200w" sizes="100vw" width="1200" height="1600" alt="Descending a waterfall between the rocks of the Ribeira da Pena" data-photo="pena-cascata" loading="lazy" decoding="async"><img src="/fotos/pena-fraga.webp" srcset="/fotos/pena-fraga-tile.webp 200w, /fotos/pena-fraga-xs.webp 360w, /fotos/pena-fraga-s.webp 480w, /fotos/pena-fraga-m.webp 800w, /fotos/pena-fraga.webp 1200w" sizes="100vw" width="1200" height="1600" alt="Participant jumping with arms outstretched between the rocks of the Pena" data-photo="pena-fraga" loading="lazy" decoding="async"><img src="/fotos/pena-salto.webp" srcset="/fotos/pena-salto-s.webp 480w, /fotos/pena-salto-m.webp 800w, /fotos/pena-salto-l.webp 1120w, /fotos/pena-salto.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Participant in a yellow helmet jumping into a pool in the Ribeira da Pena" data-photo="pena-salto" loading="lazy" decoding="async"><img src="/fotos/pena-50.webp" srcset="/fotos/pena-50-s.webp 480w, /fotos/pena-50-mid.webp 640w, /fotos/pena-50-m.webp 800w, /fotos/pena-50.webp 1024w" sizes="100vw" width="1024" height="768" alt="Group by the water between the rock walls of the Ribeira da Pena" data-photo="pena-50" loading="lazy" decoding="async"><img src="/fotos/pena-56.webp" srcset="/fotos/pena-56-s.webp 480w, /fotos/pena-56-m.webp 800w, /fotos/pena-56.webp 1024w" sizes="100vw" width="1024" height="768" alt="Taking a break above the wooded valley of the Ribeira da Pena" data-photo="pena-56" loading="lazy" decoding="async"><img src="/fotos/pena-51.webp" srcset="/fotos/pena-51-s.webp 480w, /fotos/pena-51-m.webp 800w, /fotos/pena-51.webp 1024w" sizes="100vw" width="1024" height="768" alt="Group beside a small waterfall in the Ribeira da Pena" data-photo="pena-51" loading="lazy" decoding="async"><img src="/fotos/pena-2.webp" srcset="/fotos/pena-2-s.webp 480w, /fotos/pena-2-m.webp 800w, /fotos/pena-2.webp 1024w" sizes="100vw" width="1024" height="768" alt="Jumping from a rock into the green water of the Ribeira da Pena" data-photo="pena-2" loading="lazy" decoding="async"><img src="/fotos/pena-64.webp" srcset="/fotos/pena-64-s.webp 480w, /fotos/pena-64-m.webp 800w, /fotos/pena-64.webp 1024w" sizes="100vw" width="1024" height="768" alt="Participant sliding down a rock in a spray of water in the Pena" data-photo="pena-64" loading="lazy" decoding="async"></template>
+    <dialog aria-label="Canyoning photos from the Ribeira da Pena" class="lightbox">
+      <button class="circle" aria-label="Close gallery" data-close><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <figure><span data-photo-placeholder hidden></span><figcaption aria-live="polite"></figcaption></figure>
+      <div class="gal-actions"><button class="circle" aria-label="Previous photo" data-prev><svg class="icon i-left" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+      
+      <button class="circle" aria-label="Next photo" data-next><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+  </section><div class="reading-band"><h2>What’s included and what you’ll need</h2><p>We provide a wetsuit, neoprene socks, helmet and harness. Guiding and insurance are included, and the photos are free. Bring your own food and footwear.</p><p>We bring the technical canyoning equipment and a buoyancy aid if you need one. Ask whether transport between the two points is available.</p></div><h2>What to bring</h2><p>Wear thick-soled trainers in the river. We can’t accept sandals, neoprene shoes or canoeing shoes.</p><p>Bring swimwear, water, a snack and sunscreen. If you wear glasses, secure them with a strap. Keep flip-flops, a towel and dry clothes for afterwards.</p><div class="reading-band"><h2>Is this trip right for you?</h2><p>You’ll need stamina for the swims and the final climb. If you want to walk the whole way or find it hard to support yourself with your hands on rock, choose another route.</p></div><h2 id="precos" tabindex="-1" style="scroll-margin-top:var(--gutter)">Prices and booking</h2><table class="rates" data-review-price="true">
+    <caption>Price per person by group size</caption>
+    <thead><tr><th scope="col">Participants</th><th scope="col">Per person</th></tr></thead>
+    <tbody><tr><th scope="row">4</th><td>€57.50</td></tr><tr><th scope="row">6</th><td>€48.50</td></tr><tr><th scope="row">12</th><td>€45</td></tr><tr><th scope="row">20</th><td>€40</td></tr></tbody>
+  </table><p>The minimum charge is €230 per trip including VAT. If your group size isn’t listed, ask for a total before booking.</p><p>Call or WhatsApp +351 961 787 772 with your date and group size. You get one free place for every 25 paying participants on the same booking.</p><p>Give us the lead contact’s full name, phone number and email. Companies and other organisations pay 50% at least 5 days in advance and email proof of payment. If you’re booking privately, ask whether a deposit is needed.</p><p>If you don’t turn up or drop out in the last 24 hours without prior notice, we may charge or keep 50% of the price.</p><p>We may change or cancel the trip for safety reasons, including bad weather. If water levels are low, check the route with us.</p>
+        
+        <p>When you <a href="/expedicoes/#pedido">ask for a tailor-made multi-day expedition</a>, mention canyoning in the Ribeira da Pena as an example. Check the itinerary with us before booking your travel.</p><a class="story-link" href="/precos-grupos-jovens/#precos">Youth group rates (PT) <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        <a class="story-link" href="/canyoning-gois/">Compare the Pena with other canyoning routes <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="story-link" href="/o-que-fazer-em-gois/">Things to do in Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <a class="story-link" href="/historias/canyoning-ribeira-da-pena/">The story of canyoning in the Ribeira da Pena, Góis <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        
+        
+        
+        
+        
+        <a class="story-link" href="/en/activities/?tipo=canyoning">Compare canyoning routes <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        <small>Updated on <time datetime="2026-12-15">15 December 2026</time></small>
+        
+        
+        <div class="reading-band"><section class="faq" tabindex="-1" aria-label="Frequently asked questions" style="scroll-margin-top:var(--gutter)" id="faq"><h2>Frequently asked questions</h2>
+    <h3>Can I skip the jumps?</h3><p>Yes. Every jump on the Pena is optional. You’ll still need to swim across pools.</p><h3>Can I wear neoprene shoes?</h3><p>No. You need thick-soled trainers to move between water and rock and for the final climb.</p><h3>Where do we leave our cars?</h3><p>Leave your car in Ribeira Cimeira. The walk back ends by the cars.</p><h3>What if it rains on the day of the abseil?</h3><p>Your guide decides whether it’s safe to abseil. If the weather makes the trip unsafe, we may change the route or cancel.</p>
+  </section></div>
+        <p class="faq-actions"><a href="/en/activities/?tipo=grupos">Group activities</a> <a href="/en/contact/">Talk to our team in Góis</a></p>
+        <h2 id="como-chegar" tabindex="-1" style="scroll-margin-top:var(--gutter)">Getting here from Coimbra, Lousã and Miranda do Corvo</h2>
+    <p>The map shows the village of Ribeira Cimeira. Check the exact meeting point with your guide.</p><table class="rates local-directions">
+      <caption>Ribeira Cimeira, Góis · Approximate distances and times from each town centre</caption>
+      <thead><tr><th scope="col">From</th><th scope="col">Distance</th><th scope="col">Time</th></tr></thead>
+      <tbody><tr><th scope="row">Coimbra</th><td>44 km</td><td>45 min</td></tr><tr><th scope="row">Lousã</th><td>15 km</td><td>20 min</td></tr><tr><th scope="row">Miranda do Corvo</th><td>24 km</td><td>25 min</td></tr></tbody>
+    </table>
+    <p><small>Driving distances to Ribeira Cimeira, Góis, calculated with OpenStreetMap/OSRM without traffic.</small></p><section class="activity-location" aria-labelledby="ponto-titulo"><h2 id="ponto-titulo">Meeting point</h2><p>Ribeira Cimeira, Góis · 40.1447222, -8.1358889</p><div class="map-placeholder small-map" data-map data-map-center="-8.1358889,40.1447222" role="group" data-js-only aria-label="3D map · Meeting point in Ribeira Cimeira, Góis"><div class="map-canvas"></div><p class="map-note" hidden>The map is unavailable.</p><script type="application/json" class="map-data">{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.1358889,40.1447222]},"properties":{"name":"Ribeira Cimeira, Góis","label":"Meeting point · Ribeira Cimeira, Góis","path":"/en/activities/canyoning-ribeira-da-pena/","google":"https://maps.google.com/?q=40.1447222,-8.1358889"}}]}</script></div><a class="btn outline" href="https://maps.google.com/?q=40.1447222,-8.1358889">Open in Google Maps<span class="sr"> · Meeting point · Ribeira Cimeira, Góis</span></a></section>
+        <div class="booking-end" role="region" aria-label="Plan your trip · Canyoning in the Ribeira da Pena">
+    <span class="dock-price">From €40</span>
+    <a class="btn" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a>
+  </div>
+      </div>
+    </div></article>
+    <section class="wrap pad related"><div class="section-top"><h2>Other activities</h2><a class="more" href="/en/activities/">Show all <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <div class="grid cards compact"><a class="activity-card" data-category="agua" data-topic="caminhada-aquatica" data-duracao="4" data-tempos="meiodia" data-preco="22.5" data-familia="true" href="/atividades/caminhada-aquatica-ceira/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/ceira-grupo-queda-s.avif 480w, /fotos/ceira-grupo-queda-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/ceira-grupo-queda-m.webp" srcset="/fotos/ceira-grupo-queda-tile.webp 200w, /fotos/ceira-grupo-queda-s.webp 480w, /fotos/ceira-grupo-queda-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Six people in yellow helmets in the water near a waterfall on the Ceira in Góis" data-photo="ceira-grupo-queda" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-ceira"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> About 4 h · Ages 8+</span>
+    <div class="tile-text">
+      <span class="place" id="local-ceira"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Góis</span>
+      <h3 id="nome-ceira">River walking on the Ceira</h3>
+      <p>Walk down the Ceira, swim across pools and look out for the waterfall.</p>
+      <div class="card-foot" id="preco-ceira"><span class="amount" data-review-price="true">From €22.50 <small>per person in a group of 40</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="agua" data-duracao="6" data-tempos="meiodia" data-preco="42.5" data-familia="true" data-route="canyoning" href="/atividades/canyoning-quelhas/">
+    <div class="tile"><img src="/fotos/quelhas-corda-m.webp" srcset="/fotos/quelhas-corda-tile.webp 200w, /fotos/quelhas-corda-xs.webp 360w, /fotos/quelhas-corda-s.webp 480w, /fotos/quelhas-corda-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1600" height="1200" alt="Participant with a rope beside the water in the Ribeira das Quelhas" data-photo="quelhas-corda" loading="lazy" decoding="async"></div>
+    <span class="card-facts" id="dados-quelhas"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> About 5–6 h · Ages 12+</span>
+    <div class="tile-text">
+      <span class="place" id="local-quelhas"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Castanheira de Pêra</span>
+      <h3 id="nome-quelhas">Canyoning in the Quelhas</h3>
+      <p>Abseil down the rock faces of the Quelhas.</p>
+      <div class="card-foot" id="preco-quelhas"><span class="amount" data-review-price="true">From €42.50 <small>per person in a group of 20</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="agua" data-duracao="5" data-tempos="meiodia" data-preco="50" data-familia="true" data-route="canyoning" href="/atividades/canyoning-teixeira/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/teixeira-braco-erguido-s.avif 480w, /fotos/teixeira-braco-erguido-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/teixeira-braco-erguido-m.webp" srcset="/fotos/teixeira-braco-erguido-tile.webp 200w, /fotos/teixeira-braco-erguido-s.webp 480w, /fotos/teixeira-braco-erguido-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Participant abseiling with one arm raised beside the Teixeira waterfall" data-photo="teixeira-braco-erguido" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-teixeira"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> About 4–5 h · Ages 12+</span>
+    <div class="tile-text">
+      <span class="place" id="local-teixeira"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Oliveira de Frades</span>
+      <h3 id="nome-teixeira">Canyoning in the Teixeira</h3>
+      <p>Abseil down to the water and swim between walls of schist.</p>
+      <div class="card-foot" id="preco-teixeira"><span class="amount" data-review-price="true">From €50 <small>per person in a group of 20</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a><a class="activity-card" data-category="agua" data-duracao="3" data-tempos="ate3h" data-preco="55" data-familia="true" data-route="canyoning" href="/atividades/canyoning-frades/">
+    <div class="tile"><picture><source type="image/avif" srcset="/fotos/frades-rapel-poco-s.avif 480w, /fotos/frades-rapel-poco-m.avif 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" media="(min-width:640px) and (min-resolution:1dppx), (resolution &gt; 1dppx)"><img src="/fotos/frades-rapel-poco-m.webp" srcset="/fotos/frades-rapel-poco-tile.webp 200w, /fotos/frades-rapel-poco-s.webp 480w, /fotos/frades-rapel-poco-m.webp 800w" sizes="(min-width:1690px) 506px, (min-width:1051px) 30vw, (min-width:640px) 45vw, 92vw" width="1920" height="1440" alt="Smiling participant abseiling above a blue pool in Frades de Baixo" data-photo="frades-rapel-poco" loading="lazy" decoding="async"></picture></div>
+    <span class="card-facts" id="dados-frades"><svg class="icon i-clock" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg> About 3 h · Ages 12+</span>
+    <div class="tile-text">
+      <span class="place" id="local-frades"><svg class="icon i-pin" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Zm-5.1 0a2.4 2.4 0 1 1-4.8 0 2.4 2.4 0 0 1 4.8 0Z"/></svg>Arouca</span>
+      <h3 id="nome-frades">Canyoning in the Rio de Frades</h3>
+      <p>Abseil in the Rio de Frades and return through a tunnel in the old tungsten mines.</p>
+      <div class="card-foot" id="preco-frades"><span class="amount" data-review-price="true">From €55 <small>per person in a group of 20</small></span><svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></div>
+    </div>
+  </a></div></section></main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="/en/" aria-label="TS Aventura · Home"><span class="mark"><img src="/trans-serrano-294.webp" srcset="/trans-serrano-147.webp 147w, /trans-serrano-230.webp 230w, /trans-serrano-294.webp 294w" sizes="(max-width:950px) 83px, 98px" width="294" height="156" alt=""></span>TS Aventura</a><p>Trans Serrano Aventura<br>Rua D. Luís da Silveira, 2 (Bairro S. Paulo),<br>3330-304 Góis</p><a href="mailto:geral@transserrano.com?subject=Canyoning%20in%20the%20Ribeira%20da%20Pena&amp;body=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.">geral@transserrano.com</a></div>
+    <nav aria-label="Explore"><a href="/en/activities/">Activities</a><a href="/escolas/">Schools</a><a href="/grupos/">Groups</a><a href="/empresas/">Companies</a><a href="/historias/">Stories</a><a href="/sobre-nos/">About us</a><a href="/en/contact/">Contact</a><a href="/expedicoes/">Expeditions and cultural tours</a></nav>
+    <nav aria-label="Plan your trip"><a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.%20Could%20you%20check%20availability%3F">Book on WhatsApp</a><a href="/vouchers/">Gift vouchers</a><a href="/perguntas-frequentes/">Frequently asked questions</a><a href="/fichas-preparacao/">Activity guides</a><a href="/preparar-a-atividade/">Preparation and insurance</a><a href="/en/contact/#encontro">Meeting point</a></nav>
+    <div><p class="label">Talk to TS Aventura</p><a class="phone" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> +351 961 787 772</a><p>Calls to a Portuguese mobile number · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></p></div>
+  </div>
+  <div class="foot-grid local-footer">
+    <details><summary class="label">Plan your trip <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Plan your trip"><a href="/grupos/">Groups</a><a href="/escolas/">Schools</a><a href="/preparar-atividade-aquatica/">What to bring to the river</a><a href="/o-que-fazer-na-lousa/">Things to do around Lousã</a><a href="/atividades-com-criancas-gois/">Góis with children</a><a href="/escalada-espeleologia-gois/">Climbing in Góis and caving in Penela</a></nav>
+  </details>
+    <details><summary class="label">Nearby <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <nav aria-label="Nearby"><a href="/onde-ficar/">Where to stay</a><a href="/off-road-perto-de-coimbra/">Jeep and buggy tours near Coimbra</a><a href="/caminhada-aquatica-gois/">River walking in Góis and Arganil</a><a href="/canoagem-perto-de-coimbra/">Canoeing near Coimbra</a><a href="/aldeias-do-xisto-lousa-gois/">Schist Villages in Lousã and Góis</a><a href="/paintball-coimbra-gois/">Paintball in Coimbra and Góis</a><a href="/serra-do-acor-arganil/">Serra do Açor and the rivers of Arganil</a><a href="/serra-da-estrela/">Serra da Estrela on foot, by jeep or by van</a><a href="/serra-do-sico/">Serra do Sicó by jeep or van</a><a href="/team-building-perto-de-coimbra/">Team building in Góis near Coimbra</a><a href="/btt-e-bicicletas-gois/">Mountain biking and bike hire in Góis</a></nav>
+  </details>
+    <nav aria-label="Trans Serrano network"><p class="label">Trans Serrano network</p>
+      <a href="/trans-serrano-viagens/">Trans Serrano Viagens</a>
+      <a href="https://transserranoviagens.pt/" rel="noopener">Organised trips with Trans Serrano Viagens</a>
+      <a href="https://www.facebook.com/TransSerranoAventura" rel="noopener">Facebook</a><a href="https://www.instagram.com/trans_serrano/" rel="noopener">Instagram</a><a href="https://www.youtube.com/@transserrano" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+  <div class="foot-row"><a href="/condicoes/">Terms</a><a href="/seguro/">Insurance</a><a href="/privacidade/">Privacy</a><a href="/cookies/">Cookies</a><a href="/acessibilidade/">Accessibility</a><a href="/condicoes/#reclamacoes">Complaints and dispute resolution</a><button data-cookies>Manage cookies</button>
+    <a class="circle" href="#topo" aria-label="Back to top"><svg class="icon i-up" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </div>
+</div></footer>
+<nav class="mobile-booking call-dock" aria-label="Shortcuts">
+    <a href="/en/activities/"><svg class="icon i-grid" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg> Activities</a>
+    <a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D."><svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg> WhatsApp</a>
+    <a class="btn dock-reserve" href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20book%20%E2%80%9CCanyoning%20in%20the%20Ribeira%20da%20Pena%E2%80%9D.%20Could%20you%20check%20availability%3F"><span>Book</span> <svg class="icon i-diagonal" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+<dialog id="cookies" class="cookie-panel" aria-label="Cookie preferences" aria-describedby="cookies-info cookies-state" style="overflow-wrap:anywhere" hidden>
+    <button class="close-consent circle" aria-label="Close preferences"><svg class="icon i-close" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <strong style="padding-right:40px">Privacy and cookies</strong>
+    <p id="cookies-info">Analytics are off. You can save your preference for when they become available. <a href="/cookies/">Cookie policy</a></p>
+    <p id="cookies-state" role="status" aria-atomic="true"></p>
+    <div><button class="btn outline" data-choice="no">Decline</button>
+    <button class="btn outline" data-choice="yes">Accept analytics</button></div>
+  </dialog>
+</body></html>

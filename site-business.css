@@ -126,13 +126,13 @@ html[data-filter=alugueres] .collection .activity-card:not([data-category=alugue
 html[data-filter=packs] .collection .activity-card:not([data-category=packs]),
 html[data-filter=vantours] .collection .activity-card:not([data-category=vantours]),
 html[data-filter=grupos] .collection .activity-card:not([data-category=grupos]),
-html[data-filter=canyoning] .collection .activity-card:not([href^="/atividades/canyoning-"]){display:none}
+html[data-filter=canyoning] .collection .activity-card:not([href^="/atividades/canyoning-"],[data-route=canyoning]){display:none}
 html[data-filter=caminhadas] .collection .activity-card:not([data-hiking]),
 html[data-filter=caminhadas-estrela] .collection .activity-card:not([data-hiking=caminhadas-estrela]),
 html[data-filter=caminhada-aquatica] .collection .activity-card:not([data-topic=caminhada-aquatica]),
 html[data-filter=paintball] .collection .activity-card:not([data-topic=paintball]),
 html[data-filter=multiatividades] .collection .activity-card:not([data-topic=multiatividades]),
-html[data-filter=canoagem] .collection .activity-card:not([href^="/atividades/canoagem-"]){display:none}
+html[data-filter=canoagem] .collection .activity-card:not([href^="/atividades/canoagem-"],[data-route=canoagem]){display:none}
 html[data-filter=ate3h] .collection .activity-card:not([data-tempos~=ate3h]),
 html[data-filter=meiodia] .collection .activity-card:not([data-tempos~=meiodia]),
 html[data-filter=dia] .collection .activity-card:not([data-tempos~=dia]),
@@ -719,7 +719,10 @@ h1,h2,h3,.rates caption,.rates thead,.otl .otl-hint{break-after:avoid}
 .mark img{width:auto;height:100%;margin-left:-2px;clip-path:inset(0 66% 0 0)}
 .main-header nav{gap:clamp(12px,1.8vw,40px)}
 .main-header nav a{font-size:14px;white-space:nowrap}
-.actions .btn{min-height:48px;gap:10px;white-space:nowrap}
+
+@media(min-width:951px) and (max-width:1080px){.main-header nav:has(.languages){gap:8px}
+
+}.actions .btn{min-height:48px;gap:10px;white-space:nowrap}
 
 @media(min-width:951px){.js .main-header :is(.toggle:focus,.mobile-links:focus-within){display:block;position:absolute;clip-path:inset(50%)}
 
