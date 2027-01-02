@@ -1089,4 +1089,20 @@ a:not(.skip){min-width:var(--target)}
 :is([data-activity=btt],[data-activity=bicicletas]) .hero-track{max-width:1224px;margin:auto}
 :is([data-activity=vanCeira],[data-activity=btt],[data-activity=bicicletas]) .hero-track{mask-image:linear-gradient(90deg,transparent,#000 17%,#000 83%,transparent)}
 
-}
+}.enquiry-form{min-width:0;margin-top:var(--gutter);border-top:var(--stroke);font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+.enquiry-form summary{display:flex;align-items:center;justify-content:space-between;gap:var(--compact);min-height:var(--target);padding-block:var(--compact);color:var(--link);font-weight:650;list-style:none}
+.enquiry-form summary::-webkit-details-marker{display:none}
+.enquiry-form summary:hover{text-decoration:underline;text-underline-offset:4px}
+.enquiry-form[open] summary svg{transform:rotate(180deg)}
+.enquiry-form form,.enquiry-preview{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gutter);padding-block:var(--compact)}
+.enquiry-form label,.enquiry-form [data-activity-name]{font-weight:700}
+.enquiry-form label span,.enquiry-hint,.enquiry-note{color:var(--muted);font-size:15px;font-weight:500}
+.enquiry-note a{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.enquiry-form :is(input,textarea,select){display:block;font:inherit;width:100%;min-width:0;min-height:var(--target);padding:9px 10px;margin-top:6px;border:1px solid var(--field);border-radius:var(--r-small);background:var(--surface-0);color:inherit;scroll-margin-block:4rem}
+.enquiry-form textarea{resize:vertical}
+.enquiry-form [aria-invalid=true]{border-color:#ffb4a7}
+.enquiry-error:not(:empty){display:block;margin-top:6px;font-weight:650;color:#ffb4a7}
+.enquiry-form .btn{min-height:46px;padding:8px 14px}
+.enquiry-preview{scroll-margin-block:var(--space)}
+.enquiry-preview [data-message]{white-space:pre-wrap;padding:var(--gutter);border-radius:var(--r-small);background:var(--surface-0);border:var(--stroke)}
+

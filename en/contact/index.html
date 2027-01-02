@@ -29,6 +29,7 @@
 <link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site-info.css">
 <script src="/site.js" defer></script>
+<script src="/enquiry.js" defer></script>
 <title>Contact our team in Góis | TS Aventura</title>
 <meta name="description" content="Call, email or WhatsApp our team in Góis to choose an activity or check where to meet your guide. Find our address and parking advice for your trip.">
 <meta name="robots" content="noindex, nofollow">
@@ -104,6 +105,30 @@
           <a class="more" href="mailto:geral@transserrano.com?subject=TS%20Aventura%20%C2%B7%20Activity%20enquiry&amp;body=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20your%20outdoor%20activities%20in%20G%C3%B3is."><span>geral@<wbr>transserrano<wbr>.com</span></a>
           
         </div><small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+        <details class="enquiry-form" hidden>
+    <summary>Write a message <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <form method="dialog" novalidate autocomplete="off" spellcheck="false" data-topic="contact"
+      data-subject="General enquiry" data-opening="Hello! I have a question for your team in Góis." data-whatsapp="https://wa.me/351961787772?text=" data-email="mailto:geral@transserrano.com?subject=">
+      
+      
+      
+      
+      <div>
+    <label for="enquiry-message">Message <span>· up to 400 characters</span></label>
+    
+    <textarea rows="4" maxlength="400" id="enquiry-message" aria-describedby="enquiry-message-error" required></textarea>
+    <span class="enquiry-error" id="enquiry-message-error" aria-live="polite"></span>
+  </div>
+      <div class="enquiry-note">This site doesn’t store your details. We use the information you send by WhatsApp or email to reply to your enquiry. <a href="/privacidade/">Privacy policy (PT)</a></div>
+      <button class="btn" type="submit">Preview message</button>
+      <div class="enquiry-preview" role="group" aria-labelledby="enquiry-review" aria-describedby="enquiry-text" tabindex="-1" hidden>
+        <div id="enquiry-review">Check your message. The app you open will receive the draft. You decide when to send it.</div>
+        <div id="enquiry-text" data-message></div>
+        <button class="btn outline" type="button" data-channel="whatsapp">Open WhatsApp</button>
+        <button class="btn outline" type="button" data-channel="email">Open email app</button>
+      </div>
+    </form>
+  </details>
         <p class="travel-contact">Planning a trip or already booked one?<br><a class="more" href="/trans-serrano-viagens/">Contact Trans Serrano Viagens <svg class="icon i-right" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></p>
       </header>
       <section id="encontro" class="location" tabindex="-1" aria-labelledby="encontro-titulo" style="scroll-margin-top:var(--gutter)">

@@ -29,6 +29,7 @@
 <link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site-info.css">
 <script src="/site.js" defer></script>
+<script src="/enquiry.js" defer></script>
 <title>Visitas de estudo e atividades para escolas em Góis</title>
 <meta name="description" content="Leva a turma a Góis. Compara as atividades no rio com os ateliers de Aigra Nova, vê os preços para estudantes e planeia o regresso de autocarro.">
 <meta name="robots" content="noindex, nofollow">
@@ -77,6 +78,45 @@
         <a class="btn outline" href="/precos-grupos-jovens/">Ver preçário OTL</a>
       </div>
       <p class="group-trust">Trans Serrano · <span class="since">Em Góis desde 1999</span> <span class="separator">·</span> <span class="licence">RNAAT n.º 24 · <a href="/privacidade/" aria-label="Privacidade dos teus dados">Privacidade</a></span></p>
+      <details class="enquiry-form" hidden>
+    <summary>Preparar pedido de proposta <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <form method="dialog" novalidate autocomplete="off" spellcheck="false" data-topic="school"
+      data-subject="Visita de estudo" data-opening="Olá! Gostava de pedir uma proposta para uma visita de estudo em Góis." data-whatsapp="https://wa.me/351961787772?text=" data-email="mailto:geral@transserrano.com?subject=">
+      
+      <div>
+    <label for="enquiry-activity">Atividade <span>(opcional)</span></label>
+    
+    <select id="enquiry-activity" aria-describedby="enquiry-activity-error"><option value="">Sem preferência</option><option>Atelier da Broa e do Queijo em Aigra Nova</option><option>Prova de orientação</option><option>Caminhada aquática no Ceira</option></select>
+    <span class="enquiry-error" id="enquiry-activity-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-people">Número de alunos</label>
+    
+    <input type="number" inputmode="numeric" min="1" step="1" id="enquiry-people" aria-describedby="enquiry-people-error" required>
+    <span class="enquiry-error" id="enquiry-people-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-date">Data pretendida <span>(opcional)</span></label>
+    
+    <input type="date" id="enquiry-date" aria-describedby="enquiry-date-error">
+    <span class="enquiry-error" id="enquiry-date-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-message">Mensagem <span>(opcional)</span> <span>· até 400 caracteres</span></label>
+    <div class="enquiry-hint" id="enquiry-hint">Se souberes, indica as idades, quantos acompanhantes vão e a hora de regresso. Não incluas nomes.</div>
+    <textarea rows="3" maxlength="400" id="enquiry-message" aria-describedby="enquiry-message-error enquiry-hint"></textarea>
+    <span class="enquiry-error" id="enquiry-message-error" aria-live="polite"></span>
+  </div>
+      <div class="enquiry-note">O site não guarda os teus dados. Usamos os dados que enviares por WhatsApp ou email para responder ao teu pedido. <a href="/privacidade/">Política de privacidade</a></div>
+      <button class="btn" type="submit">Rever mensagem</button>
+      <div class="enquiry-preview" role="group" aria-labelledby="enquiry-review" aria-describedby="enquiry-text" tabindex="-1" hidden>
+        <div id="enquiry-review">Revê a mensagem. A aplicação que abrires recebe o rascunho e tu decides quando o enviar.</div>
+        <div id="enquiry-text" data-message></div>
+        <button class="btn outline" type="button" data-channel="whatsapp">Abrir o WhatsApp</button>
+        <button class="btn outline" type="button" data-channel="email">Abrir o email</button>
+      </div>
+    </form>
+  </details>
     </header>
     <div class="prose">
       

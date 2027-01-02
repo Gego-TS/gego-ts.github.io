@@ -29,6 +29,7 @@
 <link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site-info.css">
 <script src="/site.js" defer></script>
+<script src="/enquiry.js" defer></script>
 <title>Vales-oferta | Oferece uma aventura em Góis | TS Aventura</title>
 <meta name="description" content="Oferece uma aventura em Góis. O vale é válido por 1 ano. Recebes por email um PDF com o código do vale e o código QR. Quem o recebe marca a data connosco.">
 <meta name="robots" content="noindex, nofollow">
@@ -88,6 +89,40 @@
       <div class="reading-band"><section aria-labelledby="compra-vale-titulo">
     <h2 id="compra-vale-titulo">Compra de vale</h2>
     <p class="voucher-card">Ainda não podes comprar vales neste site. <a href="https://wa.me/351961787772?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20%C2%ABVales-oferta%20da%20TS%20Aventura%C2%BB%20e%20gostava%20de%20pedir%20informa%C3%A7%C3%B5es.">Pede informações por WhatsApp</a> ou <a href="/contactos/">consulta os contactos</a>. <a href="/privacidade/" aria-label="Privacidade dos teus dados">Privacidade</a></p>
+    <details class="enquiry-form" hidden>
+    <summary>Perguntar sobre um vale <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <form method="dialog" novalidate autocomplete="off" spellcheck="false" data-topic="voucher"
+      data-subject="Vale-oferta" data-opening="Olá! Gostava de saber como oferecer um vale da TS Aventura." data-whatsapp="https://wa.me/351961787772?text=" data-email="mailto:geral@transserrano.com?subject=">
+      
+      <div>
+    <label for="enquiry-activity">Atividade <span>(opcional)</span></label>
+    
+    <select id="enquiry-activity" aria-describedby="enquiry-activity-error"><option value="">Sem preferência</option><option>Caminhada aquática no Ceira</option><option>Canyoning na Ribeira da Pena</option><option>Canoagem no Mondego</option><option>Paintball na Aldeia Abandonada</option></select>
+    <span class="enquiry-error" id="enquiry-activity-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-people">Número de pessoas</label>
+    
+    <input type="number" inputmode="numeric" min="1" step="1" id="enquiry-people" aria-describedby="enquiry-people-error" required>
+    <span class="enquiry-error" id="enquiry-people-error" aria-live="polite"></span>
+  </div>
+      
+      <div>
+    <label for="enquiry-message">Mensagem <span>(opcional)</span> <span>· até 400 caracteres</span></label>
+    <div class="enquiry-hint" id="enquiry-hint">Se tens outra atividade em mente, indica-a na mensagem.</div>
+    <textarea rows="3" maxlength="400" id="enquiry-message" aria-describedby="enquiry-message-error enquiry-hint"></textarea>
+    <span class="enquiry-error" id="enquiry-message-error" aria-live="polite"></span>
+  </div>
+      <div class="enquiry-note">O site não guarda os teus dados. Usamos os dados que enviares por WhatsApp ou email para responder ao teu pedido. <a href="/privacidade/">Política de privacidade</a></div>
+      <button class="btn" type="submit">Rever mensagem</button>
+      <div class="enquiry-preview" role="group" aria-labelledby="enquiry-review" aria-describedby="enquiry-text" tabindex="-1" hidden>
+        <div id="enquiry-review">Revê a mensagem. A aplicação que abrires recebe o rascunho e tu decides quando o enviar.</div>
+        <div id="enquiry-text" data-message></div>
+        <button class="btn outline" type="button" data-channel="whatsapp">Abrir o WhatsApp</button>
+        <button class="btn outline" type="button" data-channel="email">Abrir o email</button>
+      </div>
+    </form>
+  </details>
   </section></div><section class="faq" tabindex="-1" aria-label="Perguntas frequentes" style="scroll-margin-top:var(--gutter)" id="perguntas-vales"><h2>Perguntas frequentes</h2>
     <h3>Como recebo o vale?</h3><p>Assim que pagas, recebes o vale em PDF por email. No documento encontras o código do vale e o código QR.</p><h3>Quanto tempo tenho para usar o vale?</h3><p>O vale é válido durante 1 ano. Fala connosco para combinar o dia da aventura.</p><h3>Em que atividades posso usar o vale?</h3><p>Nas atividades da TS Aventura que vês no site, exceto passeios de jipe 4×4 e de carrinha, Almoço Volante, Insufláveis, Picnic, Buggy Extra e restaurantes.</p>
   </section>

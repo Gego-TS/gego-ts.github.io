@@ -42,6 +42,7 @@
 <link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site-business.css">
 <script src="/site.js" defer></script>
+<script src="/enquiry.js" defer></script>
 <title>Team days out in Góis and the Serra da Lousã | TS Aventura</title>
 <meta name="description" content="Plan a day out with your colleagues in Góis. Choose orienteering, a treasure hunt by the Ceira or a guided jeep tour and ask for a group quote.">
 <meta name="robots" content="noindex, nofollow">
@@ -128,6 +129,45 @@
       <a class="btn" href="https://wa.me/351961787772?text=Hello!%20Could%20you%20send%20me%20a%20price%20for%20Team%20building%20for%20companies%3F" aria-label="Ask for a price on WhatsApp" title="Ask for a price on WhatsApp">Ask for a price <svg class="icon i-whatsapp" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22Z"/><path d="M8 7h2l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1v2a1 1 0 0 1-1 1 10 10 0 0 1-9-9 1 1 0 0 1 1-1Z"/></svg></a>
       <a class="more" href="tel:+351961787772"><svg class="icon i-phone" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-2.7 2.6a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 22 2 14 2 5a2 2 0 0 1 2-2Z"/></svg> Call +351 961 787 772</a>
       <small class="registration">Trans Serrano · RNAAT no. 24 · <a href="/privacidade/" aria-label="Data privacy">Privacy</a></small>
+      <details class="enquiry-form" hidden>
+    <summary>Draft a request for a quote <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <form method="dialog" novalidate autocomplete="off" spellcheck="false" data-topic="company"
+      data-subject="Team day out" data-opening="Hello! Could you send me a quote for a day out with my team?" data-whatsapp="https://wa.me/351961787772?text=" data-email="mailto:geral@transserrano.com?subject=">
+      
+      <div>
+    <label for="enquiry-activity">Activity <span>(optional)</span></label>
+    
+    <select id="enquiry-activity" aria-describedby="enquiry-activity-error"><option value="">No preference</option><option>Orienteering</option><option>Treasure hunt</option><option>Serra da Lousã 4×4 jeep tour</option></select>
+    <span class="enquiry-error" id="enquiry-activity-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-people">Number of people</label>
+    
+    <input type="number" inputmode="numeric" min="1" step="1" id="enquiry-people" aria-describedby="enquiry-people-error" required>
+    <span class="enquiry-error" id="enquiry-people-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-date">Preferred date <span>(optional)</span></label>
+    
+    <input type="date" id="enquiry-date" aria-describedby="enquiry-date-error">
+    <span class="enquiry-error" id="enquiry-date-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-message">Message <span>(optional)</span> <span>· up to 400 characters</span></label>
+    <div class="enquiry-hint" id="enquiry-hint">If you know how much time you’ll have, tell us here.</div>
+    <textarea rows="3" maxlength="400" id="enquiry-message" aria-describedby="enquiry-message-error enquiry-hint"></textarea>
+    <span class="enquiry-error" id="enquiry-message-error" aria-live="polite"></span>
+  </div>
+      <div class="enquiry-note">This site doesn’t store your details. We use the information you send by WhatsApp or email to reply to your enquiry. <a href="/privacidade/">Privacy policy (PT)</a></div>
+      <button class="btn" type="submit">Preview message</button>
+      <div class="enquiry-preview" role="group" aria-labelledby="enquiry-review" aria-describedby="enquiry-text" tabindex="-1" hidden>
+        <div id="enquiry-review">Check your message. The app you open will receive the draft. You decide when to send it.</div>
+        <div id="enquiry-text" data-message></div>
+        <button class="btn outline" type="button" data-channel="whatsapp">Open WhatsApp</button>
+        <button class="btn outline" type="button" data-channel="email">Open email app</button>
+      </div>
+    </form>
+  </details>
       <dl><div><dt>With a map</dt><dd>Orienteering</dd></div><div><dt>By the Ceira</dt><dd>Treasure hunt</dd></div><div><dt>Jeep tour</dt><dd>Schist Villages</dd></div></dl>
       <a class="fine" href="/condicoes/">Booking terms</a>
     </aside>

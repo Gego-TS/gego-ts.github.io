@@ -29,6 +29,7 @@
 <link rel="preload" href="/fonts/PlusJakartaSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site-info.css">
 <script src="/site.js" defer></script>
+<script src="/enquiry.js" defer></script>
 <title>Adventure gift vouchers in Góis | TS Aventura</title>
 <meta name="description" content="Choose an adventure and let the recipient pick the date. Find out how to get your PDF gift voucher by email, how long it lasts and which trips it covers.">
 <meta name="robots" content="noindex, nofollow">
@@ -88,6 +89,40 @@
       <div class="reading-band"><section aria-labelledby="compra-vale-titulo">
     <h2 id="compra-vale-titulo">Buying a voucher</h2>
     <p class="voucher-card">You can’t buy vouchers on this site yet. <a href="https://wa.me/351961787772?text=Hello!%20I%E2%80%99d%20like%20to%20know%20more%20about%20TS%20Aventura%20gift%20vouchers.">Ask us on WhatsApp</a> or <a href="/en/contact/">see our contact details</a>. <a href="/privacidade/" aria-label="Data privacy">Privacy</a></p>
+    <details class="enquiry-form" hidden>
+    <summary>Ask about a gift voucher <svg class="icon i-chevron" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <form method="dialog" novalidate autocomplete="off" spellcheck="false" data-topic="voucher"
+      data-subject="Gift voucher" data-opening="Hello! How can I get a TS Aventura gift voucher?" data-whatsapp="https://wa.me/351961787772?text=" data-email="mailto:geral@transserrano.com?subject=">
+      
+      <div>
+    <label for="enquiry-activity">Activity <span>(optional)</span></label>
+    
+    <select id="enquiry-activity" aria-describedby="enquiry-activity-error"><option value="">No preference</option><option>River walking on the Ceira</option><option>Canyoning in the Ribeira da Pena</option><option>Canoeing on the Mondego</option><option>Paintball at Aldeia Abandonada</option></select>
+    <span class="enquiry-error" id="enquiry-activity-error" aria-live="polite"></span>
+  </div>
+      <div>
+    <label for="enquiry-people">Number of people</label>
+    
+    <input type="number" inputmode="numeric" min="1" step="1" id="enquiry-people" aria-describedby="enquiry-people-error" required>
+    <span class="enquiry-error" id="enquiry-people-error" aria-live="polite"></span>
+  </div>
+      
+      <div>
+    <label for="enquiry-message">Message <span>(optional)</span> <span>· up to 400 characters</span></label>
+    <div class="enquiry-hint" id="enquiry-hint">If you have another activity in mind, tell us here.</div>
+    <textarea rows="3" maxlength="400" id="enquiry-message" aria-describedby="enquiry-message-error enquiry-hint"></textarea>
+    <span class="enquiry-error" id="enquiry-message-error" aria-live="polite"></span>
+  </div>
+      <div class="enquiry-note">This site doesn’t store your details. We use the information you send by WhatsApp or email to reply to your enquiry. <a href="/privacidade/">Privacy policy (PT)</a></div>
+      <button class="btn" type="submit">Preview message</button>
+      <div class="enquiry-preview" role="group" aria-labelledby="enquiry-review" aria-describedby="enquiry-text" tabindex="-1" hidden>
+        <div id="enquiry-review">Check your message. The app you open will receive the draft. You decide when to send it.</div>
+        <div id="enquiry-text" data-message></div>
+        <button class="btn outline" type="button" data-channel="whatsapp">Open WhatsApp</button>
+        <button class="btn outline" type="button" data-channel="email">Open email app</button>
+      </div>
+    </form>
+  </details>
   </section></div><section class="faq" tabindex="-1" aria-label="Frequently asked questions" style="scroll-margin-top:var(--gutter)" id="perguntas-vales"><h2>Frequently asked questions</h2>
     <h3>How will I receive the voucher?</h3><p>As soon as you pay, we’ll email you a PDF containing the voucher code and a QR code.</p><h3>How long do I have to use my voucher?</h3><p>Your voucher is valid for 1 year. Get in touch to arrange the date of your adventure.</p><h3>Which activities can I use my voucher for?</h3><p>You can choose any TS Aventura activity listed on this site except 4×4 jeep and van tours, Almoço Volante, inflatables, picnics, Buggy Extra and restaurants.</p>
   </section>
